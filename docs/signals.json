@@ -28,7 +28,7 @@
   "edge": true,
   "optimized": "2026-11-29T01:07:55.215918+00:00"
  },
- "updated": "2026-11-29T08:53:27.027121+00:00",
+ "updated": "2026-11-29T09:54:50.267174+00:00",
  "demo": false,
  "symbol": "GC=F",
  "price": 3674.7,
@@ -57,7 +57,7 @@
   "net_pips": 0
  },
  "news": {
-  "score": 0.17,
+  "score": 0.08,
   "event_risk": false,
   "items": [
    {
@@ -89,17 +89,17 @@
     "event": false
    },
    {
-    "title": "Gold pares gains as Fed hike risks linger, eyes first weekly rise in three weeks - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYW55b1BZTkM4emFaZmljMEIzZlBhd2duLWJnRlpMaVA1UnBMaXpEQTdYU0JQUF93QWRkMEV0ZHlaUFhJM3JwTkVLSFNQcDhJSW43VEJ3ME9uQmVvaXpaVkV6eG1CWnBISXFncTVTQjI0NElBcUZDTXlNZEw0S0RCSGxFa25EX29sYzJVZHJmREFnckNW?oc=5",
-    "time": "2026-11-27T11:10:42+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
     "title": "Gold Price Today: Gold Rises 2.42% on November 27, 2026 - USA Today",
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPd2lCRFlOSHY2TG43WmpHMmFfTWxhSDVmTGc2ejVOQzhSbWRGeWxQNGU3QjFWMGMyQnJKQWFzdFBQdXU5Q0xKNWYtTFFGZUxwQ2YzVTAzQmNjTmhKRU5yYUwxMnFDTjNyVWdWbHI0Vm9aM18wcWpGOExnR3Z3RktTejJPb1BfWEhaTHlvS3dBRHVlNFl6SDc3eWM4eWdCVHFmQlJN?oc=5",
     "time": "2026-11-27T21:04:00+00:00",
     "sentiment": "bull",
+    "event": false
+   },
+   {
+    "title": "Gold pares gains as Fed hike risks linger, eyes first weekly rise in three weeks - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYW55b1BZTkM4emFaZmljMEIzZlBhd2duLWJnRlpMaVA1UnBMaXpEQTdYU0JQUF93QWRkMEV0ZHlaUFhJM3JwTkVLSFNQcDhJSW43VEJ3ME9uQmVvaXpaVkV6eG1CWnBISXFncTVTQjI0NElBcUZDTXlNZEw0S0RCSGxFa25EX29sYzJVZHJmREFnckNW?oc=5",
+    "time": "2026-11-27T11:10:42+00:00",
+    "sentiment": "neu",
     "event": false
    },
    {
@@ -131,17 +131,17 @@
     "event": false
    },
    {
-    "title": "Gold price crosses Tk 200,000 per bhari again - New Age BD",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOV1F0dzRTVHVqc25VMzlGbHN4bW9kYW9VQW9aUGgzMjUtZ0Z6Tk5iTF9YOXpyVGZBQ0kyODhaN2lyYWJNaFVsSUFRTm5XN3NRbUtoZ19NM2dUeTVTWTFsZEtXU0Z5akFNVGNwZlBhYmFnM1E5cFQ2S3BkeTV6VzlBWnJTM001T3hWRmx2Zk9OSkR3dlpKRDZVN1hhVXBtU3BTN2xB?oc=5",
-    "time": "2026-11-28T18:30:00+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
     "title": "Gold, silver prices today, 29 November: Check retail rates of 24K, 22K, 18K gold, 999 silver\u2014Chennai, Mumbai, Bangalore - Livemint",
     "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNcXd5ZVR3NnpvN3BzdEZXa1pMeW8xQl81SU1MdndIekgtYUZsbGdYVG82UVdESkxaWjZHeWY3Z0RCOWpFSmEwY3A2aExDY3A0bXI3N0s4VVU2ZFFxcjQ4UHRmRThtRkE4R0FtczJJd3ZnY0NnUkcwaG5BdnV3LTFFbDZ4ZWk2b3RubnZGel90cTlVRlFZS1MxRGRydjRxTDRuR1B1VFhOWXBCSHctam5UM0FwYUNPYi1ybE1ZbUdLRmNQTXh3bjBiX3o5QURTZFpWWnE4TkhjU0htNzFPTWpkOUh1a2tpYjNKa0hTY3JBcVllVEhFTUR5UUdRVjJ5WE3SAYQCQVVfeXFMT0xYOEpIcWtYZUdWR3h6REdoRG4zWEFybUFDeWJHbzZLcEsxTVZjSmwwLUJXN2pjUG81ZUZJODRtSmZoYTFuLTIyaDFTeHVXRHdDRnYxYklkdjV6eXZyVjkzM01EdzlZVXJkUUxvNTdDazkyR0pKa3B4RTFBczVSMGw3VWc0ejJlQzNSRmRzYjNDU0VEbFY0dVZVVDZDaWg4bjdrX3dmVFo0cm5Xd2czdmx1MC1ZQkVYVDNtNzh1M0Z0SkdQYWJXVjRMSkx0THZtYzdVQ1ZybjBqXzNpS0xSdjRQbGpYdy1EajFRRDExLTUxSm5faEcwRTlkTkpRMmdSajhrTGg?oc=5",
     "time": "2026-11-29T04:06:41+00:00",
     "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Gold Price Forecast: Fed Rate Hike Bets Threaten the Latest Rebound - FXEmpire",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMGwwTHhCdV9lNnpVQmhQem10ajFMallFR1lUTTJtNV9ibUZoaG5pZmhHZHZjN3BOOHpJQzItMl8wLUVEREh3YTh3SGE4WWpVYjJ4TWMxUmE2Mi11N0ZMcEQ2LUdFOU5XNU5mckVoNTMtZXJYSHloUlJwME9CR1dfRWRwbDk5eUxLeV82MWx1dldTemlTNUMwSEZ5ZllzVzA1NFMwSU5UamdUYlIyWUt0QnVxSEZXaEo0?oc=5",
+    "time": "2026-11-27T14:47:34+00:00",
+    "sentiment": "bear",
     "event": false
    }
   ]
