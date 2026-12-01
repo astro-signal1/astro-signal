@@ -28,14 +28,14 @@
   "edge": true,
   "optimized": "2026-11-29T01:07:55.215918+00:00"
  },
- "updated": "2026-12-01T12:14:26.964043+00:00",
+ "updated": "2026-12-01T15:14:08.121222+00:00",
  "demo": false,
  "symbol": "GC=F",
- "price": 3685.8,
+ "price": 3677.4,
  "status": "active",
  "session": {
   "filter": true,
-  "now": null,
+  "now": "New York",
   "windows": {
    "Cambodia": [
     "Asia/Phnom_Penh",
@@ -57,9 +57,16 @@
   "net_pips": 0
  },
  "news": {
-  "score": 0.0,
+  "score": -0.08,
   "event_risk": false,
   "items": [
+   {
+    "title": "Gold Price Today | Price of Gold Per Ounce | 24 Hour Spot Chart - Kitco",
+    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBnU2dTNUduLWh4WmxVQy1ndS1jN01abVlCeTNTMnFMbFdmS1d6TnFCekxTZVlXNGtKdnNRN3plT00yZm5LQmh6Rg?oc=5",
+    "time": "2026-12-01T05:32:41+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
    {
     "title": "Gold Price Today on December 01, 2026 - USA Today",
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVHFNT0NqX3IzLVV1ZUZXdG1RYU9QVHU0ZDhfT282MWxkaUFSVGp6em45Q3NqT1ZGdllvbkV1dUhxTml0aS1xYnAzeENYUXpmY3NGdFdlZ1VRbzBnNkoxOUdqTUdDY0lwN3dTSTJnaURHY25ja1QydjB6bzhjRDcycG1RaFJhc1ZsaWJpVDhLNHpBeWJBcnJ5MWJNUC1fOHI4YzRz?oc=5",
@@ -68,7 +75,7 @@
     "event": false
    },
    {
-    "title": "Gold recoups losses as dollar rally pauses ahead of US jobs data - Reuters",
+    "title": "Gold ticks higher as traders await key US jobs data - Reuters",
     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbHdReHcwVjNwQm4wcFo1MjdFMlVGMUZSYzNSdG1xOVRENjFWUVNSMGVUbl9CanhHcTAxOHVEYUluTldPSlpnNERTSzJnLTNlVWd2YnF0eHp3dUEyS3Y0U3FtbWMxdGYyX0paVEFlckhyM3pBQTl0ZlBFRF9xZFdsTTJ5YmJWb1dobjIxVXRFRUU3dw?oc=5",
     "time": "2026-12-01T04:51:00+00:00",
     "sentiment": "neu",
@@ -82,6 +89,13 @@
     "event": false
    },
    {
+    "title": "Gold Price Forecast: Fed Rate Hike Bets Keep Pressure on Gold - FXEmpire",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaDJtU3IwRExDaWFIZ2NfckJWenBRQUl3TEJSVmVvaTAwQmhKMHdGb3p2Mjk2U0Z3VHJRS0o2a3lpeGRQeDE0eE5iNWxjU2dJQUIwQmpJd0hXRnlMbnZyUkhyWXdfc3hiNWEyZ2JFallDcHFET0xZZldmMTI3RklxX3Zta3NMVkpBZHlQOWVYalJ3WWRKaUttYS1Rdk9xaU1KLUdHRGtWU2gxRzJyVEFxTg?oc=5",
+    "time": "2026-12-01T13:33:33+00:00",
+    "sentiment": "bear",
+    "event": false
+   },
+   {
     "title": "Gold price forecast 2026-2027: Fed rate hikes threaten recovery - Beinsure",
     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPM1hYVDJUd1dOdVo5NFE2WUxtRkJvb1U2NXQwOGhQZ3o1VFNaT3hJb3RhcmVRSVVCY1ZwQzk5YXFhdXFYME5OU2hCZmVvQ0NVbm56c3VPX2ZCbjFhQ1dJMkRqdF9LdEtUa0xhOFpibE50LVFpRkRHdWRhemNVQll5Q0lZWEctdw?oc=5",
     "time": "2026-12-01T09:55:50+00:00",
@@ -91,22 +105,29 @@
    {
     "title": "Gold Rate Today in India, 01 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oS1doakpSUWg2blRCZGtNeWp5UXFadUo5cVZtTzd5bzBsdHNnUHlsTG9KVEN5UGVMaENmNVNDSGxrVmVLaHgtYWRPeEE?oc=5",
-    "time": "2026-12-01T10:13:54+00:00",
+    "time": "2026-12-01T13:12:51+00:00",
     "sentiment": "neu",
     "event": false
    },
    {
-    "title": "The New York Times. . Record-breaking demand for gold is fueling a boom in illegal and informal mines in Madagascar. The conditions in those mines are contributing to a surge in tuberculosis. - Facebook",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZllOWTlTWC1VVWlISmw1Ul9FOWRLNC1IWU9qOURVS05KN190amJQUTlvM0JvZWl3Z0FIRUhXM0JiZ2ZvQUYzZmRfMHZXdEt3UHlPVGFBTzZEX3NiZFJCYlNFWlRtdld6U1dtaGpHWVdYMWs3OWtDRW1tRXExSzZ5QWxOX3NKWEpIVklDdDhUNDRDYy1vYTVrUENhNFdlVXJpOHMzMVFlRmRHMU5ZZGlUVi0wQVRCZ0RSLTlMNV9ZODhQMU54emREbEUxWHp5ZEpSOHY4?oc=5",
-    "time": "2026-12-01T07:10:03+00:00",
+    "title": "UBS cuts end-2026, average 2027 gold price forecasts - TradingView",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcmJYOWFZYXBtUlRzUGpCSEl5bXN6UzdzNlB5cG04c1huLTZTNTgzVV9oV3BBVXBYcjJhOExyX2hZcGlqV0hVYmxPMmJnUDJvTXJtVnZGVmw1eUdPMEFHc3AwaklpaXhKTkgtVmZnRlFrQ2Z2VVUwZ1J3amRvTV9McnNCNjM2c2FYM0xQX1lTeUxmQXFDc3A1WFozODlYQS1kZ0NnV3BVYkFVX2FtMlRDUzNjN09qYmUyV0pPNnJ3?oc=5",
+    "time": "2026-12-01T14:25:50+00:00",
+    "sentiment": "bull",
+    "event": false
+   },
+   {
+    "title": "Gold price consolidates while buyers defend support and momentum remains mixed - Traders Union",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPa05uYkxUaExrcDR4VTh4V1pjcEFLcmdqbTFQTTNsbHdodmtpMC1McHRGbjItWGxxMUY0My12RUtxWHdVdHV6dzF4Q3lYc0Z0TFBSV3ZlWFB2Y2lzZHJpNEdzZzY1WjR2ZVhmQzI2b21reXRXNGROZktfNm0wU1JhbkIzZlpsTm55Z05LWTVNOUdrRDg?oc=5",
+    "time": "2026-12-01T09:07:29+00:00",
     "sentiment": "neu",
     "event": false
    },
    {
-    "title": "Gold Price Forecast: Why I Remain Bearish as Fed Hike Bets Rise - FXEmpire",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRzRXaEw1Rk85NmNkdUdVYTV0MENpMTV5NE85d29DNk5QN0UxcFdJelp6VHpyZnFIbWdjSURGNllJSS1YVWFnY0lSRG9tYm1FMGpPS25IbjRON3NRQk1wWUUwZk9oNkVld2ZNdHRMcExxV0E0aUlwNUVaNTkwLVFsQlNMVy1ndFRmcE01WUgzZ1R6Ui1fOWhBNk5aenk0SDJfY3ZCckc4M05LaVNUT2M0QnNzYw?oc=5",
-    "time": "2026-11-30T14:44:42+00:00",
-    "sentiment": "neu",
+    "title": "When Gold Slips, How Far Does Hecla Stock Fall? - Trefis",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZ1NHNkQ4R2lMeGNPX0RaZDJBSk8yVFAtdGRDYlpqdmtMZ0lubnpXSVA2WlFnN21OTVFacWx1RVQ5R2hmemd1VWRBazRJTzdXbU1LNmVFaDdES0JlQ21ueVZNX0RvRXpJYUZiSnp6U0s1aHJqS21vQjE3ck5tUEt3TTg5eU9CRDRPdDlOQV9oNHB5M1hKNVZ4dTR3NE1oaDR5ZzhnUlZITQ?oc=5",
+    "time": "2026-12-01T13:37:50+00:00",
+    "sentiment": "bear",
     "event": false
    },
    {
@@ -117,30 +138,9 @@
     "event": false
    },
    {
-    "title": "Gold Price Tests Correlation with Tech Stocks as AI Rally Extends - BullionVault",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbk1KYy1nbHVKOEpjSEctWktmelBpV0dhLWpfSlNQZjVPQ29nZm9FajJJNWthRnI3WGpIR01tRURRNkJKVGNqSTRTVmEyd0x4c1JZTHl6M2ItVnkyWTltLVM1XzR4cEwxMmhyM0Uxd1F3OUlabHlpekIwSVVxeGh1bk1CMVRQQ1dk?oc=5",
-    "time": "2026-11-30T14:16:56+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Gold Rate Prediction in India for 2026, 2027 and Next 5 Years (XAU/INR) - LiteFinance",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONGk0cTF4RlY4U3dDbVZkT0VfcElNbTU4UTVOWUFIdnFzRWlWUl9kbVlQRV9nRkJsckg5aC0wT2sybjI4QVZ1a0ZRYmNqZnExSzlrdS05ZlFRWGllSHpnTW5tLVRodTF3S1J3aFhtMVBQR1RRS1hZYXo5SmFyOGFHSnJzcGZ6N25SMk1ueVFaUWZodw?oc=5",
-    "time": "2026-12-01T10:53:33+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Gold Trades Mixed as Rising Treasury Yields and Federal Reserve Rate Expectations Limit Recovery - Yahoo Finance UK",
-    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZVluNllpRHlOdGlTUHZLYlNscDA1djliNTl6d1FwbUhDN1RvcWhzRVkzYnZhOEdnZmJyMVpZLXNnbFh4VlpCTDE4eVM5WUpSaTl6Tmc0X3VneU13d01ETWVQYWJTNlVpTV9fVVI2bUJfM2xsemt0VjRFUldkRVQ1eXhKWUtIV1FQMVE?oc=5",
-    "time": "2026-12-01T10:26:43+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Gold price rises by Tk 6,823 a bhari in 4 straight hikes - New Age BD",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYVFDMnQ3SHlKQ0Qwak9vbDJ1VHZ2QWNLYWJuTXplTjFLaTR0R1NmT1lBMm9ac3FZeWF5dkh1aXlHaTUtNXpfejNaT3I5dW9kdE4ycVR3dm5QVW03MUptTGs0R29GeHg0ZHJJaXRnanBhXzhrVlpQNVY2aUoycFFZSkx4YjcyVXF1MndHVUIwRUVpQnRSMXRDa1pSWWlwR0ZVb1E?oc=5",
-    "time": "2026-12-01T05:38:49+00:00",
+    "title": "Thor Explorations approves Douta gold project development after signing Senegal mining convention - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMVFLblRNQkpBY0tYbHJpc3lsNGRDUmtha3J0TUVIQnN2NU9URjRIVVZ4bk1XSkZVVGdzYUw0VTZMYXBzU0RiRU10TFZNTzJwb1pyM1NNT2JqWHdNaXd5Q0luQTFVcWFrWGRmM1VfM2lYVmNFVHpfMS04dTFkNW1IVi02cFhTcHZuUVhHakdBbFFhYnpYUDF2Wk1CUWcxdGZ0SEx4WllFc1V1UUE?oc=5",
+    "time": "2026-12-01T13:40:00+00:00",
     "sentiment": "neu",
     "event": false
    }
@@ -161,7 +161,7 @@
    "t": "Momentum agrees without being stretched"
   },
   {
-   "ok": false,
+   "ok": true,
    "t": "Price is near the 50 average, not chasing"
   },
   {
@@ -170,9 +170,6 @@
   }
  ],
  "series": [
-  3720.1,
-  3721.3,
-  3715.4,
   3709.8,
   3674.3,
   3685.2,
@@ -319,6 +316,9 @@
   3674.7,
   3672.2,
   3679.4,
-  3685.8
+  3685.8,
+  3689.9,
+  3669.8,
+  3677.4
  ]
 }
