@@ -28,10 +28,10 @@
   "edge": true,
   "optimized": "2026-11-29T01:07:55.215918+00:00"
  },
- "updated": "2026-12-01T04:01:08.233751+00:00",
+ "updated": "2026-12-01T06:19:51.738316+00:00",
  "demo": false,
  "symbol": "GC=F",
- "price": 3655.0,
+ "price": 3659.5,
  "status": "active",
  "session": {
   "filter": true,
@@ -57,14 +57,14 @@
   "net_pips": 0
  },
  "news": {
-  "score": -0.17,
+  "score": -0.08,
   "event_risk": false,
   "items": [
    {
-    "title": "Gold Price Today: Gold Falls 1.78% on November 30, 2026 - USA Today",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOUZYb0syYTJ0SS1Pd2xJeUdqWmlnOVU4SXg2QTVRN0Q4U084Zm0yb0xJOUhnUnhJR0JHZm1VdW1SZlF2UlR4OWVaOV9ocWtNMDFHVVZmZ3hXQ3BielgwLUxKVUhDX3B6T202aVJTVkV2dDhSYXZxWEVQUGx5Z2dsT0wxSEFFbHp4MVR3YUFVQzlRWU93NFRXWW1mdV9yM01XT2dF?oc=5",
-    "time": "2026-11-30T21:04:00+00:00",
-    "sentiment": "bear",
+    "title": "Gold Price Forecast: Why I Remain Bearish as Fed Hike Bets Rise - FXEmpire",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRzRXaEw1Rk85NmNkdUdVYTV0MENpMTV5NE85d29DNk5QN0UxcFdJelp6VHpyZnFIbWdjSURGNllJSS1YVWFnY0lSRG9tYm1FMGpPS25IbjRON3NRQk1wWUUwZk9oNkVld2ZNdHRMcExxV0E0aUlwNUVaNTkwLVFsQlNMVy1ndFRmcE01WUgzZ1R6Ui1fOWhBNk5aenk0SDJfY3ZCckc4M05LaVNUT2M0QnNzYw?oc=5",
+    "time": "2026-11-30T14:44:42+00:00",
+    "sentiment": "neu",
     "event": false
    },
    {
@@ -75,9 +75,30 @@
     "event": false
    },
    {
-    "title": "Gold Price Forecast: Why I Remain Bearish as Fed Hike Bets Rise - FXEmpire",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRzRXaEw1Rk85NmNkdUdVYTV0MENpMTV5NE85d29DNk5QN0UxcFdJelp6VHpyZnFIbWdjSURGNllJSS1YVWFnY0lSRG9tYm1FMGpPS25IbjRON3NRQk1wWUUwZk9oNkVld2ZNdHRMcExxV0E0aUlwNUVaNTkwLVFsQlNMVy1ndFRmcE01WUgzZ1R6Ui1fOWhBNk5aenk0SDJfY3ZCckc4M05LaVNUT2M0QnNzYw?oc=5",
-    "time": "2026-11-30T14:44:42+00:00",
+    "title": "Gold Price Today: Gold Falls 1.78% on November 30, 2026 - USA Today",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOUZYb0syYTJ0SS1Pd2xJeUdqWmlnOVU4SXg2QTVRN0Q4U084Zm0yb0xJOUhnUnhJR0JHZm1VdW1SZlF2UlR4OWVaOV9ocWtNMDFHVVZmZ3hXQ3BielgwLUxKVUhDX3B6T202aVJTVkV2dDhSYXZxWEVQUGx5Z2dsT0wxSEFFbHp4MVR3YUFVQzlRWU93NFRXWW1mdV9yM01XT2dF?oc=5",
+    "time": "2026-11-30T21:04:00+00:00",
+    "sentiment": "bear",
+    "event": false
+   },
+   {
+    "title": "Gold Rate Today in India, 01 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oS1doakpSUWg2blRCZGtNeWp5UXFadUo5cVZtTzd5bzBsdHNnUHlsTG9KVEN5UGVMaENmNVNDSGxrVmVLaHgtYWRPeEE?oc=5",
+    "time": "2026-12-01T04:06:47+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Gold, silver prices today, 1 Dec Tuesday: Check 24K, 22K gold, 999 silver rates in Delhi, Mumbai, Kolkata and others - Livemint",
+    "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPazZfUjZLa3NON1lGMDExMlcyMTAwY1pIN092VTZQZE1yczBFc3N3UUpQZ0hrTzl2OVVwMVpTWTQwVkR4bVdHMlBxMFdZeFBKdE1ZQ3N1Y1V2NjBFMVFYNnRadGx3b3BQYS1TSHh2WnFLX2RhZlh1Q1hHb1B3M21SMTdWRFNNSWZXbWNReUd1ZDB4aVViYk9IVzV4SXl0ZzA5dy1BRi0tT1hHaktHT0pqMHBTbEd1TlREcktiRDVfWHAwUHFWRXBvZGRDOXd1Zy1hUjBvTWRWNTg0VFVqaVpxNDRaRTI2YTBTNDJuMjdmSmgteGRqRHcyamY1Sm1tRWFDVG9nbDVQSlHSAY4CQVVfeXFMTms2SmR5SzJZejUyNlgwalMzd0pNbkZza1lMWk9mTk1FTF85clpCY2F2Vy14V3g3enktU0RCbWFBbFpLY0tjQVJoOFBWcHBveW1BMGFSR0R0MGdzS0UtT2FmNE9hRHlha3FxaGxaY1FuT0VkTU9qRmZFQnJDbUt4WTdXQ0EyM2xYbmYxMnppRkJnZncxMm10cDJTc3NGZDF0M3R0TmpZUENqcFZybTVhNk5BMVRyVDNJREZfdzdRZFFTdDVNQmEyYXptbEE3TTBBSFRsLVVoZGFOcndkVzlZSm5YVG5BY2MtWFcyeDhFM2UzTEhIWjNHRGN6NkpsY3MwTERzT2hxYmpJUVN1S3d3?oc=5",
+    "time": "2026-12-01T03:49:44+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Gold price rises by Tk 6,823 a bhari in 4 straight hikes - New Age BD",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYVFDMnQ3SHlKQ0Qwak9vbDJ1VHZ2QWNLYWJuTXplTjFLaTR0R1NmT1lBMm9ac3FZeWF5dkh1aXlHaTUtNXpfejNaT3I5dW9kdE4ycVR3dm5QVW03MUptTGs0R29GeHg0ZHJJaXRnanBhXzhrVlpQNVY2aUoycFFZSkx4YjcyVXF1MndHVUIwRUVpQnRSMXRDa1pSWWlwR0ZVb1E?oc=5",
+    "time": "2026-12-01T05:38:49+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -89,16 +110,9 @@
     "event": false
    },
    {
-    "title": "Gold Rate Today in India, 01 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
-    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oS1doakpSUWg2blRCZGtNeWp5UXFadUo5cVZtTzd5bzBsdHNnUHlsTG9KVEN5UGVMaENmNVNDSGxrVmVLaHgtYWRPeEE?oc=5",
-    "time": "2026-12-01T01:09:47+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Why Gold Prices Skyrocketed: Uncovering the Key Reasons Behind the Recent Surge - 36Kr",
-    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5QeG1pTjNacDBOdnlfRmg2aE05bDkweU1qdnF2R3VjaWFDaHo1M3JkY3JidVJaSUhtUGdVVXNmUEtxSmlYdEFLSXJSZ2ZISEhIeUdJ?oc=5",
-    "time": "2026-11-30T08:12:07+00:00",
+    "title": "Gold Price Analysis Today | Forex Gold Analysis | XAU/USD Analysis - December 1, 2026 - Mitrade",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcGYwUzdyNnZXTGk1SGVkSWxac0pjS2k5WlRiRFcxcG1NY0pYbFhza2JuZ19DcGxvcHF2dm9KRXhHM01iZkdwYmM4SWNVNVBJWFJ2RENtMlVJS3EydEV2bENraDcydTRXd2xnSGNjaUVPSEJybEU3SEJ2bzE5TjdjQnpXdHVjNUs5RFRILW16MnpQWE13NjhlczB3?oc=5",
+    "time": "2026-12-01T02:11:19+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -124,23 +138,9 @@
     "event": false
    },
    {
-    "title": "Fed Rate Hike Odds Hit 95%: Is GOLD Price Headed for a December Crash? - Cryptonews.net",
-    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5qMDZLckFLejV3TTF3N1ViU0pkY2RuaEFzcUJFdVFLZkh5UzVvNUlSUU5EbVJFT2V4SS1VX1Z2cWpwWUViSVlYS29lUUtJRTRrTHRtRmNXTnU?oc=5",
-    "time": "2026-11-30T22:58:21+00:00",
-    "sentiment": "bear",
-    "event": false
-   },
-   {
-    "title": "Why Has The Price Of Gold Declined So Substantially? - Forbes",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeUpSc2N4MmVlX1pwQ3F6Y3p5MGFiaFdMRVphcnYtMFVheEZQcnBYMWo0RVlGaG5FaTJlUWpaRm83Y191ZXF2QXpPamx4VWFOVjhWMUFjeWQ5eHNUS2kxUFp0SUdPN2ZzUnZpMWtlOU51SHM4TU54OTBVWWVvcVhYTGM3SmVybVc0NDBsMVA3SVBrZjhsc3JTaGtYVHpBOW5nZVJBYw?oc=5",
-    "time": "2026-11-29T15:00:00+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Gold prices today, Monday, November 30, 2026: Gold prices finally post weekly gain despite expected Fed plans - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOQXN3Uk9yYWRiNDJFcHRyM1pORVdINzJVLUZRczk5MDZEN0xJWFpxV3Q0ZV9LNEJCUmtMMElnNFRFYnlweC1rbHNRYlRaRHpnRXk0TWJ2RU4xTTdONFFvNmVsekwxQlExbzctcko1cnhIem9rV3Y2cmFHeTlrNVFkeGR5c2lUeUFHUFhfWEYtNkRQUUNjazd4eVBhY2VndHcyWEpkVkVUNEVSR09WSWJ6US1FRjJTRTNfZkFVTWxnT01XT3NPMFRncVhtOGFxZmlLT3FiTUdHZlkzclRzMTBHbndoNWhsWWU5eldLeUJDNUowcTFrMG5NU2Ntcm9ieUQ4eGZWeEs0ajZKNHU4SlE?oc=5",
-    "time": "2026-11-30T12:22:31+00:00",
+    "title": "Why Gold Prices Skyrocketed: Uncovering the Key Reasons Behind the Recent Surge - eu.36kr.com",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5QeG1pTjNacDBOdnlfRmg2aE05bDkweU1qdnF2R3VjaWFDaHo1M3JkY3JidVJaSUhtUGdVVXNmUEtxSmlYdEFLSXJSZ2ZISEhIeUdJ?oc=5",
+    "time": "2026-11-30T08:12:07+00:00",
     "sentiment": "neu",
     "event": false
    }
@@ -170,8 +170,6 @@
   }
  ],
  "series": [
-  3721.3,
-  3724.2,
   3741.4,
   3734.2,
   3738.4,
@@ -319,6 +317,8 @@
   3637.4,
   3616.8,
   3641.4,
-  3655.0
+  3666.6,
+  3664.3,
+  3659.5
  ]
 }
