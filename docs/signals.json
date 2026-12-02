@@ -28,10 +28,10 @@
   "edge": true,
   "optimized": "2026-11-29T01:07:55.215918+00:00"
  },
- "updated": "2026-12-02T16:21:53.859867+00:00",
+ "updated": "2026-12-02T19:00:34.234969+00:00",
  "demo": false,
  "symbol": "GC=F",
- "price": 3675.5,
+ "price": 3679.6,
  "status": "active",
  "session": {
   "filter": true,
@@ -57,13 +57,13 @@
   "net_pips": 0
  },
  "news": {
-  "score": 0.17,
+  "score": 0.08,
   "event_risk": false,
   "items": [
    {
-    "title": "Gold price today, Wednesday, December 2, 2026: Gold prices hold onto weekly gains for third straight day - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQblk2ZEtucjVhMXVubnVaUEZDWXNQU2pUbVhoMGR1Z2ppcEFfRi03bEwxT0NnSk11ZEFLTUowSEJxNER4bTE1MEpqZ0NjcnJpWkczamJhcVIySW1JWWl4aEFtQnBkVVZNLWhKSEZGeUZfRDlIYmtOZGVoQnhST3dyMW5QRmJORENvdXBETkRxY3BMQVFuRElBUnBhOWVDR043S1NNWG1yTXhpSTNXS0ZXWnFacjRhUlBBMzRkZmNuUngta2x2QmFpOVVnZlMxRzVqaF9ENEdUcGM2RlgyU1J6eFRUZW5WdUlVbXFXY1BtSTZFSmdZWXQta19DUWdDY25qR2hWRE0zMA?oc=5",
-    "time": "2026-12-02T12:34:44+00:00",
+    "title": "Gold Feb 27 (GC=F) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBCLWFGVVBHUGF5Q2c0b1o5UTFKT0M1RWtfQS14aDl1SDdPR2t6eHFLQnkzbWU3MFhGTHQ1Mk1tWmpjVk9zYWpvMGRKVUhmeFk0NFhoUg?oc=5",
+    "time": "2026-12-02T07:56:14+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -82,6 +82,13 @@
     "event": false
    },
    {
+    "title": "Gold price gains as soft jobs data eases higher-for-longer rates outlook - Mining.com",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWmtMaTdQWG1kLURLNXFiUGNwSmRlaEJNS3RTRjFnYlM2ZGFYdUpyeXpsRll5SVVPSWlZQTliMThFc09oUGlIVGR3SzZOb05rd1EwWDVnRjBWLU5hTnhDTTIyT29lUlRIRzFweDB3WXFfVFZ5VmQ0aDMtaU5VYy1jRWF6LWdiWk1DUTNkbUdsV1A4dE5MV0FwRzltLXJRZTVydkE?oc=5",
+    "time": "2026-12-02T17:53:22+00:00",
+    "sentiment": "bull",
+    "event": false
+   },
+   {
     "title": "Gold Price Forecast: Dollar Breakout Tests Recovery as Yields Climb - FXEmpire",
     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQnA5WFdaTF9jN3ZrLWNtZ3dBQnFVcGJSaW9PRXp3OGxnU3p1djQ2RlVGMUcxbnpOWmJkV2pQV2wxNzJXaGF4RXgyNkF2SVkwQ0t1ZHFpUi1iYmVzamQ4c0pfZi1ZLTZ0d3lJUTJlUzUxNnVtdjNMWlNSY0N2TFlaOFZDelBPcU9CYW5XcExWRmlvNGtUQXNHOVpGNEg2Q1dvdEFUS0I2ZHdwSWZEdVVsTzFyRUtBNk5Y?oc=5",
     "time": "2026-12-02T04:20:00+00:00",
@@ -89,30 +96,9 @@
     "event": false
    },
    {
-    "title": "Private Investors Reload Gold Holdings as Prices Crash - BullionVault",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYjM0X2cyZmxqM25zN1FjSjR1TC1MbGhUY2M4VEhxRTN1Ui1jQkgyWVJVaURRa3hRc2VJcnVoR1VNWUw4ZXJCNXBzQk1VY0JjZFN3d3VMamVPUmhmMjF3T3RwX0UzLVdZcFlmU3VNNEFqRUxWbEFSa3VkcmxqV0FuZk1tdmtRZS1abTBVNkdxSzlFaml5Z1Vn?oc=5",
-    "time": "2026-12-02T11:00:45+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "UBS Group: Year-end gold price target lowered to $4,250; long-term outlook remains supported by central bank buying demand - Moomoo",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSUtIeDFkem1XZDR2YXVsM05FQ2trSUM4SDVEX0wxWXE5VDU5b2ItTkQ5eHYwZ3NwTFVXSUZjTHJFbGl4OF9ZTll0QzF4bWhyeFd1NEZLdEZsb1dZaFpxOC1zNi1mRGJaMUY3MFRkczdlRWQ5cnhPamc5Z2VaLUZWNzRsRElaZUFMNUoxbzdQWTNKa1BlTVB3SGowZnM?oc=5",
-    "time": "2026-12-02T12:10:27+00:00",
-    "sentiment": "bull",
-    "event": false
-   },
-   {
     "title": "Gold prices trading near session highs as ADP says 76k jobs created in November - Kitco",
     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWVhoYTMxdlp6SDZlb21wZGFSSE9zUVJQT2xGbWZwYU5UaWlwYkhSckFweXpabE1INTMyN0czSnBpZkFWeWdGeHpNa0g3MWRsN3BMYVU2ckdqQ2NpWHMwaTdLdXNjRzBmbjBWSGhwSlpfUV9QTHRGT194UlFRMGtfOWFQQ2hjb2x2anc3a3dmWVJKS1hiN3VJdG5NdlVmNVNQcGR3WHpjRlpJbnJFLVppWDhUaVBISjhSZ0VJ?oc=5",
     "time": "2026-12-02T13:21:56+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Gold price forecast: Will prices fall further or rebound after recent losses? These factors can influence rates - Livemint",
-    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPQXB0a1pyN21zUXMtZWUwOVYxbGh1bEVWS3pXcXI1dUkxd3hLV0VHZlA1XzF1dFRhRGlSWDJDM3BVNDNBLWRQeERHUVpTUTNqV2Y3SG5PNlZhVUNKNWlaaGdyVUpNOWE1SmgwaUljZldReGgwcXBfc09UM3FPU3VtaFRCc2lHSTI4NUo2eEtTa3FnOEZuMjU0TVoyby16T1Z4cmY5Z0JHSlBXUnlkRTEtYjVxb2hnU0phOUZmNTVaMHZub1dDNnhMMXVzYlJOVWhNb1FKZnM3UVVQRDduVzdzZXcxNE5iM0x5Yi1jMEtGVEQ4d9IB9wFBVV95cUxOdlhFX3pFQUh0aWdTSktmMmRzaXp5RjkwRGxVdFlfdDR4UU1mdHIydy1fME1qZFNVU3ZfN2ROTHFfWUJvemhRSmQtVXM0VUVYQ2RTVnZld3Q3V2FrbWE3Rnl6QTZqRTEzRkowNExJUGFSaWNtMlg5djM3RHF4RlhRYkZ5WG9qeDhmaXZrMS15bjRZdDUybUVzZm1ZODFLeHVzUnhpZUEzWjBLenp1VXh3UlI5RWRibGZJTWtlMHNLSGY2ZDJCb2p1YXl2T3ktbndqSVdaVVY4T3oxNGxwZkdPeTg5MG5SN1RTNnRwcXlSOGtpczhmWU13?oc=5",
-    "time": "2026-12-02T08:34:53+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -124,10 +110,24 @@
     "event": false
    },
    {
-    "title": "Gold gains as soft jobs data eases higher-for-longer rates outlook - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPR1NLQnZqSmVvbDNiZWlqVG9SaEdka0U4U2JneW14dGNMNU5DNXczZFhWam9QR0o2cVkybXVCYUpzU1pIbTJwb05aYTllXzRmN296Z0VyWTQ4dlVaNVk5Y2xIQUhqZF9xV3Nra0JKT0NvUk1tQUxxM0tiUWZqOGVfZzFLLUI4TExnOGVXYTVhSk1fa2lh?oc=5",
-    "time": "2026-12-02T03:14:00+00:00",
-    "sentiment": "bull",
+    "title": "Gold price forecast: Will prices fall further or rebound after recent losses? These factors can influence rates - Livemint",
+    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPQXB0a1pyN21zUXMtZWUwOVYxbGh1bEVWS3pXcXI1dUkxd3hLV0VHZlA1XzF1dFRhRGlSWDJDM3BVNDNBLWRQeERHUVpTUTNqV2Y3SG5PNlZhVUNKNWlaaGdyVUpNOWE1SmgwaUljZldReGgwcXBfc09UM3FPU3VtaFRCc2lHSTI4NUo2eEtTa3FnOEZuMjU0TVoyby16T1Z4cmY5Z0JHSlBXUnlkRTEtYjVxb2hnU0phOUZmNTVaMHZub1dDNnhMMXVzYlJOVWhNb1FKZnM3UVVQRDduVzdzZXcxNE5iM0x5Yi1jMEtGVEQ4d9IB9wFBVV95cUxOdlhFX3pFQUh0aWdTSktmMmRzaXp5RjkwRGxVdFlfdDR4UU1mdHIydy1fME1qZFNVU3ZfN2ROTHFfWUJvemhRSmQtVXM0VUVYQ2RTVnZld3Q3V2FrbWE3Rnl6QTZqRTEzRkowNExJUGFSaWNtMlg5djM3RHF4RlhRYkZ5WG9qeDhmaXZrMS15bjRZdDUybUVzZm1ZODFLeHVzUnhpZUEzWjBLenp1VXh3UlI5RWRibGZJTWtlMHNLSGY2ZDJCb2p1YXl2T3ktbndqSVdaVVY4T3oxNGxwZkdPeTg5MG5SN1RTNnRwcXlSOGtpczhmWU13?oc=5",
+    "time": "2026-12-02T08:34:53+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Gold Price Analysis as Buyers Target $3,920 Ahead of December Trading - Brave New Coin",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNLV9xUEtxX3BpSGRYUXlGNHhUenBXMU9rY0MtVTdIYWktSnFGem5tNEdzMW5hdkkzSWdNTnlrWVJFZ1NpNTJTQldBeGJJZnBDQUxDbmRQaUNwUEhqSzZieVZTN1EtM2R1RHVKRHRXLTYzMVZOVlBSSElMRGVWbjVuWUxsTGxJSDU2TXVNWThiYkwtZG8yYUdlWURjb2VldTM3Z253?oc=5",
+    "time": "2026-12-02T12:12:08+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Gold price rises by Tk 3,149 a bhari after morning cut - New Age BD",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYUZKODZrM2c4QTRVRUd6QTNrb0xNbFBtTGh6eXN3ZFN2cE5BeUV0NWhiSFB4aWNEa3ZUZDRWcDhzaWQ3MFlMMWtVVmphY3ktN0VCUFg2ejhGNUZtdFZOVW5KaERyX1VUMGc3YkNlcEt5c1hETUVpcWdOeWsxUmJwbTF5ZzlSSmI0ZjJibzhLRFFOS3RhOUpEMVpsWE9EeW8?oc=5",
+    "time": "2026-12-02T16:52:01+00:00",
+    "sentiment": "neu",
     "event": false
    },
    {
@@ -138,9 +138,9 @@
     "event": false
    },
    {
-    "title": "Gold price outlook: 8 factors that could determine whether prices fall further or rebound - TradingView",
-    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOOGt4Xzl4d2ZPcW13eFdNQWtFQ0c0cGE3RHpva0kwb1VfQnhpQ2FmYW9XV0xNcXE4NkpTVUoySklkNW5uWHVQX1pxRVhtNkhuU2N0S09qMk84dGZ3bWxja0FlbU0zQXVKc08yUjRNVE92TDZYWDJjRm9RaTFfVUg5Y2h3MkZRbWVtMkVraWp6dTU2ZjdfckxONldITENhdzZueE9iWFBuVk9icnk0M0lLSWpKem5YakduSFFEY3JGcWRIbm91QVJBWXgyaFlPdG5TSlhiVWR1X1Z6WmJ2SmJMLUhYaEFCUQ?oc=5",
-    "time": "2026-12-02T10:55:27+00:00",
+    "title": "Gold Price Forecast \u2014 XAU/USD ($3,658) $3,785 Upside Target on Hormuz Haven Bid - TradingNEWS",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOclp2ZlpuampVN19TdEcweDYtbWh5cTR3c1hHRUlkT1FJV1p0SEVreGJlR29NSWZObmNxZkVZX2ZpMk5yMXlFVk8yb3RGa2xWYW12cUVsZGhNZDhpcS11MUlaRUEzMUVzWnZPeVlqQ0lJdWZoSXhTcXc2MjhFRzhIR0pzU05XWDA1NXpJRnh2TnhPcVFBcHpKRHgzVEZlajdtaDdha0tpSEh3RUgwLXN5ZXJaelcxUHRrb0E?oc=5",
+    "time": "2026-12-02T17:38:12+00:00",
     "sentiment": "neu",
     "event": false
    }
@@ -153,7 +153,7 @@
    "t": "Trend agrees (50 average vs 100 average)"
   },
   {
-   "ok": false,
+   "ok": true,
    "t": "50 average has sloped the same way for 20 candles"
   },
   {
@@ -161,7 +161,7 @@
    "t": "Momentum agrees without being stretched"
   },
   {
-   "ok": true,
+   "ok": false,
    "t": "Price is near the 50 average, not chasing"
   },
   {
@@ -170,9 +170,6 @@
   }
  ],
  "series": [
-  3578.9,
-  3551.9,
-  3547.5,
   3531.7,
   3535.6,
   3524.7,
@@ -319,6 +316,9 @@
   3665.5,
   3686.3,
   3684.4,
-  3675.5
+  3675.5,
+  3672.4,
+  3681.1,
+  3679.6
  ]
 }
