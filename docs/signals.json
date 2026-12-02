@@ -28,10 +28,10 @@
   "edge": true,
   "optimized": "2026-11-29T01:07:55.215918+00:00"
  },
- "updated": "2026-12-02T04:23:09.516681+00:00",
+ "updated": "2026-12-02T07:19:58.337135+00:00",
  "demo": false,
  "symbol": "GC=F",
- "price": 3611.9,
+ "price": 3632.8,
  "status": "active",
  "session": {
   "filter": true,
@@ -57,13 +57,20 @@
   "net_pips": 0
  },
  "news": {
-  "score": -0.08,
+  "score": 0.0,
   "event_risk": false,
   "items": [
    {
+    "title": "Gold subdued as investors await US jobs data - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPR1NLQnZqSmVvbDNiZWlqVG9SaEdka0U4U2JneW14dGNMNU5DNXczZFhWam9QR0o2cVkybXVCYUpzU1pIbTJwb05aYTllXzRmN296Z0VyWTQ4dlVaNVk5Y2xIQUhqZF9xV3Nra0JKT0NvUk1tQUxxM0tiUWZqOGVfZzFLLUI4TExnOGVXYTVhSk1fa2lh?oc=5",
+    "time": "2026-12-02T03:14:00+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
     "title": "Gold Price Forecast: Dollar Breakout Tests Recovery as Yields Climb - FXEmpire",
     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQnA5WFdaTF9jN3ZrLWNtZ3dBQnFVcGJSaW9PRXp3OGxnU3p1djQ2RlVGMUcxbnpOWmJkV2pQV2wxNzJXaGF4RXgyNkF2SVkwQ0t1ZHFpUi1iYmVzamQ4c0pfZi1ZLTZ0d3lJUTJlUzUxNnVtdjNMWlNSY0N2TFlaOFZDelBPcU9CYW5XcExWRmlvNGtUQXNHOVpGNEg2Q1dvdEFUS0I2ZHdwSWZEdVVsTzFyRUtBNk5Y?oc=5",
-    "time": "2026-12-02T03:31:00+00:00",
+    "time": "2026-12-02T04:20:00+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -75,16 +82,23 @@
     "event": false
    },
    {
-    "title": "Gold drops as dollar firms; US jobs data in focus - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPR1NLQnZqSmVvbDNiZWlqVG9SaEdka0U4U2JneW14dGNMNU5DNXczZFhWam9QR0o2cVkybXVCYUpzU1pIbTJwb05aYTllXzRmN296Z0VyWTQ4dlVaNVk5Y2xIQUhqZF9xV3Nra0JKT0NvUk1tQUxxM0tiUWZqOGVfZzFLLUI4TExnOGVXYTVhSk1fa2lh?oc=5",
-    "time": "2026-12-02T03:14:00+00:00",
-    "sentiment": "bear",
-    "event": false
-   },
-   {
     "title": "Gold Price Today on December 01, 2026 - USA Today",
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVHFNT0NqX3IzLVV1ZUZXdG1RYU9QVHU0ZDhfT282MWxkaUFSVGp6em45Q3NqT1ZGdllvbkV1dUhxTml0aS1xYnAzeENYUXpmY3NGdFdlZ1VRbzBnNkoxOUdqTUdDY0lwN3dTSTJnaURHY25ja1QydjB6bzhjRDcycG1RaFJhc1ZsaWJpVDhLNHpBeWJBcnJ5MWJNUC1fOHI4YzRz?oc=5",
     "time": "2026-12-01T21:05:00+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Gold, silver prices today, 2 December Wed: Check 24K, 22K gold, 999 silver rates in Delhi, Kolkata, Mumbai and others - Livemint",
+    "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNTk9XMTlya1JkM3h5cFJRTGcwa1hYeGhva2gxR1VjQUhwQTlEZWk0N2xzSEV3a1VFcThSRzY0X3ppal9Oa3gyMS1aN0NGUGgwSFMzSm9GWm5mLTFJRFpRTmM0R214ZzZZLVlseGdlMTZFMzB2dm5aOE4yUWx2ZG04QWpvdTF1X0M4WURoaVJzMi05dFlHWXloMmJjVlZkcTVrSWF2SWF5UDh1R3ltNkMya3VBNFpvZ0RHNGRWTTNVT19LWm1McjJPM2FmS3dGT25oeFJOWU9uMEZscm5tN2I0a0dFSlZSa2dGMXpsajFHZXo0QmY1V2RxLUZCX3AzbTF4QjRVbUl3bkFOQdIBjwJBVV95cUxNeUNsY2RpS2U5MEM3cWNlLXlQeHllQjdPS01pV25VUGhnTzZNdDFHYnpKRU44MkU2aURWRVhYd2xsc2ZsOVNlRkF4SjBBMEp6anB6VFBLcUV1SXZRVEE4OWtXaTRrQUttZ0JYTHVmOHdSUmQzT0VNTGNuQm03Y3dnMktaVXcyVnJMQmk4UE5wLVpxVTczUXBGMy14bElKV0o3TUNfS3lfRkVPNENMbzBlb3NOcjdVeGVFbXhwbjVzY0xlT01tRlEzSDRhRXJrNTZ4UzBzLXlHX041X1dneDBZczFfcFBwSU4xUW1kazJfUDFNa09qMlpNUkgzb1laRVl3dFdpNVRFWXdtNlRoc0lz?oc=5",
+    "time": "2026-12-02T03:52:47+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Gold Rate Today in India, 02 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oS1doakpSUWg2blRCZGtNeWp5UXFadUo5cVZtTzd5bzBsdHNnUHlsTG9KVEN5UGVMaENmNVNDSGxrVmVLaHgtYWRPeEE?oc=5",
+    "time": "2026-12-02T05:42:49+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -110,13 +124,6 @@
     "event": true
    },
    {
-    "title": "Gold price forecast: Why this strategist sold gold above $5,000 and expects prices to fall to $3,150 after a rebound - Livemint",
-    "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNVXBrYmR0ZFJLbzhwd2UtR3BoMXFmRHQ0cklvSjV1SUhwY1RsZ3VkaE1fT3RkYXB4NG1GS3JpM3dwRGROVmY4ZDNDTEI0cUFaMUFDblQ4dXFWQVVfb2wzaC1takJlOTBmbUhKUGp1Z281Q3VFejNGaGhuakhfUWdrQmxYOHVqTlJJNkhxYkZ2OW1neDMwUlhTYnNXMDlHZWtXSHpZWmFWNGc2Y2k3MFVpc21mWTg4Nlp3eUdKRWxrYThwMzJZalhOLWZmVU1wMTl2Y3JWNFJtVzNVRkFZOFIwQ3BwWmVqNUpUS3NDVjRPd0tmNV9VdlF3RWhQYm5pTnpZQm16OVRwYzNnVmRNQkHSAZMCQVVfeXFMT1QxZktyVm1NTl85M1lHTWpXMDZhRFBVU01wTTBEUmVkLWJZaldyX0hGSTZQdnM1dHFKSDdCbnZPOHFmYXFHRDNTS29iU0EySWJiWWd4SlYyeklSY3dCRzBuYnZZT2M2UTVFWHhDbmtiNF9sRUEwbXljMmpZa09Ba1dlM1VqMXBQUmlmeURmb2ZXUGxfdzM1ZDl3aElYbVN1VjVkZEJ4UFJXajVOSlZ0aDBmelNqcXMzNHZMWm0yQjJWbW9pYVJMU2VveUE5Zl9LX2xkQVZGdHpPeGdPQXJmWXdTYmhmSEJPS2Z2Z3dEWVhLdEhWenJ1XzUyb29IYThJZjNYRDlEM1Z1elV6WjJMZUhTeFk?oc=5",
-    "time": "2026-12-01T11:41:34+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
     "title": "Gold Price Buckles As 10-Year Treasury Yields Top 5%, NFP Looms - TalkMarkets - Howl.Link",
     "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBMV1IySGRqcVpBeEVGd1dLSWppVE9QbHRNbVdHbnJRd29zeGlIRTRQUW5uRlN3SU8zYS1F?oc=5",
     "time": "2026-12-01T18:30:00+00:00",
@@ -124,23 +131,16 @@
     "event": true
    },
    {
-    "title": "Gold Rate Today in India, 02 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
-    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oS1doakpSUWg2blRCZGtNeWp5UXFadUo5cVZtTzd5bzBsdHNnUHlsTG9KVEN5UGVMaENmNVNDSGxrVmVLaHgtYWRPeEE?oc=5",
-    "time": "2026-12-01T23:41:25+00:00",
+    "title": "Gold Rate Today, December 2: Check 18, 22 and 24 carat gold prices in Chennai, Mumbai, Delhi, Kolkata and other cities - The Indian Express",
+    "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPMkJjTkhrNzJkTjRYY1FyOUc4dUJVTXlQR0JEWDVHQzF0ekVjak5wNlFoRTRseDl3eDBiS1R6TTRDOUlBVUprMWUtaG4xWWFUT2F4cTh5NXBzNGJEcHpmVmtoOEloQ2NWWVBVckFNSHBqNXpzLWk3Q1NYNlRlUEJqTm1UT050eDgtWkU0b05KcmR1OXZ6ZWJZVS0yd2ltOEp0Q0x6ZThhVUVwRWNhOE5TelhQWVpvN3JJdW9qXzdlWGdWbjZBZHJfMjNyNUNZbjcyeEF3YW1iNi14S0VtWXNpZ2tZTDUtUFNKUHZSSUlLakkxT0p20gH7AUFVX3lxTFB1VnRNYk5GalpkOWFwRFRWMFh2WnZOdWVDcHdSQXdZZ3JYemZoTHZpTjZrNGQ4T0UzdXc5RGRHVDFmcnduNUJxZDVtaXg4VF82M0hTQkVuSHdwWVdOdEhIaTVTWHBXOWF2MkZJTF94YlBtV3BSaUJoM0l0RnlORmF4NXdjM2hkamx1OVAyLUtPU01CUzFMbHRFVFFuOVdNTDcwUWNaaGgtYVdsVEptdjhqVGRKdnBMc0hNWWY0ZXlpZVhSZjh1MEdKMnMtTmdHUTJmQXctbTNvSUZ6OExhcWpoeHVCNTV3TVNybklJeGlpVGhsNG43MGZVLWhN?oc=5",
+    "time": "2026-12-02T05:01:13+00:00",
     "sentiment": "neu",
     "event": false
    },
    {
-    "title": "Gold prices today, Monday, November 30, 2026: Gold prices finally post weekly gain despite expected Fed plans - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOQXN3Uk9yYWRiNDJFcHRyM1pORVdINzJVLUZRczk5MDZEN0xJWFpxV3Q0ZV9LNEJCUmtMMElnNFRFYnlweC1rbHNRYlRaRHpnRXk0TWJ2RU4xTTdONFFvNmVsekwxQlExbzctcko1cnhIem9rV3Y2cmFHeTlrNVFkeGR5c2lUeUFHUFhfWEYtNkRQUUNjazd4eVBhY2VndHcyWEpkVkVUNEVSR09WSWJ6US1FRjJTRTNfZkFVTWxnT01XT3NPMFRncVhtOGFxZmlLT3FiTUdHZlkzclRzMTBHbndoNWhsWWU5eldLeUJDNUowcTFrMG5NU2Ntcm9ieUQ4eGZWeEs0ajZKNHU4SlE?oc=5",
-    "time": "2026-11-30T12:22:31+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Gold price rebound: margin, capex and project timing signals for mine planners - Geomechanics.io",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcHoxX25Wb3EwQkxwNndZV1RQaHFuNVljMUh0MkxmYTRVTkRKTVNzRjVtZGtXYlZWTS1SeThhRno3M0hCRmdheGlIejRKZmFRTGRGeGZhQnhQTkNUUzNaUEFtLTh3LWJxclkzeTVEdEVSS3ZCYnRFdmtCTXY4OGZLYVZlX1p2cXBEbTFxSlB3aElUeXpJQ3FXQUlVbmgtUG5MUHdPaDRkZ1FyUE1KZy1zX0ZNRGtBdElv?oc=5",
-    "time": "2026-12-02T00:02:00+00:00",
+    "title": "Gold prices fall - VnExpress International",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdExzQTJxODBqVnk0OXdxVFpHSnVzc3hBVHFhNUxvckl0QXVqYUxKVzliYkluVFhHWTE4U2tjSHpwMDBKZ2JPZnZQZ2tQd1ZmVnZxNDl4TmZVMzF6SjMxRzVEeFBxaHhONmZ5ck9kS3I3cXFQMmhVVnlFalNCRnhHMA?oc=5",
+    "time": "2026-12-02T04:43:47+00:00",
     "sentiment": "neu",
     "event": false
    }
@@ -161,7 +161,7 @@
    "t": "Momentum agrees without being stretched"
   },
   {
-   "ok": false,
+   "ok": true,
    "t": "Price is near the 50 average, not chasing"
   },
   {
@@ -170,9 +170,6 @@
   }
  ],
  "series": [
-  3548.5,
-  3551.0,
-  3533.0,
   3546.2,
   3561.3,
   3569.4,
@@ -319,6 +316,9 @@
   3611.2,
   3606.5,
   3600.8,
-  3611.9
+  3611.9,
+  3626.2,
+  3628.3,
+  3632.8
  ]
 }
