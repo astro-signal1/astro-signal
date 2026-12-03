@@ -28,14 +28,14 @@
   "edge": true,
   "optimized": "2026-11-29T01:07:55.215918+00:00"
  },
- "updated": "2026-12-03T21:08:06.002697+00:00",
+ "updated": "2026-12-03T23:48:12.689581+00:00",
  "demo": false,
  "symbol": "GC=F",
- "price": 3769.7,
+ "price": 3758.8,
  "status": "active",
  "session": {
   "filter": true,
-  "now": "New York",
+  "now": null,
   "windows": {
    "Cambodia": [
     "Asia/Phnom_Penh",
@@ -63,7 +63,7 @@
    {
     "title": "Gold rallies to over 2-week high on softer Fed rate outlook, crypto sell-off - Reuters",
     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMDdGWjRzOHBDb3g4U3JFRVpaSUNsZUxTWVNhTTUyMHBmOEQzNjRnZ2I1WGpQZEVoR3hJdVcyd252bTFiYVlmbVNzRTQ4WGpkWlNKei1MWWxiUFZwcHFacW5hN0lOUTMyRG5yZC1jUWE1eEphNmowT1pGRHlIbktmLW5PNWNGUDZ0QkkyOWxoSkVOYVA2WmJiNTNHbE5YRzZxX2owSg?oc=5",
-    "time": "2026-12-03T17:04:47+00:00",
+    "time": "2026-12-03T19:05:09+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -96,9 +96,30 @@
     "event": false
    },
    {
-    "title": "Gold Rate Today in India, 03 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
+    "title": "Gold Rate Today in India, 04 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oS1doakpSUWg2blRCZGtNeWp5UXFadUo5cVZtTzd5bzBsdHNnUHlsTG9KVEN5UGVMaENmNVNDSGxrVmVLaHgtYWRPeEE?oc=5",
-    "time": "2026-12-03T17:53:54+00:00",
+    "time": "2026-12-03T20:52:52+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Gold Price Prediction as XAU/USD Surges Ahead of the US Jobs Report - CoinGape",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQa2dpNWtWSHo0Q0tOVzZxeVNXdERtWlFCclkxYlc3YlZSVjhLY29YU2dLcjk2MGFrc2hxbUFsQmFmV0JoV01XNFZvekdBMGVPbndwSUhHSWxuVTlmUF9JaFNJNUhoNms2Y3VNWkI4NDExOTdNaE5iVEl6TWZiMVZHUGNQQmI1Q1dJdkROcVp1MmVHR09IM1JpT1Q4VENEUQ?oc=5",
+    "time": "2026-12-03T20:48:49+00:00",
+    "sentiment": "neu",
+    "event": true
+   },
+   {
+    "title": "Gold price gains as crypto rout shakes faith in digital assets - Mining.com",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPS1g5eUt6bnhnYjVEajdwU1Y3a1FaVjJVNmhKR1A3UzNIQVF6NVlKbXphaDg0QmtCQXlGVVI3aVoxcTNMbVYtbU9uTGJuZ3o0UHZUOHN6TUgzd0o5QURsMV9zSlF0dlRDeWFqVU8wTGRjRUo2QXV4Y2NnT0EwcDdZcDZNeDU5a2NRbVhsOTY0cw?oc=5",
+    "time": "2026-12-03T20:28:20+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Gold and silver rally as weak services hiring offsets resilient U.S. growth - Kitco PM Report - Kitco",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNd3lUUkZZdFNrYXRyZ2dTR000NVR1N1VwMVNsbTU3Y05PdXItb2JYSm5CWVVrVDhGVjVyUTJfMEtzOHdGc3BoMGd1UGpHV2JGY28tOEJjNjBtejFPQ2Z2Q0lwRXViTmpaOHRRalh2N2ZnM0R6OXNaczZRQ0tyZUs4dnQ0V1R2MkhmMnQzeUhnQ29OOHpxWEdLS2JWdDBWTE9yQVVnMjZRdGphS0szVFNESFVkbVN4V2M?oc=5",
+    "time": "2026-12-03T22:18:42+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -117,31 +138,10 @@
     "event": false
    },
    {
-    "title": "Gold price gains as crypto rout shakes faith in digital assets - Mining.com",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPS1g5eUt6bnhnYjVEajdwU1Y3a1FaVjJVNmhKR1A3UzNIQVF6NVlKbXphaDg0QmtCQXlGVVI3aVoxcTNMbVYtbU9uTGJuZ3o0UHZUOHN6TUgzd0o5QURsMV9zSlF0dlRDeWFqVU8wTGRjRUo2QXV4Y2NnT0EwcDdZcDZNeDU5a2NRbVhsOTY0cw?oc=5",
-    "time": "2026-12-03T20:28:20+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
     "title": "Gold price forecast: Up nearly 3% in week, expert sees yellow metal breaking above \u20b91.30 lakh; what's driving the rally? - Livemint",
     "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQb1VaSmtBWjVEeXBsdVR0cDI3Y1hLOU5RclcxbHphU0V5VGpFTFFtWUZETVppejZDVm96dmJTWUxNekNKTFVrWC01enBZVEgyX2lmT3NDaUpza2dCX1hnbFB4RXFiak5Xd01hQW5NVDdEaWVXZVVVXzhfcENaY01RQVlLbWtJZ2JOZGNNbHlrQXk1MzNrVTk0M3JBbFZodWd3cE1wU1hkYUMzTUxTb1I2UXgwUEpjWmtPOXM5cXlqVjZKTnRUTG50TzFRYzFHYml5SlRRSVJ4djlwcGpBZi1SM1ZrdlZDVGRHbEozek55aC11WUxlNDc5NjNwd2NDTmlWVVNfTVFUc0pQQWFrWXfSAZMCQVVfeXFMUGNGRGdCMVdQM1hIeE1iY3J1M1BCX0ZGM2xMNzUwTHIzY1lzV09ETXBDcDNOc01PdUFsZlZlcFpOODQzN0Rrd2FDRElTbEcwVjFvV01TSXluM3ZYZGNXcEhyOEV6eUpHSU9FbzZJZGd0RUEzb2U0Z2FyS1NzaVBoV05ZUmhPZ3FQZWhud2ZtMzZfdTNna3p5Z0wyUE92aTRreWVNWDNrOFM1bzMzSkVCaFdrTlZ6V2lRUDVsZmg3ZmpyUUZzOGhUXzZQV0pxdHBqYWw4bHUxMElNQmEtZU5iTE5SWURBS2NwVG9RMjFpNUhhUmlJTXgwS1UzeENidmV5LVdUQ0lZWVlaX1FQdHpFTlliNlE?oc=5",
     "time": "2026-12-03T09:00:45+00:00",
     "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Citi cuts its short-term gold price target by $800 to $3,700/oz - TradingView",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPa2JtT003eGFWLWlFeEtKTVdJOUVjRl9oTGdWc08wU1RRR3EyRUJhMVF1dnoxdTM4bTFFeXlSUjF4VTc0bEYzTUl3dWJhd2ZBTjdRWlZrTk1ScG5tb0ItcFNxRGl3Y3dzWl83Nnp3WklNN3FoVnRaWW9EVkpCd2c0bUFNZVhKQmg5eEIyc3RuUWpRdG1lQ0NROU5ibW5pSjhKM2xIWUFlZzEtUXlncG4tQndpeTI2T1l4VEhwa3ZheU55TzBZczhhUmcwMA?oc=5",
-    "time": "2026-12-03T13:41:05+00:00",
-    "sentiment": "bull",
-    "event": false
-   },
-   {
-    "title": "Tudor Gold Would Start Smaller on SC1 if Gold Falls to US$3,000 per Ounce - Crux Investor",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNM0wzQTROZ0s3NGpwNmJZVXFBcnZLb1dBS0VaX1hwMFRuZ0xsWFJfOFl0Wm8xZTVpMWM5c29QUVhIVEFHaGZaTGE3TmwwamhsbG5lVmQzeGpMbnczamhXMG9LREgxcW9VNEhpbm1Mck1ORW81cnB4TVMxeVBwSHFMM0Fnb2l4dFFwdzZXN2VvTzBVR21ha1ViNW5HbW9CV0ljMjU1ckFfU2RqMFZn?oc=5",
-    "time": "2026-12-03T12:26:09+00:00",
-    "sentiment": "bear",
     "event": false
    }
   ]
@@ -170,7 +170,6 @@
   }
  ],
  "series": [
-  3643.0,
   3635.5,
   3634.4,
   3630.6,
@@ -319,6 +318,7 @@
   3776.3,
   3780.6,
   3781.3,
-  3769.7
+  3767.2,
+  3758.8
  ]
 }
