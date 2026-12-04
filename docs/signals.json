@@ -63,10 +63,10 @@
   "edge": true,
   "optimized": "2026-11-29T01:07:55.215918+00:00"
  },
- "updated": "2026-12-04T14:22:17.042424+00:00",
+ "updated": "2026-12-04T16:04:45.410032+00:00",
  "demo": false,
  "symbol": "GC=F",
- "price": 3732.9,
+ "price": 3761.4,
  "status": "active",
  "session": {
   "filter": true,
@@ -92,9 +92,16 @@
   "net_pips": 0
  },
  "news": {
-  "score": -0.17,
-  "event_risk": false,
+  "score": -0.08,
+  "event_risk": true,
   "items": [
+   {
+    "title": "Gold price today, Friday, December 4, 2026: Gold opens higher again ahead of Nov. employment report - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOZ0xDSEJNU0d1dUliUkN0c2JjZDJKQ3BTWm1uckFvRENDRFBVSkRIdU5BcDJjakNtbzkxY3M3ZDFQYTVWc0p1OWRpaDkxNEc5RldxZncxWGk5ampPSk51MU1rNGtBeTNoMF9tMk1MYV9ydnAzZ1BpX3I1a044dksxb1N6aVZDb1ZJWnZlTzQwSGstV3RPbm9LdEh5Y2dKc0ctZHRWbTJhakI2VDkwVF9oQndGVmlHNDIzNlB1Q0ZQbUk2VHZ6Ny1EeE1VLXZtUEZFeW0xQmpnN2pmOEJDTnJlY1ZMNUdsUDdkVDU5TTl0Ykx5Qnpxc0tpN0c2UVZYV1U?oc=5",
+    "time": "2026-12-04T12:14:04+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
    {
     "title": "Gold price bounce from near session lows after U.S. economy lost 6k jobs in November - Kitco",
     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQaWtWT3hQeXBId2RWWjA5ZndQMWNvZUNwQ3VrQ01kcHZEbktFQ1NHalBIRTI2Q2hYSWhvLVh5VXhCcm1HMmR1bU1yRHdSYTBoTkUzZjU0Smk1VTVvaC1iendQMXY3aEptY3p5amdBbm1YQzN4RVRPbVpYblhvSE1RRi1xNURfcGJVbGVadzNQdW1qa3pvSDR2STJlMkRlLUt5Tnpjak5zY2p4Z0xva2pzSm1qNVVQNnZCRjAzeA?oc=5",
@@ -103,23 +110,16 @@
     "event": false
    },
    {
-    "title": "Gold Price Today: Gold Falls 2.23% on December 04, 2026 - USA Today",
+    "title": "Gold Price Today on December 04, 2026 - USA Today",
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUzNNaERVMkdCX2F6bHp4UWpHZmNfOTdGX3hQZnJDR2c2d0hzNjl0RGhJSnpYZnpMdEgzbjNzREJRTFNjY3NsSWdOZ3lOaWF5dVo1eDN4WnhpX25aTl9mQzlDbl9oUU9JVFR3Um1wc0J6eWJiNkdGM0lPYUJWZzd1WGhBdWVoOTQtVnV4Z0xZRUtPQlpyUDdpeldyN1BvRW5FdzZZ?oc=5",
-    "time": "2026-12-04T11:10:20+00:00",
-    "sentiment": "bear",
+    "time": "2026-12-04T14:14:00+00:00",
+    "sentiment": "neu",
     "event": false
    },
    {
-    "title": "Gold slips as sturdy dollar reinforces pressure ahead of US jobs data - Reuters",
+    "title": "Gold heads for second weekly gain as weak US jobs data eases higher-rate worries - Reuters",
     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZk9fOU9MUW5IZkt5OFhKb01WTkZ0M192aXFUOEc5aWZSQkNpNG9DTm5ENjFOTWhkWEpVeVd0UTBmT0p0a1NfQlVDTE1Wa0p3Mm1qYkxtLXBRTkJ0VnZxQnlULUVZMmxOY3JNUUpyLTBTWWxwaTlIdi1ObGNEbmxZZW0zN2VjY2xKaWhjU3hYWkRidlRRMm95cVpn?oc=5",
-    "time": "2026-12-04T13:19:01+00:00",
-    "sentiment": "bear",
-    "event": false
-   },
-   {
-    "title": "Gold price today, Friday, December 4, 2026: Gold opens higher again ahead of Nov. employment report - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOZ0xDSEJNU0d1dUliUkN0c2JjZDJKQ3BTWm1uckFvRENDRFBVSkRIdU5BcDJjakNtbzkxY3M3ZDFQYTVWc0p1OWRpaDkxNEc5RldxZncxWGk5ampPSk51MU1rNGtBeTNoMF9tMk1MYV9ydnAzZ1BpX3I1a044dksxb1N6aVZDb1ZJWnZlTzQwSGstV3RPbm9LdEh5Y2dKc0ctZHRWbTJhakI2VDkwVF9oQndGVmlHNDIzNlB1Q0ZQbUk2VHZ6Ny1EeE1VLXZtUEZFeW0xQmpnN2pmOEJDTnJlY1ZMNUdsUDdkVDU5TTl0Ykx5Qnpxc0tpN0c2UVZYV1U?oc=5",
-    "time": "2026-12-04T12:14:04+00:00",
+    "time": "2026-12-04T15:53:06+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -131,16 +131,16 @@
     "event": true
    },
    {
-    "title": "Gold rose during four of the last five Fed hiking cycles. Here\u2019s what investors are missing - Fortune",
-    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbW1rekZseUozVGR6cVNJWW5kbXYxaDROVmNNY3BqVEhnTTRHTWRIdHg4YjZEUHhBU3NKQ2ZuMG5UUWMwOWNaU1Q3NHpXb2RjMGUwWVpUZm5PMjU3Z3A2MnItMlZySWcxRjlxZWtKVnpZWnF5MGl3T0RrU0VGZHpHVQ?oc=5",
-    "time": "2026-12-04T10:45:00+00:00",
+    "title": "Gold and Silver Jump on US Jobs Shock, Volatility Hits Stocks - BullionVault",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZFZpamY0Y1VZRG5XcDFMT055MDd5WE9qTlZsbFVIaWNOT0hqemRrYmQ4ZnJONnpqTGd4b2JrTDR3ZElNdU9XVXFxYXR6UWdubUlBVUk3ZVVXekNkZGRZZ2Qtb1NEakpDSnBDWVdFcGYyZEFhbHllaGtRV2R4c3BNNEoyY0VoN0FMQmJfWGx3a2s2bE5Jdklv?oc=5",
+    "time": "2026-12-04T15:57:25+00:00",
     "sentiment": "neu",
     "event": false
    },
    {
-    "title": "Gold Price Forecast: Can Nonfarm Payrolls confirm bullish reversal? - FXStreet",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOV0FUcWUtdGk2Nm95YnNfZ24xUkVBMG1DaVFRVzkwZ01zUl8tcG92LUo4X3BkVGZsUENZMnZ3RkJNWUJ1Snd1Y0VaTmVEc0hCR3BTeGRlUW9UM1RYbzdXQnVmelo5NWJOZEF2VExIeUNad1JPT2ZxRk51SlpWM09ia2xVZS1xMU5uM1lGV25idC1nWldvdnBJRnJ1bHh5YzBJWXF0MnE2d0piTGt6UXVWX1ln?oc=5",
-    "time": "2026-12-04T03:26:29+00:00",
+    "title": "Gold rebounds above $3,700 after disappointing US Nonfarm Payrolls data - FXStreet",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcWF6WlY3YWRTcjAzUFZyelRqWWhod2lDOVJFZ0V4M3VwLVc4S01pUTNzZ0l5VnlBOFM5azFteW96Ynp2dFhiam1VLXhBNkJHbWxlOWFOZG41Y2VDYW41eWMtY3dyU3hLZ3JRUXlhVU04MFEwYjAtRS1IM094NlVCQXFMa1phRFNwNkMyXy02WjJDdVdESkZwRGFRQzdnOEN5ekRWZTNuVERxd3lSa1pEbzJjTV9HTl9RVmww?oc=5",
+    "time": "2026-12-04T14:11:29+00:00",
     "sentiment": "neu",
     "event": true
    },
@@ -152,32 +152,32 @@
     "event": false
    },
    {
-    "title": "Gold price forecast: bearish flag forms ahead of US nonfarm payrolls data - TradingView",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSV9PUnJ1ekMxT09zRkdneWxHTHZiRGJrRVNxSUJfNXRUTzJ3dk1tNXZFQWlmdThFdzlmR1AxeUtyY2RBOUVZbkg5UVNMV2xBaWNqa1J4bEgzNXV6REQxY25Da0dReG8tWV9TZVk4LS1XWUhIT2czY2xhSHFWNS1kZ2hKYmRGZXpSWDFTYWZNb2tLYzEzSnlLaWFyVnJmcTZDeXZvVGdGeFF3RWNSNEZmbngybC1lZUZqMmpZTUUwbllEVkRudzNLSw?oc=5",
-    "time": "2026-12-04T06:07:00+00:00",
-    "sentiment": "neu",
-    "event": true
+    "title": "India Gold price today: Gold falls, according to FXStreet data - www.tmgm.com",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTkVkZzBfUlpLYm1HemZhMXNDRmIzajYxaTZITWNCbkNvNmtvTlQ1cEdfVHBQUUVpWXJQV0JRY2ZTTWZRMEhVVUF1UGs3bWF5cWVTM2tYY0Q5R2ZPdkFxUi02TmFEUk9ydWoxaUJWczNLT1BhdWk3M2M0c2xGeENhZmNpbWV5MEFKb0d5dGJKTWZkVFZaNVRlcVEtN3BXdmhSb093dE5vSHJ5M1FwYlpva1pyZld2X1pjRVA5NWwzXzdtNkpW?oc=5",
+    "time": "2026-12-04T14:00:43+00:00",
+    "sentiment": "bear",
+    "event": false
    },
    {
-    "title": "Gold price rises by Tk 2,100 per bhari - New Age BD",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQLTJWdTdtLUdpMU9KbjNicGJBOTZLWnNET1Awak5CNk5VekFnNjZlRThnRElQeEo2akJfLWVxajVkSHdkYmZzZ0RTUE9FZlVvaHg4cFhIeU0tT0Zfd3FsbXlSUWotcU1qeEhNVk5vU1JYYWR2NjhKbVJzRnc4MEVnX0lKZkJfa1N0cWVlQU5ETFp3Rjg?oc=5",
-    "time": "2026-12-04T12:14:54+00:00",
+    "title": "Price volatility boosts Perth Mint gold, silver sales in November - Mining.com",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOS2RwcHh3OTczYUZkRmpWNUxqbkZaQVRhTWZvUkVfcVlhVHpmUDRPT1hMWVhXU3FZdUZ3aU1MNUZaRFJLQkFFSVk5Zl8wWUoxRFVjTVhpN1Z1VHVDNVZyT1BiNE9YejVVSnhWVkxSQ0RlMDJwaUhfbmM5bW9fTWlRVkhkdl9xWU9sSkZ5ekVsWVhRcWtDZ1NV?oc=5",
+    "time": "2026-12-04T14:42:48+00:00",
     "sentiment": "neu",
     "event": false
    },
    {
-    "title": "Forget Digital Gold. The Real Thing Is Finding Its Buyers Again. - The Dark Side Of The Boom",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVWRPdUl2SmY2T3RZSGw4SGVCV0FHc3lUNlBiZHhiX2tJeW9pLW9sNEJ1bUxDb0ZremlOYXQ5ZVVFVnh3ZU53UG1iZkpJUC1JcThnckR3TzJ2TmVYdkdubnlMVFl1OXo2WHB3eEktT3dlM3JDMTc5UGhucUQ2Vmw5dXdiN1M?oc=5",
-    "time": "2026-12-04T11:02:17+00:00",
+    "title": "Gold price trades near $3,720/oz after preliminary Consumer Sentiment rises to 55.7, inflation expectations drop - Kitco",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNktYcXc4eU1BczROdjVWRzdza25tY1dmUFBVcW1xQkdIR1luTW02bXV3cTFVUlVfTTN6MUxTRXFMdHBfNUtyb3RkZG1YZE4zRW1ZMktrTkUzMHhYclRxTEFkYmtXVVAtNzg3d1c3b19rc1NXd3NKUk9haHFfMmhHUGd3M2plSVlwanpGelNJRlRjZzdiUkhPa281bXB5b0Y0cWNSdVItRF9WS3gyZlozX0MyQnlxSFNnaWc?oc=5",
+    "time": "2026-12-04T15:00:50+00:00",
     "sentiment": "neu",
     "event": false
    },
    {
-    "title": "Gold Price Today: XAU/USD Below $3,700 Before NFP - Mitrade",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPME82SWdpUzBuOVE5WnAtTjRaOG1PUmNvOEd4T29Kd29mV1ZzX3gzUkhhUHpUMk1jWVNuakJaVzlVcEVNb1NMbXVYTmJDU1NmT1MzTHMtc1cxUzhkTTR1azdWUFJ0R3M3LVJpakRDRDQzUTdNUWZCOVN4QUZmNFdlVDVrVm1xNUJ5MnF1djhlOGpiRTF1bTV6eUZMZzNfYWs?oc=5",
-    "time": "2026-12-04T09:55:45+00:00",
+    "title": "Gold rose during four of the last five Fed hiking cycles. Here\u2019s what investors are missing - Fortune",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbW1rekZseUozVGR6cVNJWW5kbXYxaDROVmNNY3BqVEhnTTRHTWRIdHg4YjZEUHhBU3NKQ2ZuMG5UUWMwOWNaU1Q3NHpXb2RjMGUwWVpUZm5PMjU3Z3A2MnItMlZySWcxRjlxZWtKVnpZWnF5MGl3T0RrU0VGZHpHVQ?oc=5",
+    "time": "2026-12-04T10:45:00+00:00",
     "sentiment": "neu",
-    "event": true
+    "event": false
    }
   ]
  },
@@ -196,7 +196,7 @@
    "t": "Momentum agrees without being stretched"
   },
   {
-   "ok": true,
+   "ok": false,
    "t": "Price is near the 50 average, not chasing"
   },
   {
@@ -205,8 +205,6 @@
   }
  ],
  "series": [
-  3641.0,
-  3613.6,
   3621.3,
   3568.1,
   3563.5,
@@ -354,6 +352,8 @@
   3669.1,
   3679.2,
   3672.1,
-  3732.9
+  3732.9,
+  3749.9,
+  3761.4
  ]
 }
