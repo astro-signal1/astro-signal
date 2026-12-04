@@ -1,6 +1,41 @@
 {
  "history": [],
- "open": null,
+ "open": {
+  "id": "2026120413",
+  "side": "BUY",
+  "entry": 3732.9,
+  "sl": 3708.76,
+  "tp": 3805.31,
+  "sl_pips": 241,
+  "tp_pips": 724,
+  "score": 100,
+  "session": "New York",
+  "news_score": -0.17,
+  "bar_time": "2026-12-04T13:00:00+00:00",
+  "why": [
+   {
+    "ok": true,
+    "t": "Trend agrees (50 average vs 100 average)"
+   },
+   {
+    "ok": true,
+    "t": "50 average has sloped the same way for 20 candles"
+   },
+   {
+    "ok": true,
+    "t": "Momentum agrees without being stretched"
+   },
+   {
+    "ok": true,
+    "t": "Price is near the 50 average, not chasing"
+   },
+   {
+    "ok": true,
+    "t": "Gold has moved enough lately to reach the target"
+   }
+  ],
+  "status": "open"
+ },
  "params": {
   "sl_atr": 1.0,
   "tp_atr": 3.0,
@@ -28,14 +63,14 @@
   "edge": true,
   "optimized": "2026-11-29T01:07:55.215918+00:00"
  },
- "updated": "2026-12-04T12:06:27.586824+00:00",
+ "updated": "2026-12-04T14:22:17.042424+00:00",
  "demo": false,
  "symbol": "GC=F",
- "price": 3680.8,
+ "price": 3732.9,
  "status": "active",
  "session": {
   "filter": true,
-  "now": null,
+  "now": "New York",
   "windows": {
    "Cambodia": [
     "Asia/Phnom_Penh",
@@ -57,13 +92,13 @@
   "net_pips": 0
  },
  "news": {
-  "score": -0.08,
+  "score": -0.17,
   "event_risk": false,
   "items": [
    {
-    "title": "Gold rallies to over 2-week high on softer Fed rate outlook, crypto sell-off - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMDdGWjRzOHBDb3g4U3JFRVpaSUNsZUxTWVNhTTUyMHBmOEQzNjRnZ2I1WGpQZEVoR3hJdVcyd252bTFiYVlmbVNzRTQ4WGpkWlNKei1MWWxiUFZwcHFacW5hN0lOUTMyRG5yZC1jUWE1eEphNmowT1pGRHlIbktmLW5PNWNGUDZ0QkkyOWxoSkVOYVA2WmJiNTNHbE5YRzZxX2owSg?oc=5",
-    "time": "2026-12-03T19:05:09+00:00",
+    "title": "Gold price bounce from near session lows after U.S. economy lost 6k jobs in November - Kitco",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQaWtWT3hQeXBId2RWWjA5ZndQMWNvZUNwQ3VrQ01kcHZEbktFQ1NHalBIRTI2Q2hYSWhvLVh5VXhCcm1HMmR1bU1yRHdSYTBoTkUzZjU0Smk1VTVvaC1iendQMXY3aEptY3p5amdBbm1YQzN4RVRPbVpYblhvSE1RRi1xNURfcGJVbGVadzNQdW1qa3pvSDR2STJlMkRlLUt5Tnpjak5zY2p4Z0xva2pzSm1qNVVQNnZCRjAzeA?oc=5",
+    "time": "2026-12-04T13:35:58+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -75,18 +110,25 @@
     "event": false
    },
    {
+    "title": "Gold slips as sturdy dollar reinforces pressure ahead of US jobs data - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZk9fOU9MUW5IZkt5OFhKb01WTkZ0M192aXFUOEc5aWZSQkNpNG9DTm5ENjFOTWhkWEpVeVd0UTBmT0p0a1NfQlVDTE1Wa0p3Mm1qYkxtLXBRTkJ0VnZxQnlULUVZMmxOY3JNUUpyLTBTWWxwaTlIdi1ObGNEbmxZZW0zN2VjY2xKaWhjU3hYWkRidlRRMm95cVpn?oc=5",
+    "time": "2026-12-04T13:19:01+00:00",
+    "sentiment": "bear",
+    "event": false
+   },
+   {
+    "title": "Gold price today, Friday, December 4, 2026: Gold opens higher again ahead of Nov. employment report - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOZ0xDSEJNU0d1dUliUkN0c2JjZDJKQ3BTWm1uckFvRENDRFBVSkRIdU5BcDJjakNtbzkxY3M3ZDFQYTVWc0p1OWRpaDkxNEc5RldxZncxWGk5ampPSk51MU1rNGtBeTNoMF9tMk1MYV9ydnAzZ1BpX3I1a044dksxb1N6aVZDb1ZJWnZlTzQwSGstV3RPbm9LdEh5Y2dKc0ctZHRWbTJhakI2VDkwVF9oQndGVmlHNDIzNlB1Q0ZQbUk2VHZ6Ny1EeE1VLXZtUEZFeW0xQmpnN2pmOEJDTnJlY1ZMNUdsUDdkVDU5TTl0Ykx5Qnpxc0tpN0c2UVZYV1U?oc=5",
+    "time": "2026-12-04T12:14:04+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
     "title": "Gold and Silver Price Forecast: Crypto Selloff Fuels Rally Before NFP - FXEmpire",
     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUHBPTVJPMEVNZmd1WHVxRVFlTU5ZdlgzbjdnQ3VhN0JMMUxhbGlnZmxIY0JTRGU3Rmh0dThZN0szWkFMY0ctcXNaTlEyUUJqSGItblBkTFJldVJYMENoWFVEUXBJa2dhZ1FNQTg4Mk44Q0FHVm9pdklkNmI0TDVJXzFJaVA1TVVxTWVFdlZNdzBHa256NU9yaXlfRUdsMDVSQmZFRl9jTFBJRGhNTDVGc21nMkpWTURQSjFr?oc=5",
     "time": "2026-12-04T06:13:32+00:00",
     "sentiment": "neu",
     "event": true
-   },
-   {
-    "title": "Gold faces a challenging road back to $5,000 - BofA\u2019s Michael Widmer - Kitco",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWWdRUXN4QUJkX3ZidXBwb0JwWmRtUl8yWFFaMTc2aTN2OThjOU1RTjdueU1TaTc0SW9tMm5MWkk1elRVa1ctMTJqbUxpVHAwUkhFZ2UxY2RzSElDdHZfbE1ENGNOR0tXZV8tblRmUVpxT3pLSlFINng1WjBGMzlVMGFTcDgzSDFaMjNuYS1lYU1WMnhnWTMzNmxKV1dOZ3c3WHRkU2U1RQ?oc=5",
-    "time": "2026-12-03T20:08:14+00:00",
-    "sentiment": "neu",
-    "event": false
    },
    {
     "title": "Gold rose during four of the last five Fed hiking cycles. Here\u2019s what investors are missing - Fortune",
@@ -103,23 +145,23 @@
     "event": true
    },
    {
-    "title": "Gold prices today, Thursday, December 3, 2026: Gold prices firm ahead of tomorrow's employment report - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOYmhPdVRuanlHVXRQVU5NMG4tVktSR29CNTd0TUxtaFZvWTFpMHBZYlNGaUFweThBbkNUVXphd0NPVVV6Nk5KY29HYXhPR0JKckRUMkdJWXlEWlQwb1dDNmxvM0RsS2lRdHEtYndZbmJxS091T0paTTc5VHd2TkNDUHJRdHo0VHJkbzdoS2ZOTjEyazNmeWFuNGVZbloxS0JIdjBweGthZnhINFQ3bzJWeHBGRmd6Z3RQVHVscWNMVUFLbWJzaW9COHlfN1MwR3VMNmZ4YU5lSnhYUmJ3aWFFM0M3M1p3dGZfUWpwTll4Ujc2b3FfeFVxRVJWc3RUUkpWSlE?oc=5",
-    "time": "2026-12-03T12:19:09+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
     "title": "Gold Rate Today in India, 04 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oS1doakpSUWg2blRCZGtNeWp5UXFadUo5cVZtTzd5bzBsdHNnUHlsTG9KVEN5UGVMaENmNVNDSGxrVmVLaHgtYWRPeEE?oc=5",
-    "time": "2026-12-04T08:52:23+00:00",
+    "time": "2026-12-04T11:53:29+00:00",
     "sentiment": "neu",
     "event": false
    },
    {
-    "title": "Gold price prediction today: Should you buy gold on dips? Check December 4, 2026 outlook - The Times of India",
-    "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNTG4yaFVLTHR5V0hjX0dJdmhwaER3QTZ0NU8yMlA3YWlvYU5VNm0xajhra2JDUFRQNkhrUHZNaFpSRzJxUUotek5XVWFZRXNTVlYxRkdpV0tNdm1jSDIzTi05RjFJdzh0dU1KeTVrZjRfV1lxTjNiVnp5SncwcV9XMmdYUXNNbFNtTGUyRk5sYWpVbTFoRklvNnA5TkpZWV9uYUtSaWF2MFNCeVlrNW9wR0JBamJzSnVrTTNTR29nVTd3SHo1ZE1iOWpueGtWWUt0Tkg4cmhURW1xVDhVWUw3ckFKV0l1SGIxR1R4cWN2SHZWUFYzdnpGb3Y0LVdlcGdRT1g3UlFoMmx5cnFFRTRLaDVEYUNDb1BFV0xaX2dvdE9Xd9IBpwJBVV95cUxOa25UbXoySEE0dGpkUWtNa0ZNUnZRTjFndFVhNUpMTjVTZ2JES0tLNlNnejk3QVZmX0VkenRBSWp5V1pwU3pHRk85aDM4dWtDV1pmMjZpSnZ1NUtiRXdna095V0VIVlFIcHd6MnFRczVvOUpXWTlkX2ZCY1BydktueWxEbFc5bFdHWG9KM1BGOWtLbUNKbjVCSnZYYmVyeXhaY19UblhteGNMQ1VzbTRhOTA3bUxtRElVYlNLdUNDcjJtZVoxTEpsWk5DU0lVUzRmZkwzMUhSYnZvNG5RUE9HSU03Z3UxWEZHXzdXQkdHaVF1N0d0LUwydDgyc29KeWRXMloyVkJXMk43STJMbTEzcWRxczNxYUZMeXdGWktDSGF6NE9OeWNJ?oc=5",
-    "time": "2026-12-04T04:29:00+00:00",
+    "title": "Gold price forecast: bearish flag forms ahead of US nonfarm payrolls data - TradingView",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSV9PUnJ1ekMxT09zRkdneWxHTHZiRGJrRVNxSUJfNXRUTzJ3dk1tNXZFQWlmdThFdzlmR1AxeUtyY2RBOUVZbkg5UVNMV2xBaWNqa1J4bEgzNXV6REQxY25Da0dReG8tWV9TZVk4LS1XWUhIT2czY2xhSHFWNS1kZ2hKYmRGZXpSWDFTYWZNb2tLYzEzSnlLaWFyVnJmcTZDeXZvVGdGeFF3RWNSNEZmbngybC1lZUZqMmpZTUUwbllEVkRudzNLSw?oc=5",
+    "time": "2026-12-04T06:07:00+00:00",
+    "sentiment": "neu",
+    "event": true
+   },
+   {
+    "title": "Gold price rises by Tk 2,100 per bhari - New Age BD",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQLTJWdTdtLUdpMU9KbjNicGJBOTZLWnNET1Awak5CNk5VekFnNjZlRThnRElQeEo2akJfLWVxajVkSHdkYmZzZ0RTUE9FZlVvaHg4cFhIeU0tT0Zfd3FsbXlSUWotcU1qeEhNVk5vU1JYYWR2NjhKbVJzRnc4MEVnX0lKZkJfa1N0cWVlQU5ETFp3Rjg?oc=5",
+    "time": "2026-12-04T12:14:54+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -136,13 +178,6 @@
     "time": "2026-12-04T09:55:45+00:00",
     "sentiment": "neu",
     "event": true
-   },
-   {
-    "title": "Gold Price Today on December 03, 2026 - USA Today",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSEFOX093c1pNR3N5V1ZGei1FVEpzY0VVejd6WUdtNW5wWUNCZnRrZkQ2SDJhQzVfekp6c1VteGVKZnpaUTlqRllhaDJLRDVrZmtMVlEwN0MwRW9DVWVwdU1DcE8xUE1VU1NJWUppWVJPVDNMTmZpOVcwTjUzX2pYZmg0UGszc0RZRkNxZ0ppSnVxQXBBRVFKTmJBY0QxOXV1YW9Z?oc=5",
-    "time": "2026-12-03T21:04:00+00:00",
-    "sentiment": "neu",
-    "event": false
    }
   ]
  },
@@ -157,7 +192,7 @@
    "t": "50 average has sloped the same way for 20 candles"
   },
   {
-   "ok": false,
+   "ok": true,
    "t": "Momentum agrees without being stretched"
   },
   {
@@ -170,14 +205,12 @@
   }
  ],
  "series": [
-  3629.0,
-  3635.1,
   3641.0,
   3613.6,
   3621.3,
-  3567.8,
+  3568.1,
   3563.5,
-  3566.4,
+  3566.3,
   3554.5,
   3555.4,
   3551.5,
@@ -192,29 +225,29 @@
   3514.8,
   3522.1,
   3561.0,
-  3557.0,
+  3556.6,
   3560.0,
   3518.3,
-  3549.2,
-  3503.7,
+  3549.1,
+  3503.1,
   3499.8,
   3472.6,
-  3494.3,
+  3494.7,
   3542.3,
   3564.5,
   3573.9,
-  3602.6,
+  3602.7,
   3617.8,
   3603.8,
   3590.7,
-  3597.4,
+  3597.8,
   3615.4,
   3602.1,
   3620.4,
   3664.4,
   3654.1,
   3661.0,
-  3674.6,
+  3674.7,
   3720.4,
   3717.4,
   3699.3,
@@ -229,33 +262,33 @@
   3689.1,
   3678.5,
   3672.6,
-  3653.0,
-  3679.8,
+  3653.2,
+  3680.0,
   3666.7,
   3657.1,
-  3669.1,
+  3669.3,
   3659.5,
-  3656.4,
-  3651.6,
+  3656.2,
+  3651.7,
   3653.2,
-  3644.7,
+  3644.8,
   3637.4,
   3616.8,
   3641.4,
   3666.6,
   3668.7,
-  3659.5,
+  3659.4,
   3672.3,
   3676.2,
   3674.7,
   3672.2,
   3679.4,
-  3685.8,
+  3686.2,
   3689.9,
   3669.8,
   3677.4,
-  3630.5,
-  3635.7,
+  3630.6,
+  3635.6,
   3622.0,
   3633.0,
   3641.5,
@@ -267,12 +300,12 @@
   3600.8,
   3611.9,
   3626.2,
-  3628.0,
+  3628.3,
   3632.8,
   3637.4,
   3650.1,
   3648.5,
-  3657.0,
+  3656.9,
   3659.4,
   3665.5,
   3686.3,
@@ -286,21 +319,21 @@
   3686.1,
   3667.3,
   3667.1,
-  3688.3,
+  3688.0,
   3698.8,
   3693.8,
   3678.0,
   3675.3,
   3707.3,
-  3689.1,
+  3689.6,
   3677.1,
   3724.3,
   3761.8,
-  3763.6,
+  3763.5,
   3780.5,
-  3775.7,
+  3775.3,
   3788.1,
-  3774.7,
+  3775.5,
   3763.5,
   3776.3,
   3780.6,
@@ -310,15 +343,17 @@
   3752.8,
   3765.9,
   3758.0,
-  3722.3,
+  3721.8,
   3713.9,
   3697.6,
   3668.1,
-  3669.2,
-  3654.4,
+  3669.6,
+  3654.3,
   3665.1,
-  3664.0,
+  3663.9,
   3669.1,
-  3680.8
+  3679.2,
+  3672.1,
+  3732.9
  ]
 }
