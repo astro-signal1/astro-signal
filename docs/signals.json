@@ -28,14 +28,14 @@
   "edge": true,
   "optimized": "2026-11-29T01:07:55.215918+00:00"
  },
- "updated": "2026-12-04T09:12:19.182116+00:00",
+ "updated": "2026-12-04T11:00:32.127579+00:00",
  "demo": false,
  "symbol": "GC=F",
- "price": 3665.1,
+ "price": 3669.4,
  "status": "active",
  "session": {
   "filter": true,
-  "now": "Cambodia",
+  "now": null,
   "windows": {
    "Cambodia": [
     "Asia/Phnom_Penh",
@@ -57,94 +57,9 @@
   "net_pips": 0
  },
  "news": {
-  "score": -0.08,
+  "score": 0.0,
   "event_risk": false,
-  "items": [
-   {
-    "title": "Gold rallies to over 2-week high on softer Fed rate outlook, crypto sell-off - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMDdGWjRzOHBDb3g4U3JFRVpaSUNsZUxTWVNhTTUyMHBmOEQzNjRnZ2I1WGpQZEVoR3hJdVcyd252bTFiYVlmbVNzRTQ4WGpkWlNKei1MWWxiUFZwcHFacW5hN0lOUTMyRG5yZC1jUWE1eEphNmowT1pGRHlIbktmLW5PNWNGUDZ0QkkyOWxoSkVOYVA2WmJiNTNHbE5YRzZxX2owSg?oc=5",
-    "time": "2026-12-03T19:05:09+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Gold Price Today on December 03, 2026 - USA Today",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSEFOX093c1pNR3N5V1ZGei1FVEpzY0VVejd6WUdtNW5wWUNCZnRrZkQ2SDJhQzVfekp6c1VteGVKZnpaUTlqRllhaDJLRDVrZmtMVlEwN0MwRW9DVWVwdU1DcE8xUE1VU1NJWUppWVJPVDNMTmZpOVcwTjUzX2pYZmg0UGszc0RZRkNxZ0ppSnVxQXBBRVFKTmJBY0QxOXV1YW9Z?oc=5",
-    "time": "2026-12-03T21:04:00+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Gold and Silver Price Forecast: Crypto Selloff Fuels Rally Before NFP - FXEmpire",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUHBPTVJPMEVNZmd1WHVxRVFlTU5ZdlgzbjdnQ3VhN0JMMUxhbGlnZmxIY0JTRGU3Rmh0dThZN0szWkFMY0ctcXNaTlEyUUJqSGItblBkTFJldVJYMENoWFVEUXBJa2dhZ1FNQTg4Mk44Q0FHVm9pdklkNmI0TDVJXzFJaVA1TVVxTWVFdlZNdzBHa256NU9yaXlfRUdsMDVSQmZFRl9jTFBJRGhNTDVGc21nMkpWTURQSjFr?oc=5",
-    "time": "2026-12-04T06:13:32+00:00",
-    "sentiment": "neu",
-    "event": true
-   },
-   {
-    "title": "Gold prices today, Thursday, December 3, 2026: Gold prices firm ahead of tomorrow's employment report - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOYmhPdVRuanlHVXRQVU5NMG4tVktSR29CNTd0TUxtaFZvWTFpMHBZYlNGaUFweThBbkNUVXphd0NPVVV6Nk5KY29HYXhPR0JKckRUMkdJWXlEWlQwb1dDNmxvM0RsS2lRdHEtYndZbmJxS091T0paTTc5VHd2TkNDUHJRdHo0VHJkbzdoS2ZOTjEyazNmeWFuNGVZbloxS0JIdjBweGthZnhINFQ3bzJWeHBGRmd6Z3RQVHVscWNMVUFLbWJzaW9COHlfN1MwR3VMNmZ4YU5lSnhYUmJ3aWFFM0M3M1p3dGZfUWpwTll4Ujc2b3FfeFVxRVJWc3RUUkpWSlE?oc=5",
-    "time": "2026-12-03T12:19:09+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Gold Price Forecast: Can Nonfarm Payrolls confirm bullish reversal? - FXStreet",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOV0FUcWUtdGk2Nm95YnNfZ24xUkVBMG1DaVFRVzkwZ01zUl8tcG92LUo4X3BkVGZsUENZMnZ3RkJNWUJ1Snd1Y0VaTmVEc0hCR3BTeGRlUW9UM1RYbzdXQnVmelo5NWJOZEF2VExIeUNad1JPT2ZxRk51SlpWM09ia2xVZS1xMU5uM1lGV25idC1nWldvdnBJRnJ1bHh5YzBJWXF0MnE2d0piTGt6UXVWX1ln?oc=5",
-    "time": "2026-12-04T03:26:29+00:00",
-    "sentiment": "neu",
-    "event": true
-   },
-   {
-    "title": "Gold faces a challenging road back to $5,000 - BofA\u2019s Michael Widmer - Kitco",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWWdRUXN4QUJkX3ZidXBwb0JwWmRtUl8yWFFaMTc2aTN2OThjOU1RTjdueU1TaTc0SW9tMm5MWkk1elRVa1ctMTJqbUxpVHAwUkhFZ2UxY2RzSElDdHZfbE1ENGNOR0tXZV8tblRmUVpxT3pLSlFINng1WjBGMzlVMGFTcDgzSDFaMjNuYS1lYU1WMnhnWTMzNmxKV1dOZ3c3WHRkU2U1RQ?oc=5",
-    "time": "2026-12-03T20:08:14+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Gold Rate Today in India, 04 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
-    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oS1doakpSUWg2blRCZGtNeWp5UXFadUo5cVZtTzd5bzBsdHNnUHlsTG9KVEN5UGVMaENmNVNDSGxrVmVLaHgtYWRPeEE?oc=5",
-    "time": "2026-12-04T05:53:24+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Price volatility boosts Perth Mint gold, silver sales in November - Mining Weekly",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQS0J1dGZVSlZzRnNzalNJQ2ZnVmhoS0ctZkFYbVVPWXh3WG1MbFJhbjNPd29zOU10ZGdsZ0tZVEpUTDdlM1lWM3lNMG9YNjR2U1o4SWF1UXFPRWpNNmFQbUtxTWw3Nkxoa2RVVVVEcmtQbWtHZm51eWZKTUg5R1V2SW9BMkpNSzVkS1J0VUVoeTYzOUVpUHpsWk1nc0FweVJGWFE4U1RDM1RsZTg4SEF6NGVB?oc=5",
-    "time": "2026-12-04T06:22:00+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Current price of gold as of December 3, 2026 - Fortune",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1wbmk2NzlwTl95ZVA5Q28zR0FqT0tPYXh0Ylgya01mNWJvQlRKXzMwd2M2d1VXWVdkNzJHMzZqb3JDaFg5NGxsSzFZRTJBZzgzZmxRVFhFMU9HajktWkhLSmFhemxrUmtncGZKSERn?oc=5",
-    "time": "2026-12-03T14:04:00+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Gold Price Analysis Today | Forex Gold Analysis | XAU/USD Analysis - December 4, 2026 - Mitrade",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbWZjMjY2Zk4xaTdhQzFkQUUxYVJ6bnplNG1qbENYRS1OMlVLamRnQzE0Mmp1S08wT2l3NFRSUWNSakIzdGdhcUZEYm1GYW52ZjVtNEstOEluZWk4Z04xaEhNRlpieGFzeUdJMTRFTDFfSWNRaW1xR1BJdW5laHhGM09vQUVvcG5Pc0NDcG80STFGd1ZzS1Rz?oc=5",
-    "time": "2026-12-04T03:39:05+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Gold price rises by Tk 2,100 per bhari - New Age BD",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQLTJWdTdtLUdpMU9KbjNicGJBOTZLWnNET1Awak5CNk5VekFnNjZlRThnRElQeEo2akJfLWVxajVkSHdkYmZzZ0RTUE9FZlVvaHg4cFhIeU0tT0Zfd3FsbXlSUWotcU1qeEhNVk5vU1JYYWR2NjhKbVJzRnc4MEVnX0lKZkJfa1N0cWVlQU5ETFp3Rjg?oc=5",
-    "time": "2026-12-04T06:16:00+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Gold drops over 2% as resilient dollar drags prices ahead of US payrolls - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZk9fOU9MUW5IZkt5OFhKb01WTkZ0M192aXFUOEc5aWZSQkNpNG9DTm5ENjFOTWhkWEpVeVd0UTBmT0p0a1NfQlVDTE1Wa0p3Mm1qYkxtLXBRTkJ0VnZxQnlULUVZMmxOY3JNUUpyLTBTWWxwaTlIdi1ObGNEbmxZZW0zN2VjY2xKaWhjU3hYWkRidlRRMm95cVpn?oc=5",
-    "time": "2026-12-04T08:16:45+00:00",
-    "sentiment": "bear",
-    "event": false
-   }
-  ]
+  "items": []
  },
  "lean": "BUY",
  "checks_now": [
@@ -170,9 +85,6 @@
   }
  ],
  "series": [
-  3622.7,
-  3620.1,
-  3618.0,
   3621.1,
   3629.0,
   3635.1,
@@ -316,9 +228,12 @@
   3758.0,
   3722.3,
   3713.9,
+  3697.6,
   3668.1,
   3669.2,
   3654.4,
-  3665.1
+  3665.1,
+  3664.0,
+  3669.4
  ]
 }
