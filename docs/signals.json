@@ -67,7 +67,7 @@
   "edge": true,
   "optimized": "2026-12-06T01:10:09.165258+00:00"
  },
- "updated": "2026-12-06T11:51:38.524576+00:00",
+ "updated": "2026-12-06T12:58:28.882985+00:00",
  "demo": false,
  "symbol": "GC=F",
  "price": 3783.3,
@@ -100,6 +100,13 @@
   "event_risk": false,
   "items": [
    {
+    "title": "UBS Lowers Near-Term Gold Price Forecasts but Maintains $5,000 Target for End of 2027 - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQWZ1YmhCWThYNEZ0OUgyQjlEcnJXN2tHODJMWVVUM1lQLUJpTmhKRkdFZkRhZmk0NU9SdzRBU0g4SnRoOE9GVk80UGlsSm1YTklmdnBETHF1Rzl1TmxzX2FQT3o4U041aVlIZk91ZjV2bjhGNEdVNVBXRWx1OWdEVGxPbkF2c3daQWxwb2FpNVljYkIxc1ZtMUt6TQ?oc=5",
+    "time": "2026-12-05T15:53:12+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
     "title": "Gold Price on 05 December 2026 - Gold Price",
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE03WDlwRzM0dEZyWV82NXdLMlUzOGQ4QTg0Uzg2NUVzSWoza0lFY2UzV1RXU0NMYkwwZWJwQmMtWDJvN0JqLWg5Wmd3eDhnZGRJdzIzUi1PWFhhMU9QZ3c?oc=5",
     "time": "2026-12-06T05:51:49+00:00",
@@ -110,13 +117,6 @@
     "title": "Gold Rate Today in India, 06 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oS1doakpSUWg2blRCZGtNeWp5UXFadUo5cVZtTzd5bzBsdHNnUHlsTG9KVEN5UGVMaENmNVNDSGxrVmVLaHgtYWRPeEE?oc=5",
     "time": "2026-12-06T09:04:44+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "UBS Lowers Near-Term Gold Price Forecasts but Maintains $5,000 Target for End of 2027 - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQWZ1YmhCWThYNEZ0OUgyQjlEcnJXN2tHODJMWVVUM1lQLUJpTmhKRkdFZkRhZmk0NU9SdzRBU0g4SnRoOE9GVk80UGlsSm1YTklmdnBETHF1Rzl1TmxzX2FQT3o4U041aVlIZk91ZjV2bjhGNEdVNVBXRWx1OWdEVGxPbkF2c3daQWxwb2FpNVljYkIxc1ZtMUt6TQ?oc=5",
-    "time": "2026-12-05T15:53:12+00:00",
     "sentiment": "neu",
     "event": false
    },
