@@ -67,7 +67,7 @@
   "edge": true,
   "optimized": "2026-12-06T01:10:09.165258+00:00"
  },
- "updated": "2026-12-06T10:54:55.660259+00:00",
+ "updated": "2026-12-06T11:51:38.524576+00:00",
  "demo": false,
  "symbol": "GC=F",
  "price": 3783.3,
@@ -156,13 +156,6 @@
     "event": false
    },
    {
-    "title": "Today's Gold and Silver Prices in Bangladesh - Asia Post",
-    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9MRjBqcDl2UzdacXR0ZXhpX2dpM2VzeFd6NVY5Ul9sNzRuek9fQVNlcURqTzRxSGlYZXUwWno0V3pxV05hTHRDS2JSQlppZHRpbVREOUNqcw?oc=5",
-    "time": "2026-12-06T04:51:09+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
     "title": "Gold price faces a key test as $4,000 breaks and weekly support beckons - investingLive",
     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOHNXNmFLNHM0dkNtZ0pwdGdBVFJrUExYemMwbjEwdVA5YXdLcGxkRUloR2d0aUJ2aWRzdlpkakhicjB5ZmprRGhGeTFhbkgtU2VQelNqVHJ5NGV3X3o2MDRabXlybjVsMGliOFFud2k2M0ZSb2RlZXUza2VhOGVjZFNoMEliX20xUVBhcGJFU0NMLXdQdzdUVklkLWt2RlNlY0EteC1uZy1lbG51Smc?oc=5",
     "time": "2026-12-05T23:10:36+00:00",
@@ -173,6 +166,13 @@
     "title": "Gold Price Forecast: November\u2019s Capitulation Sets the Stage for $10,000 - FXEmpire",
     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNU3FOVFhBdFhLcXU4bEk3b2lkQVotUFhJTkhucWFkWFpvME5td3BpazB3M3lhUHdJbmFkM3VpdExNUzlrLUdsQmdDZy1ITHRtZnpWdWl6dlhZZTM4VEJteldCZmwwUkd6d3N2NFYxYVE1ek1tUmRlZWlfbG1qdWNINHVVa3Fvei1PdGZzLVQwUUpVU2J6d1M2MFZGN0pxcndHUmdjeFY3VG1DaDd1WWFndUZZejBzMjBfNGc?oc=5",
     "time": "2026-12-05T00:07:00+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Today's Gold and Silver Prices in Bangladesh - Asia Post",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9MRjBqcDl2UzdacXR0ZXhpX2dpM2VzeFd6NVY5Ul9sNzRuek9fQVNlcURqTzRxSGlYZXUwWno0V3pxV05hTHRDS2JSQlppZHRpbVREOUNqcw?oc=5",
+    "time": "2026-12-06T04:51:09+00:00",
     "sentiment": "neu",
     "event": false
    },
