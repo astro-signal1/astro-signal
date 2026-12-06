@@ -67,7 +67,7 @@
   "edge": true,
   "optimized": "2026-12-06T01:10:09.165258+00:00"
  },
- "updated": "2026-12-06T08:53:47.790472+00:00",
+ "updated": "2026-12-06T09:55:18.065473+00:00",
  "demo": false,
  "symbol": "GC=F",
  "price": 3783.3,
@@ -96,7 +96,7 @@
   "net_pips": 724
  },
  "news": {
-  "score": 0.0,
+  "score": 0.08,
   "event_risk": false,
   "items": [
    {
@@ -149,16 +149,16 @@
     "event": false
    },
    {
-    "title": "Today's Gold and Silver Prices in Bangladesh - Asia Post",
-    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9MRjBqcDl2UzdacXR0ZXhpX2dpM2VzeFd6NVY5Ul9sNzRuek9fQVNlcURqTzRxSGlYZXUwWno0V3pxV05hTHRDS2JSQlppZHRpbVREOUNqcw?oc=5",
-    "time": "2026-12-06T04:51:09+00:00",
+    "title": "Gold, silver prices today, 6 December: Check retail rates of 24K, 22K, 18K gold, 999 fine silver\u2014Chennai, Mumbai, Delhi - Livemint",
+    "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQTFBDWm9sdVYwVk41UV9HZWI0WE5NeVJLd3RBWTVSYThleWdzZmtOc1doay0xY3VGRG1QbDdrQ01XeGZvaEtyeXNhWDJzWGxQc2hLMm1xRm5rZ2NHSUNrMEpHc1N0dzJhVTJDTDRHSU9lWVBpcnplVzI3bldFNW0xSXY1YU9mYllhdGd4U3UzdHBPcGx5OW01S2tZWjc1ZWdiOG5lRFF1ZDdESS01YVVqMS0wUmpiSmsyZXIzQjFZZjhGWFBLN3JSOXNzNUQ2bFpMM3ItNTJOSlJTV3I2QmJLSjR6NUE2RFBCLWYydUFpZjJNanJI0gH6AUFVX3lxTE1BVjVmcWFQRzdSbWc3N1E3M3hEdUdIV1UxejdBQjhEb3gxcG5zV2YzV05kSUFRTWJiQ2RSQ25CY05ZNjc2MVhWZExDS2s2TU11Qlp0UGxvcHE1OWNTR2dkOVZJXzhYYy1abVJGZGQwbU16Y0QyTlktekVReEVISXY5RzgxVy0tVFU2c3M2ZklnQ2FzeWEyS29NMUd3WHVsNEplWjdGWUVJdHpyT3R5ZEtzdG9VUENRbUZSczEwbWZ3WmRUbU12RGdLdkFHYnh4VmFEenc1aUctaE9aTmYwd0E1NHJ5UW5nRUJFOWVDZDRoUmtuckJJeVBCcFE?oc=5",
+    "time": "2026-12-06T03:11:08+00:00",
     "sentiment": "neu",
     "event": false
    },
    {
-    "title": "Gold, silver prices today, 6 December: Check retail rates of 24K, 22K, 18K gold, 999 fine silver\u2014Chennai, Mumbai, Delhi - Livemint",
-    "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQTFBDWm9sdVYwVk41UV9HZWI0WE5NeVJLd3RBWTVSYThleWdzZmtOc1doay0xY3VGRG1QbDdrQ01XeGZvaEtyeXNhWDJzWGxQc2hLMm1xRm5rZ2NHSUNrMEpHc1N0dzJhVTJDTDRHSU9lWVBpcnplVzI3bldFNW0xSXY1YU9mYllhdGd4U3UzdHBPcGx5OW01S2tZWjc1ZWdiOG5lRFF1ZDdESS01YVVqMS0wUmpiSmsyZXIzQjFZZjhGWFBLN3JSOXNzNUQ2bFpMM3ItNTJOSlJTV3I2QmJLSjR6NUE2RFBCLWYydUFpZjJNanJI0gH6AUFVX3lxTE1BVjVmcWFQRzdSbWc3N1E3M3hEdUdIV1UxejdBQjhEb3gxcG5zV2YzV05kSUFRTWJiQ2RSQ25CY05ZNjc2MVhWZExDS2s2TU11Qlp0UGxvcHE1OWNTR2dkOVZJXzhYYy1abVJGZGQwbU16Y0QyTlktekVReEVISXY5RzgxVy0tVFU2c3M2ZklnQ2FzeWEyS29NMUd3WHVsNEplWjdGWUVJdHpyT3R5ZEtzdG9VUENRbUZSczEwbWZ3WmRUbU12RGdLdkFHYnh4VmFEenc1aUctaE9aTmYwd0E1NHJ5UW5nRUJFOWVDZDRoUmtuckJJeVBCcFE?oc=5",
-    "time": "2026-12-06T03:11:08+00:00",
+    "title": "Today's Gold and Silver Prices in Bangladesh - Asia Post",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9MRjBqcDl2UzdacXR0ZXhpX2dpM2VzeFd6NVY5Ul9sNzRuek9fQVNlcURqTzRxSGlYZXUwWno0V3pxV05hTHRDS2JSQlppZHRpbVREOUNqcw?oc=5",
+    "time": "2026-12-06T04:51:09+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -177,10 +177,10 @@
     "event": false
    },
    {
-    "title": "Gold price jumps by Tk 6,824 a bhari - New Age BD",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQb283eURqQnpOOTMyNkIzNktaajNXeHZpZ2tXM01KSHBsN1I2SDNhMUljeTdhbmxBUG1nVHdFWEtlZ0c0R0VPaW9VYm41bjBBdWJZdWNobkM3MWFacHNaQVU3ZWZ6T2dzcTNoQW9XQ2h1STBuazhVN1l6VzBaT3ZoLWY4ZG9MejczTTdESnRpYXk?oc=5",
-    "time": "2026-12-05T18:00:00+00:00",
-    "sentiment": "neu",
+    "title": "Gold Price Forecast 2027: UBS Sees $5,000 Despite Near-Term Cuts - Exchange Rates UK",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcTl4X1p1TFZuNFJHQmg3TnR5YkJCMHNnSzZ4b201OGJNbVV6WkZQbm1JSFFqMlFNMVVidm1YSXZBc292VnE3bXI1cGN0cU9pR05ndnA0dDBfWldPY2x3bEN4MEtHbVV2UEU3aVBVNXN1UnJCanFSak8yTVYydG1xR0ptTHdTNXBmdkhVYkpMSFpXMVZRS3ZsRGsxSDJYQjRTaXZwUHdmaGJlOUxxTEJOc0dzNmVVUWdXUURHLVRXWQ?oc=5",
+    "time": "2026-12-06T09:30:00+00:00",
+    "sentiment": "bull",
     "event": false
    }
   ]
