@@ -67,14 +67,14 @@
   "edge": true,
   "optimized": "2026-12-06T01:10:09.165258+00:00"
  },
- "updated": "2026-12-06T23:46:33.493067+00:00",
+ "updated": "2026-12-07T01:12:44.034875+00:00",
  "demo": false,
  "symbol": "GC=F",
- "price": 3783.3,
+ "price": 3817.9,
  "status": "active",
  "session": {
   "filter": true,
-  "now": null,
+  "now": "Cambodia",
   "windows": {
    "Cambodia": [
     "Asia/Phnom_Penh",
@@ -96,7 +96,7 @@
   "net_pips": 724
  },
  "news": {
-  "score": 0.08,
+  "score": 0.0,
   "event_risk": false,
   "items": [
    {
@@ -142,30 +142,9 @@
     "event": false
    },
    {
-    "title": "Gold Price Logs a Second Weekly Gain Into a Fed Week Priced for a Hike - FinanceFeeds",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOVZ3bHRILWpVVzlLSzZXTGFNcE10VGluM0VsRUJiblpnZ0g2MWFHc1d3ajRYSTA0bGVHQUN6c3lybEU3cjYyOEl1SW9uYV9xal9SemdHOFQ5RHZsZkVzWjdibnA3VnNvTWNFRDFQRGpkRnFkcjJJTWd2UGtuQ2J3aXJWR0JpTWFMLTdCY2ZrLThBYk1ZTExoLWpLTHk?oc=5",
-    "time": "2026-12-06T14:44:46+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
     "title": "Gold price drop draws some Indian buyers back, others wait for deeper fall - Mining.com",
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcDRzdy12N0RaSDg1NWRucHRkZ0g2UEJ0azVEOC1QQzNkTm1ra2N1LU5INnNKRzVMeXV6VllKQXJ5T1ltZXBGRFhkb0U4MDhxWjRqTEFDVkM3SmFEVTRuQVlKRkJyQXdtUVplUTQ3QXVLYzFjeXNGeDU5Rm41eGpuSHlPYWcxdm9ucHQtaWtGT25WMU1YTDVqZDdxLWdJZWlBay13?oc=5",
     "time": "2026-12-05T11:59:49+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Gold Price on 05 December 2026 - Gold Price",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE03WDlwRzM0dEZyWV82NXdLMlUzOGQ4QTg0Uzg2NUVzSWoza0lFY2UzV1RXU0NMYkwwZWJwQmMtWDJvN0JqLWg5Wmd3eDhnZGRJdzIzUi1PWFhhMU9QZ3c?oc=5",
-    "time": "2026-12-06T05:51:49+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Gold price prediction: Gold rate, silver head for another volatile week? All you need to know - The Economic Times",
-    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPbE1rcVpQYkFDdHpvbGhYUkZnUUdZY05rUUFvbC00WnRzZGpGZV9HV0xuVkc3ZGxRZFQ3Nmo1M1A3azhwQmw1bXdqZUI2QWRLcXUyT3VOanYwUnpOdjVYbEFiTFNmc1RncTRDdjhjQ1MwazRzOFM4Zkl0eTNGY2RDVmRaQWc3TTVKVnh6dDc1cUNMOWNMa0Vsdlp6cW5VWDNJdUNObzBSZHd2M0ZUNVRxZjhYVjlVeWFlTWlreUZ5dnRUWGc2QWpDRWE4anRTc3ZkNzZPRldLbmFhRmtRMU5tXzZ1WTlOdU00b283Y0hTZnjSAfYBQVVfeXFMTjFWU3owNHBMOHJBX0tzZzJDN1duS24zYTBXTGw5V2xTOHNud1dTdHdQaEVvaGYybkZWSXRiakpJOHBkLVA3NFBjZkU5LXJjejZ5WGlpbndJU0h2ZlYzbENxY3FmdkFoX2k2VHhFQ2VlaEpmWl91X1FEWm9tR183eFRQUDkwbnhtMUdLSzZKa0JFbzBMV2U1RmhLRHE3Vm55akptZzM1ODFoanFrbG9lMUpoWjNBUjl2ZEhYTFEtSWRmUTZTRDNTUUt1TEhtaEw2SzVuUktnOVhLTjlnMHJSYUxIUjBHVzRhalhCWUxEcG56TlZHblFB?oc=5",
-    "time": "2026-12-06T21:47:05+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -177,9 +156,30 @@
     "event": false
    },
    {
+    "title": "Gold Price on 05 December 2026 - Gold Price",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE03WDlwRzM0dEZyWV82NXdLMlUzOGQ4QTg0Uzg2NUVzSWoza0lFY2UzV1RXU0NMYkwwZWJwQmMtWDJvN0JqLWg5Wmd3eDhnZGRJdzIzUi1PWFhhMU9QZ3c?oc=5",
+    "time": "2026-12-06T05:51:49+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "U.S. rate hike fear hits gold, silver prices - The Hindu",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPN0Z3X2J5Y3dqRlJPdnZHSWVWOHJkQnJySHJET0VGM2lQT2lMU1RaakE0dUJWdmdPbDBOYlhUM2ZfeDhzNWNhZXY1LV9NdXZUaVdnSWpPRllTcFFaRktRRWwxdHZaZ2kwLWlXZ0VrTXJTbU1IdzA4Qjg5bW8wekN5S05ra05aT3Z0VE43OWNXcEZDejVxZTV1UUlvZXVnd1NTbVN2TGh30gGsAUFVX3lxTE5tUVIxbjBXbmg0YXpzTkVNT3lUd002ZnBSV0tMc0RtYTZjNTRJWDd5c0ZnUi1FQjVjaUJtV1hHWldrcmZBTWgzc2Q0N3Z3R1NEdE9fbjdfUkNONU5PbVFoUWYxX0FtUmRHWHd2WDQyNXA4eGFGQ3NaSTE3Nk1nUDBQczR6MWZ2S0hmNjVqZTlVSVI1LS1QSWZnSFo5RTNEY2hlZkdsTnNheFhtM1E?oc=5",
+    "time": "2026-12-07T01:01:00+00:00",
+    "sentiment": "bear",
+    "event": false
+   },
+   {
     "title": "World Gold Council to Asharq Al-Awsat: Interest Rates and Geopolitics Shape Market Trends - ASHARQ AL-AWSAT English",
     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOa2dZNHJVS0ZNRFpiVzVWVF9aazNyRVV2LXdiU2tDOXk4LXFEQWpzMlprUWJnejJpbzZPdTJxN2Y0YUwzWU4tMGhpXy00RlU3SzJVdTR6anRSQlhRUUlnRVRNdW8tSDkxcEQyRGJKU0Z6emk2RHJGSS0yaERBWU9ILVFBazJVYVVHU003RlZ4WV9NaHQ2UHZfaFM1NVltZGt6cVlVemRXS3JkblQzT3BkMW9DNDhfX196ZEJIQVp6TQ?oc=5",
     "time": "2026-12-06T18:28:58+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Silver Price Forecast: Gold-to-Silver Ratio Backs Recovery Outlook - FXEmpire",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbUpYTVdfNWlrTDRPMUNoMldCcV9yZ2U2MWluMS1Od2k3WnBhcGk1b3lEeUVJbmtWVWpnMEM0Z3BQNThPb3RCTnB2TEdwQ2h3ek9zTGlFRUF3UXp3WHFuZkNhLTFTY3hZRlhIU0hOZURlYTF2dDBDZGJFWV9ldzdhd2RpTXZwcHBPNzBxa0JQaTlrV1RqTU10a3BNR2pnak5HOTlqckVOdzZEeUU5bWFkNnVFdDZOR0E?oc=5",
+    "time": "2026-12-07T00:29:16+00:00",
     "sentiment": "neu",
     "event": false
    }
@@ -209,8 +209,6 @@
   }
  ],
  "series": [
-  3551.5,
-  3555.1,
   3548.9,
   3547.5,
   3546.2,
@@ -358,6 +356,8 @@
   3791.3,
   3808.9,
   3811.0,
-  3783.3
+  3783.3,
+  3835.0,
+  3817.9
  ]
 }
