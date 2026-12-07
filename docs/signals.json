@@ -67,10 +67,10 @@
   "edge": true,
   "optimized": "2026-12-06T01:10:09.165258+00:00"
  },
- "updated": "2026-12-07T03:00:12.925477+00:00",
+ "updated": "2026-12-07T04:14:42.163673+00:00",
  "demo": false,
  "symbol": "GC=F",
- "price": 3795.2,
+ "price": 3791.1,
  "status": "active",
  "session": {
   "filter": true,
@@ -156,10 +156,10 @@
     "event": false
    },
    {
-    "title": "U.S. rate hike fear hits gold, silver prices - The Hindu",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPN0Z3X2J5Y3dqRlJPdnZHSWVWOHJkQnJySHJET0VGM2lQT2lMU1RaakE0dUJWdmdPbDBOYlhUM2ZfeDhzNWNhZXY1LV9NdXZUaVdnSWpPRllTcFFaRktRRWwxdHZaZ2kwLWlXZ0VrTXJTbU1IdzA4Qjg5bW8wekN5S05ra05aT3Z0VE43OWNXcEZDejVxZTV1UUlvZXVnd1NTbVN2TGh3?oc=5",
-    "time": "2026-12-07T01:01:00+00:00",
-    "sentiment": "bear",
+    "title": "Argonaut Securities Adjusts PDI Gold's Price Target to AU$6.80 - www.marketscreener.com",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZUdFUjVUbl9VaC1xTUg1X09fZEdhMV8xOFFLcUhWc1JpRzNicTVNRk5uRkdaTE5QejFLTE4tN3RzUUMwaFJPVS1mNzdVUWhwRm1GaWFUal9fZkxUa2R3VHBNd2w4ZTdna05rT1dVWnpYQkZ2a0VrQWFUMDItNGZQZE14T0xxOFBUekRSWE52U25fX3RfMlNpVDBKWlhqSXlzVjVFVWVUYzFxQ0dRSFpQd3VJUmU0UQ?oc=5",
+    "time": "2026-12-07T03:26:11+00:00",
+    "sentiment": "neu",
     "event": false
    },
    {
@@ -170,17 +170,17 @@
     "event": false
    },
    {
+    "title": "U.S. rate hike fear hits gold, silver prices - The Hindu",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPN0Z3X2J5Y3dqRlJPdnZHSWVWOHJkQnJySHJET0VGM2lQT2lMU1RaakE0dUJWdmdPbDBOYlhUM2ZfeDhzNWNhZXY1LV9NdXZUaVdnSWpPRllTcFFaRktRRWwxdHZaZ2kwLWlXZ0VrTXJTbU1IdzA4Qjg5bW8wekN5S05ra05aT3Z0VE43OWNXcEZDejVxZTV1UUlvZXVnd1NTbVN2TGh3?oc=5",
+    "time": "2026-12-07T01:01:00+00:00",
+    "sentiment": "bear",
+    "event": false
+   },
+   {
     "title": "Gold rises for fourth day as traders reassess Fed rate outlook ahead of meeting - Investing.com",
     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNDFTOUJKWGUyVWNKTVozc0JQb0ZUUHVmMHEzdG14R2lVNEdGNFJvcXhaNHBNYnpkSHNQT3BPSHJLSFU5ME1HQ09aQjNkNmw0OWYwS0RmNTFTanE0ZWtJdVJfV3F6Zk4xWU9yTjc0ejRRd0xvelpKdF81dWNRbno1eW1oMklBR0IwQ3F2cWVxMzZZOEhtRE13UUtYWTgyLXZPUkJKUGhaRHl6WkJBd3ItamwxOVB0ZVFDcU11N1pYb1phUlVrUFZIb2JLS25kTWxk?oc=5",
     "time": "2026-12-07T00:48:47+00:00",
     "sentiment": "bull",
-    "event": false
-   },
-   {
-    "title": "Gold Price on 05 December 2026 - Gold Price",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE03WDlwRzM0dEZyWV82NXdLMlUzOGQ4QTg0Uzg2NUVzSWoza0lFY2UzV1RXU0NMYkwwZWJwQmMtWDJvN0JqLWg5Wmd3eDhnZGRJdzIzUi1PWFhhMU9QZ3c?oc=5",
-    "time": "2026-12-06T05:51:49+00:00",
-    "sentiment": "neu",
     "event": false
    }
   ]
@@ -209,7 +209,6 @@
   }
  ],
  "series": [
-  3546.2,
   3550.3,
   3547.8,
   3549.0,
@@ -358,6 +357,7 @@
   3835.0,
   3817.9,
   3791.8,
-  3795.2
+  3798.6,
+  3791.1
  ]
 }
