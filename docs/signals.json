@@ -67,10 +67,10 @@
   "edge": true,
   "optimized": "2026-12-06T01:10:09.165258+00:00"
  },
- "updated": "2026-12-07T19:10:37.596783+00:00",
+ "updated": "2026-12-07T20:59:00.601214+00:00",
  "demo": false,
  "symbol": "GC=F",
- "price": 3782.7,
+ "price": 3793.1,
  "status": "active",
  "session": {
   "filter": true,
@@ -96,8 +96,8 @@
   "net_pips": 724
  },
  "news": {
-  "score": 0.0,
-  "event_risk": true,
+  "score": -0.08,
+  "event_risk": false,
   "items": [
    {
     "title": "Gold retreats from over two-week high; Fed rate decision in focus - Reuters",
@@ -135,9 +135,23 @@
     "event": false
    },
    {
+    "title": "Gold and silver prices could rally despite a Fed hike if markets see the end in sight \u2013 Heraeus - Kitco",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZXVjcG5xRTlRbEJ4b0w5cGswRzhaQXhGdkNpUE1nRE43bUkyWGdPLV9ROTJpVndLbGl1TUVUMFpReVVkc2NZMEg2REc2ak9VdDdDeFViMzlmeWZPdnNSdWFISnBNd3lzRTlPeFZBSldJRHNyQThCUGdMNWo4Uk9ISzJoSkRlaUhfZE5IY2l1SmR5VmZ6bW9fVU9oOFg0MEdxYjRQOXZtSmY0Z21hVUtjTjJDaVFEQVE?oc=5",
+    "time": "2026-12-07T15:57:06+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
     "title": "Gold prices today, Monday, December 7, 2026: Gold prices rose following a weak November jobs report - Yahoo Finance",
     "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNMVotNGR3a0pFZmU3bi01d3VTWko4b01OUmhyTVlHdmxVV1lDVjVwb3NCZmdRY0EzX2otNU9jbmMtWU1qZl9kRjZwSUVzRF9MZUdmTVNYcDdfMmF5cmhNam96YjV0NGhVN0hVc25LV21Jak1QOVlaLWN1eGNiUU9hYXFLZTBJWjBkZks4a1dEODNTRVNDOEh1Y01SS21RNG42R2RtVkJpMlhSdl9QYnpOZ0t4bzFDbTRabnJidVNyanhwQ21DM05QdUpxX1ZOSTRPS0lyV2xpdEJRdTJNUzE5Wjh6Q1AzSFhyWS10WU9GdEFDOURuRVY2ZVk3RTJEWllv?oc=5",
     "time": "2026-12-07T12:36:27+00:00",
+    "sentiment": "neu",
+    "event": true
+   },
+   {
+    "title": "Gold price surrenders $3,800 as Fed decision, US CPI lurk - FXStreet",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTDVxVnFKNzBoZVFlNldKSkJsNWhONnB4QXFfMmdEU1JCWW9oZF9fTnFjSkxDWEFwUFdYbkdaMDZqQnAtZHZmRGR4ZkNUM0syb0ZaT3RXN3A2YlNRV1ctbTVOZFRrdmJkejlCMjQyMWptVjRDMXU5R29rTUhLNGM5RHdwQmR0TEIxWDVOTG91bWJPbTZsZ1BKejgtZm83QlE?oc=5",
+    "time": "2026-12-07T18:16:22+00:00",
     "sentiment": "neu",
     "event": true
    },
@@ -149,30 +163,9 @@
     "event": false
    },
    {
-    "title": "Gold price surrenders $3,800 as Fed decision, US CPI lurk - FXStreet",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTDVxVnFKNzBoZVFlNldKSkJsNWhONnB4QXFfMmdEU1JCWW9oZF9fTnFjSkxDWEFwUFdYbkdaMDZqQnAtZHZmRGR4ZkNUM0syb0ZaT3RXN3A2YlNRV1ctbTVOZFRrdmJkejlCMjQyMWptVjRDMXU5R29rTUhLNGM5RHdwQmR0TEIxWDVOTG91bWJPbTZsZ1BKejgtZm83QlE?oc=5",
-    "time": "2026-12-07T18:16:22+00:00",
-    "sentiment": "neu",
-    "event": true
-   },
-   {
-    "title": "Gold and silver prices could rally despite a Fed hike if markets see the end in sight \u2013 Heraeus - Kitco",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZXVjcG5xRTlRbEJ4b0w5cGswRzhaQXhGdkNpUE1nRE43bUkyWGdPLV9ROTJpVndLbGl1TUVUMFpReVVkc2NZMEg2REc2ak9VdDdDeFViMzlmeWZPdnNSdWFISnBNd3lzRTlPeFZBSldJRHNyQThCUGdMNWo4Uk9ISzJoSkRlaUhfZE5IY2l1SmR5VmZ6bW9fVU9oOFg0MEdxYjRQOXZtSmY0Z21hVUtjTjJDaVFEQVE?oc=5",
-    "time": "2026-12-07T15:57:06+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Gold Price Today - Business Insider",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9RaS1XY2MyMW11R21TaENnYl83c0JSS2VQZ0VZdlJXQ3JibkhHc3Rpc2NiRHZ2M2RwNm9UWWhSU3J6YVUwOWZ1cjYxdm5RVWhuRnRhQzF5dkhtRUtKVWdzWDl3ZlJLeHVHMDNlVmRydw?oc=5",
-    "time": "2026-12-07T14:32:55+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
     "title": "Gold Rate Today in India, 07 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oS1doakpSUWg2blRCZGtNeWp5UXFadUo5cVZtTzd5bzBsdHNnUHlsTG9KVEN5UGVMaENmNVNDSGxrVmVLaHgtYWRPeEE?oc=5",
-    "time": "2026-12-07T16:28:46+00:00",
+    "time": "2026-12-07T18:20:11+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -181,6 +174,13 @@
     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5JV05UbmlIelh6ZW5HYWFqdnN1RTlIbHVUNEcxMjVEWHVjU1M2eHZ2S3l2a2VKYTAtUmI3Q3Q0ZVBWbGJkZFVkLWtHMGRaQzZ6Mm9NR1N3dTVKOGhoZFk2WFRDcGtxMkxFRy1SbzZGUlrSAXZBVV95cUxQUEVlOWV3cDhySHEycjFDWThvM0lVUEVaN0JQSHo4dzNaRVdRdnk5WVozTDlXMnM5Y0NXOGZPaXMtTTdMcUJ6eTNMNVJTNk9hM2JRYzhXREZYSGgtOUJLM25naWVhb0lVa0JabVVjcHJXZFdndTd3?oc=5",
     "time": "2026-12-07T15:20:46+00:00",
     "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Gold drops 1% as investors anticipate Fed rate hike, assess 2027 outlook - Crypto Briefing",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQk5qamRING5TcDJETTRsMmlDbE80WXBVaGtiWEZxbG5qeHNSWHJ2eFNFRERFdHhDVEtiTng0VXUtVXhzZWJoQ1FuRERWeVh1cXM0dmlsYmJEaDVCaUtERklFQnIzSGE0T2FqTjBJZ2lzYVBJSnJPUEZlWGQ5U0gxYmd6N0RxUm5nUXd0NGhyNGpRVDJYLUxBS0MzRG5xLVU?oc=5",
+    "time": "2026-12-07T18:05:50+00:00",
+    "sentiment": "bear",
     "event": false
    }
   ]
@@ -209,7 +209,6 @@
   }
  ],
  "series": [
-  3542.3,
   3564.5,
   3573.9,
   3602.7,
@@ -358,6 +357,7 @@
   3781.8,
   3781.8,
   3775.0,
-  3782.7
+  3782.7,
+  3793.1
  ]
 }
