@@ -67,10 +67,10 @@
   "edge": true,
   "optimized": "2026-12-06T01:10:09.165258+00:00"
  },
- "updated": "2026-12-08T11:00:48.723305+00:00",
+ "updated": "2026-12-08T12:06:14.610393+00:00",
  "demo": false,
  "symbol": "GC=F",
- "price": 3801.0,
+ "price": 3809.6,
  "status": "active",
  "session": {
   "filter": true,
@@ -97,12 +97,19 @@
  },
  "news": {
   "score": 0.0,
-  "event_risk": true,
+  "event_risk": false,
   "items": [
    {
     "title": "Gold steady ahead of Fed rate call, US inflation data - Reuters",
     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOXoyVDMweDgyOVNVUzNvV3dlVDRFMFBIb2w1ZEZveWw3eTdidzBrSWJubHBtQWNZZVRaOFdhTEZ6M2k0al9DZWxQUkpRd09VMF9RZWZuVDk1M004Z3QyZnlaX1lhZ1ZMMk1DMGpMOFRmRXljLXNUTWx6WlpjcVQ5RjRzbjk3U0tFbHdvX0tnbWlmMW1DRGVJ?oc=5",
-    "time": "2026-12-08T08:40:10+00:00",
+    "time": "2026-12-08T10:29:21+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Gold Price Today on December 08, 2026 - USA Today",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNT08yRlhISElQQXE5NFJ4ZXBKd3g3ODMyZ1dxM1NjbkMxM2ZWVW5tMzRRMnpfdEpZdzZfTlN2dGRIQU1KbFY5aHVXOWlMc2hVbjBfamlOMDl1Z1NsWVktb1plcDlGeG1NZDdEN2FTd2d4bXp2bmdoREZuNzU4bnVtcE1hVTRlNzVVUnE5UEx1QzY1VERXTWhBSk5NWW1iY3NkUDNJ?oc=5",
+    "time": "2026-12-08T11:11:09+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -121,13 +128,6 @@
     "event": false
    },
    {
-    "title": "Gold Price Today on December 07, 2026 - USA Today",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbU1CQnVEcmdvTWdqNjlSSFc1WXZ0U1p6ZkhJTDdPSDJoZmpuRnVpNmxfUmhrbGItY1Q5YjBJRk41TlVYajhHQnVyOGl5RS1Nc0ItQjQtdnVLSDF5Mkl3MnBMTU1uREVpU2VOenFwZjVETWFIbDBvMmJEenpZRk1ERFNJOWhvM1hjV2hiczlBUGNLNnQ0MHhUSnlqaHlfSGhVQkFz?oc=5",
-    "time": "2026-12-07T21:04:00+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
     "title": "Gold and silver prices could rally despite a Fed hike if markets see the end in sight \u2013 Heraeus - Kitco",
     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZXVjcG5xRTlRbEJ4b0w5cGswRzhaQXhGdkNpUE1nRE43bUkyWGdPLV9ROTJpVndLbGl1TUVUMFpReVVkc2NZMEg2REc2ak9VdDdDeFViMzlmeWZPdnNSdWFISnBNd3lzRTlPeFZBSldJRHNyQThCUGdMNWo4Uk9ISzJoSkRlaUhfZE5IY2l1SmR5VmZ6bW9fVU9oOFg0MEdxYjRQOXZtSmY0Z21hVUtjTjJDaVFEQVE?oc=5",
     "time": "2026-12-07T15:57:06+00:00",
@@ -135,16 +135,9 @@
     "event": false
    },
    {
-    "title": "Gold Prices Mixed Ahead of Federal Reserve Rate Decision as Investors Assess Monetary Policy Outlook - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUEMxYkRiOExPelhRS1dEemVoQjZ5OXRkTDJSWm0zaUZ2YnU1dDNQU1FYUUkzTGJQelhWaHpCdG1iNF80MjE5RzNxcjNKUTQ4MjhmdWRzLV94RVFxMmpkbkZ5bzB0SVVoZWpPTmlNaE1iV3RkS2ktM1ZLWlpGa1IzejdtcXV0dEJCTDN6ZEpHbmdDLUFHQ3Vzajh5Z0NYVGNmRTNJ?oc=5",
-    "time": "2026-12-08T10:18:29+00:00",
-    "sentiment": "neu",
-    "event": true
-   },
-   {
     "title": "Gold Rate Today in India, 08 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oS1doakpSUWg2blRCZGtNeWp5UXFadUo5cVZtTzd5bzBsdHNnUHlsTG9KVEN5UGVMaENmNVNDSGxrVmVLaHgtYWRPeEE?oc=5",
-    "time": "2026-12-08T06:23:05+00:00",
+    "time": "2026-12-08T09:22:00+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -163,11 +156,11 @@
     "event": false
    },
    {
-    "title": "Gold price ahead of Fed decision: Another plunge or the start of a rally? - Shanghai Metals Market",
-    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxON0xRUjJIbU9oWHNiNVFXMEk4eGktZXJCWTJmRktPMXIzVTZYeUxmMEl2M09HZm9PYU9Yc3VsOFBEWDc4RktORTB2Z0I0OUtLQVdLVFFsQS0ySW1YY0Nhc183RGwwSGFmLWcxZUlESkIzWVUyN295ZjlZT0NqcGNNSzk4TXBydk9SeF8xcEY0LTRSdHNDMnBHOEtJMC1aRW1TYldZcnFadXlBUklFZ1pfNXdDcDJ6UGdPdGg4VjRKa0FEUElIRk9IVWNKcFo1NjB5Q2huMGE5d1BkMkpHMnFF?oc=5",
-    "time": "2026-12-08T02:49:00+00:00",
+    "title": "Gold.com, Inc. (GOLD) Stock Price and Data - Business Insider",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1zdUcwaDB0VHhOZTdzMWVOVmh2ek0zTjZVcmdWU1AySFFESlRWd0VZOVZOcWZwR3JXZ1Y4SmtMWVBYYmlqbGZFX09KaWZDb2dYc01yOHc1T0lwTUUxXzNqN0piSWNRNzc2?oc=5",
+    "time": "2026-12-08T04:56:02+00:00",
     "sentiment": "neu",
-    "event": true
+    "event": false
    },
    {
     "title": "Indian jewellery buyers return to fresh gold as old-gold exchanges halve - Startup Fortune",
@@ -177,11 +170,18 @@
     "event": false
    },
    {
-    "title": "Gold Price Analysis Today | Forex Gold Analysis | XAU/USD Analysis - December 8, 2026 - Mitrade",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdnVwSS1RdjlfZHFzazhHU0hQNHZtTlNTX2FUaXBKS1cwZW5odGZRUmdCMml5NlFDUm5xOHlYbkhXdk9WU3NXOHd4TjJXdFZsMHJ1bTZHRF9vTUxQWWpkazg3TTdfSmxBNDlSTGpNRzUwN0JET1NDelp5cHJ3WUNsczRHbXY3aUZsWFAxa2FveG5QM25Xa2FJ?oc=5",
-    "time": "2026-12-08T03:07:12+00:00",
+    "title": "Gold price drop in 2026: Prices fall 31% from January peak in India; should investors buy now or wait for a recovery? - Livemint",
+    "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQY1VaUjExaTZDVUdqWm1wMHQ4SmIwTHl6Y21vTUtiRElMaDVMMnlMM3lxOUdXclhkYmhfNDJnZTNCUEFfVzVrRXJEY2cwR3NkNUNKZGIwQVhWWlRWdjYxc2pFX1VoU0VUQXdLeFFuVks3SHlLdEFxRXBFQnFWLUR2MGVJZDFCb3F4YUJYTkE0WlNtbDJ3SnBlR3VSaHpZQlhZUEV4UmxzaFVzeVR4SEV4R0tKblFZWXY5YVdCM25uMHBmSENXVGVKNG1qclRtdlVCa09CT3JCS3VxbjJNNDJvNDlxWHJJSHBUUTk3RTdnSnVjcmZ5cHE5elNDejRqTnN0S3hNdlRjYVVJZzlma0HSAZMCQVVfeXFMT2EwbzFlTjVEZS1kVlpmQ2lOaThiY2JHamQ4SWRvMXZ2VXlZZXdfQjJtTF9EMHpzcnB4QkhMeWRacEZBSGJwdUxGS0k4UFkxZl9RcEo5YWhBNWI4aWtESDBYX0paYm9ZZTFNc0FlSjI3Q0N6U2JlcjNoODl0OXg5cWt4bVpVY2lyY3dMLTRyS2prcmZwS0lNRHNxWWtoVENVLVNfd0JfODZEbWRmLVZNYkcwYTNYMFQxWGNrY0NwU2VfS196d3NxYXFaYXh4R0pfVlRGVlNTOW9nSUdzNUNOekVwamdhbmlMSUFrQnd0UFVGV3NYcFNDbHF5TFRwZkVWbDRVRXo4QzFyR2VGM3FSZE9qRjA?oc=5",
+    "time": "2026-12-08T11:46:23+00:00",
     "sentiment": "neu",
     "event": false
+   },
+   {
+    "title": "Gold price ahead of Fed decision: Another plunge or the start of a rally? - Shanghai Metals Market",
+    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxON0xRUjJIbU9oWHNiNVFXMEk4eGktZXJCWTJmRktPMXIzVTZYeUxmMEl2M09HZm9PYU9Yc3VsOFBEWDc4RktORTB2Z0I0OUtLQVdLVFFsQS0ySW1YY0Nhc183RGwwSGFmLWcxZUlESkIzWVUyN295ZjlZT0NqcGNNSzk4TXBydk9SeF8xcEY0LTRSdHNDMnBHOEtJMC1aRW1TYldZcnFadXlBUklFZ1pfNXdDcDJ6UGdPdGg4VjRKa0FEUElIRk9IVWNKcFo1NjB5Q2huMGE5d1BkMkpHMnFF?oc=5",
+    "time": "2026-12-08T02:49:00+00:00",
+    "sentiment": "neu",
+    "event": true
    }
   ]
  },
@@ -200,7 +200,7 @@
    "t": "Momentum agrees without being stretched"
   },
   {
-   "ok": true,
+   "ok": false,
    "t": "Price is near the 50 average, not chasing"
   },
   {
@@ -209,7 +209,6 @@
   }
  ],
  "series": [
-  3720.4,
   3717.4,
   3699.3,
   3693.0,
@@ -223,33 +222,33 @@
   3689.1,
   3678.5,
   3672.6,
-  3653.2,
-  3680.0,
+  3653.0,
+  3679.8,
   3666.7,
   3657.1,
-  3669.3,
+  3669.1,
   3659.5,
-  3656.2,
-  3651.7,
+  3656.4,
+  3651.6,
   3653.2,
-  3644.8,
+  3644.7,
   3637.4,
   3616.8,
   3641.4,
   3666.6,
   3668.7,
-  3659.4,
+  3659.5,
   3672.3,
   3676.2,
   3674.7,
   3672.2,
   3679.4,
-  3686.2,
+  3685.8,
   3689.9,
   3669.8,
   3677.4,
-  3630.6,
-  3635.6,
+  3630.5,
+  3635.7,
   3622.0,
   3633.0,
   3641.5,
@@ -261,12 +260,12 @@
   3600.8,
   3611.9,
   3626.2,
-  3628.3,
+  3628.0,
   3632.8,
   3637.4,
   3650.1,
   3648.5,
-  3656.9,
+  3657.0,
   3659.4,
   3665.5,
   3686.3,
@@ -280,21 +279,21 @@
   3686.1,
   3667.3,
   3667.1,
-  3688.0,
+  3688.3,
   3698.8,
   3693.8,
   3678.0,
   3675.3,
   3707.3,
-  3689.6,
+  3689.1,
   3677.1,
   3724.3,
   3761.8,
-  3763.5,
+  3763.6,
   3780.5,
-  3775.3,
+  3775.7,
   3788.1,
-  3775.5,
+  3774.7,
   3763.5,
   3776.3,
   3780.6,
@@ -304,25 +303,25 @@
   3752.8,
   3765.9,
   3758.0,
-  3721.8,
+  3722.3,
   3713.9,
   3697.6,
   3668.1,
-  3669.6,
-  3654.3,
+  3669.2,
+  3654.4,
   3665.1,
-  3663.9,
+  3664.0,
   3669.1,
   3679.2,
   3672.1,
-  3732.9,
+  3731.9,
   3749.9,
   3756.9,
   3790.7,
   3787.5,
   3791.3,
   3808.9,
-  3811.2,
+  3811.0,
   3783.3,
   3835.0,
   3817.9,
@@ -331,7 +330,7 @@
   3791.1,
   3792.1,
   3780.0,
-  3789.7,
+  3789.4,
   3793.1,
   3819.7,
   3801.5,
@@ -339,8 +338,8 @@
   3785.5,
   3785.0,
   3781.8,
-  3808.3,
-  3781.8,
+  3808.2,
+  3781.7,
   3781.8,
   3775.0,
   3782.7,
@@ -358,6 +357,7 @@
   3806.5,
   3800.0,
   3803.9,
-  3801.0
+  3806.2,
+  3809.6
  ]
 }
