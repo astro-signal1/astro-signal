@@ -67,14 +67,14 @@
   "edge": true,
   "optimized": "2026-12-06T01:10:09.165258+00:00"
  },
- "updated": "2026-12-08T21:58:38.511340+00:00",
+ "updated": "2026-12-08T23:00:40.254490+00:00",
  "demo": false,
  "symbol": "GC=F",
- "price": 3786.8,
+ "price": 3783.6,
  "status": "active",
  "session": {
   "filter": true,
-  "now": "New York",
+  "now": null,
   "windows": {
    "Cambodia": [
     "Asia/Phnom_Penh",
@@ -97,7 +97,7 @@
  },
  "news": {
   "score": -0.08,
-  "event_risk": false,
+  "event_risk": true,
   "items": [
    {
     "title": "Gold edges down as traders brace for Fed's final rate decision of the year - Reuters",
@@ -128,16 +128,16 @@
     "event": false
    },
    {
-    "title": "Gold Price Jumps $398 in 12 Days. Could AI Encryption Fears Push It to $5,000 Next Quarter? - FXEmpire",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZ084WGFnYzcweHZGYkNHY3N0MUJERFR1M2FYeWhPeU1KY0cxRWE2dXJEUDBaNWxNOU1LbEE0M1FJREMwWUczdUZxR09BN1FxSHF3NThDUXZKdXVqRUozRm90c3EzMEN6OWM3NGRFQ1A3REN6Q1hnNTdyOWtOdjE5RHlVaGVWUmtnQ3RITUk4OUxldnUzY3VnNXlEX3pSM21nNmMxMEE3bTVzczIwZUxYNmFiS1B3d2JCRmVOdUJubTZMTFVfWHpPbjB0ekoyQVg4R1k4?oc=5",
-    "time": "2026-12-08T05:57:00+00:00",
+    "title": "Current price of gold as of December 8, 2026 - Fortune",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZSlg4RGdrNm0yWXlKWjB5Qmtld2dLQ3pOMWlyZWVrNE9DcUVfbzlTaFlGcnZ3YXhtVHpzSGl1MWMtbU1FV1VPTmJzZUJaaWVUd2p6ZlE3Ujg4cjJ2cmJZSkF0VjJwRkZtMU9SSFVR?oc=5",
+    "time": "2026-12-08T14:09:00+00:00",
     "sentiment": "neu",
     "event": false
    },
    {
-    "title": "Current price of gold as of December 8, 2026 - Fortune",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZSlg4RGdrNm0yWXlKWjB5Qmtld2dLQ3pOMWlyZWVrNE9DcUVfbzlTaFlGcnZ3YXhtVHpzSGl1MWMtbU1FV1VPTmJzZUJaaWVUd2p6ZlE3Ujg4cjJ2cmJZSkF0VjJwRkZtMU9SSFVR?oc=5",
-    "time": "2026-12-08T14:09:00+00:00",
+    "title": "Gold Price Jumps $398 in 12 Days. Could AI Encryption Fears Push It to $5,000 Next Quarter? - FXEmpire",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZ084WGFnYzcweHZGYkNHY3N0MUJERFR1M2FYeWhPeU1KY0cxRWE2dXJEUDBaNWxNOU1LbEE0M1FJREMwWUczdUZxR09BN1FxSHF3NThDUXZKdXVqRUozRm90c3EzMEN6OWM3NGRFQ1A3REN6Q1hnNTdyOWtOdjE5RHlVaGVWUmtnQ3RITUk4OUxldnUzY3VnNXlEX3pSM21nNmMxMEE3bTVzczIwZUxYNmFiS1B3d2JCRmVOdUJubTZMTFVfWHpPbjB0ekoyQVg4R1k4?oc=5",
+    "time": "2026-12-08T05:57:00+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -149,18 +149,11 @@
     "event": false
    },
    {
-    "title": "Gold Rate Today in India, 08 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
-    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oS1doakpSUWg2blRCZGtNeWp5UXFadUo5cVZtTzd5bzBsdHNnUHlsTG9KVEN5UGVMaENmNVNDSGxrVmVLaHgtYWRPeEE?oc=5",
-    "time": "2026-12-08T18:25:01+00:00",
+    "title": "Gold price (XAU) forecast 2027: Bullion slips ahead of Fed rate decision - Beinsure",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9MNjNjS0g2bkNxczVudG9XcWxQMTJrV1h4clVqVkVRY09FUFpVdzRqLS01QkpDOEE4V0laOWl5ajM3WmwzSkpubUwwQm9pYzhkOHN0OExDNXpPSmRNYmVQeWVaRG5OWmZqLW9aLXh6TDA3dDI2YXk1Qg?oc=5",
+    "time": "2026-12-08T22:53:12+00:00",
     "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Gold price drop in 2026: Prices fall 31% from January peak in India; should investors buy now or wait for a recovery? - Livemint",
-    "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQY1VaUjExaTZDVUdqWm1wMHQ4SmIwTHl6Y21vTUtiRElMaDVMMnlMM3lxOUdXclhkYmhfNDJnZTNCUEFfVzVrRXJEY2cwR3NkNUNKZGIwQVhWWlRWdjYxc2pFX1VoU0VUQXdLeFFuVks3SHlLdEFxRXBFQnFWLUR2MGVJZDFCb3F4YUJYTkE0WlNtbDJ3SnBlR3VSaHpZQlhZUEV4UmxzaFVzeVR4SEV4R0tKblFZWXY5YVdCM25uMHBmSENXVGVKNG1qclRtdlVCa09CT3JCS3VxbjJNNDJvNDlxWHJJSHBUUTk3RTdnSnVjcmZ5cHE5elNDejRqTnN0S3hNdlRjYVVJZzlma0HSAZMCQVVfeXFMT2EwbzFlTjVEZS1kVlpmQ2lOaThiY2JHamQ4SWRvMXZ2VXlZZXdfQjJtTF9EMHpzcnB4QkhMeWRacEZBSGJwdUxGS0k4UFkxZl9RcEo5YWhBNWI4aWtESDBYX0paYm9ZZTFNc0FlSjI3Q0N6U2JlcjNoODl0OXg5cWt4bVpVY2lyY3dMLTRyS2prcmZwS0lNRHNxWWtoVENVLVNfd0JfODZEbWRmLVZNYkcwYTNYMFQxWGNrY0NwU2VfS196d3NxYXFaYXh4R0pfVlRGVlNTOW9nSUdzNUNOekVwamdhbmlMSUFrQnd0UFVGV3NYcFNDbHF5TFRwZkVWbDRVRXo4QzFyR2VGM3FSZE9qRjA?oc=5",
-    "time": "2026-12-08T11:46:23+00:00",
-    "sentiment": "neu",
-    "event": false
+    "event": true
    },
    {
     "title": "Gold Price Prediction: Could Another Fed Rate Hike Send Gold Below $3,600? - Coinpaper",
@@ -170,16 +163,23 @@
     "event": false
    },
    {
-    "title": "Gold Prices Today: What Investors Need to Know About Gold\u2019s Latest Move - 24/7 Wall St.",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaThfdEs1a1M4ZGpYak4zWXkycEdZS080M1JPZ1lvdHkyeDRRejF4WTJxVUFZUzFvZFNmYTBMXzNVT0lGTmpucEdoWDV1NS1fUjlENUFVNGxuS1hrRUh0Z1BVWU9maU9TNUlpbk9Bblp0eVNnU3JZeW90UVd6TFd1dWhDQlJvVzlLVVhuNXgyVFFhYlZ1Mk9GOFQ4bVRZbXJlNXlxOUdrczlsTzZwRTVvWmhQcw?oc=5",
-    "time": "2026-12-08T14:18:00+00:00",
+    "title": "Gold price drops below $3,800 with Fed's 2027 rate path in focus - www.tmgm.com",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNS1NVSTZQMTAtbjg4UGpqRHNvQWpfWXdIZklfVHh0bkJrZ2NfQmRxcHZwdXZVRkxIU0d5bk9KYzVwRjJKVWtWYW9aM3h2akw0bXcwVk43THpERUxHN044WDNFQ0ppT2VSemF6aHNDUHhCMDFGQUhLdGcwTFJfRHQ3Y3pIb2VkR0V0d3dLeEVjVFJqSVpQR2dUMnd4OW1rZEsxSkdXVGIySC1HOS1hNmg2SVhmTEZENWhmRkZjME9peWdxeUth?oc=5",
+    "time": "2026-12-08T18:38:33+00:00",
     "sentiment": "neu",
     "event": false
    },
    {
-    "title": "The price of gold today, Dec. 8, 2026 \u2014 and the best places to buy - CNBC",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE44UjVnaXNFdjgwcFFCUWhtbV8zR19PRnZua1Rpa1dDdUV4YXhsVk54VGh6NUl3VVdncFg0MzE5LVVwR3hoSlJWcXZhVkdpTkwzdFpmQ0hJZ3ZCdUg3dUE3T2Y5akVsZUtRRXRlajJNVnnSAXZBVV95cUxQLVdVNkZ3ek5YVkhIZ2dCRGo2YWpvYUNmOXZ3YVFuazVxY2xrYllpOXBuOTk0OXA1N0xUUmozOFllSUhXZ2E4NzZlaDVSSUtYVmVUUUxnNTlQSWR2SmVlU2ZOQ2ZwNG91ZFlDYjlyMEFncUhGb1BR?oc=5",
-    "time": "2026-12-08T16:41:11+00:00",
+    "title": "Gold price seen struggling for 3-6 more months amid Fed tightening, Metals Focus says - TradingView",
+    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOQTRFaUtTbDBLc2FraF9yWnRXRkNtTlVKczlnQzBJS3pza1VXdUZWY2Fjd0hSSFlZTVVvNmpfbkY3OE51T19GbTEzbkVjRl9raDFwSTRyX2xTNUVVMzg1SmFYRmh4V3p4enVSYU9JNEs2MmZrUXczcGdvWW00dmVLSUJndDdfQkxGb1U3cXVJVmE5WG9YV3dQdWJDX2pXS29MMHdaa09Ya2pVV1cwblhWazI3bXg0LXE0RWFMVnlvVFlYLVdSeVNwMVFQUlRZTTVBbmxLd2ZZSWtIVE1aZnIxUA?oc=5",
+    "time": "2026-12-08T22:40:55+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Gold Rate Today in India, 08 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oS1doakpSUWg2blRCZGtNeWp5UXFadUo5cVZtTzd5bzBsdHNnUHlsTG9KVEN5UGVMaENmNVNDSGxrVmVLaHgtYWRPeEE?oc=5",
+    "time": "2026-12-08T18:25:01+00:00",
     "sentiment": "neu",
     "event": false
    }
@@ -209,7 +209,6 @@
   }
  ],
  "series": [
-  3678.8,
   3689.1,
   3678.5,
   3672.6,
@@ -358,6 +357,7 @@
   3793.0,
   3792.2,
   3787.9,
-  3786.8
+  3786.8,
+  3783.6
  ]
 }
