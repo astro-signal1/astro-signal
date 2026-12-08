@@ -67,10 +67,10 @@
   "edge": true,
   "optimized": "2026-12-06T01:10:09.165258+00:00"
  },
- "updated": "2026-12-08T02:59:03.923478+00:00",
+ "updated": "2026-12-08T04:06:24.075771+00:00",
  "demo": false,
  "symbol": "GC=F",
- "price": 3810.6,
+ "price": 3812.0,
  "status": "active",
  "session": {
   "filter": true,
@@ -99,13 +99,6 @@
   "score": 0.0,
   "event_risk": false,
   "items": [
-   {
-    "title": "Gold retreats from over two-week high, Fed rate decision in focus - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNU1g3SFRnd1hrTlpLT2NSb3dPdFVnTlRyc2FVdGx5dUc5Y1N2MTRLWk5iZDVnYlJQeXAzZm83UlhMbzdPX3k4ZUpfWmRGTmhrTVh1aWhrbDdwamtRelUtS29mSlBmU1Q2dFc4eG9yZ0RUVWtfalhUREY0cDVUM2Qyd3NkQklkNERmb1VXNk45TVZJdUtRZDFDWlhzTDJoSXRJ?oc=5",
-    "time": "2026-12-07T19:12:22+00:00",
-    "sentiment": "neu",
-    "event": true
-   },
    {
     "title": "Gold Price Today on December 07, 2026 - USA Today",
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbU1CQnVEcmdvTWdqNjlSSFc1WXZ0U1p6ZkhJTDdPSDJoZmpuRnVpNmxfUmhrbGItY1Q5YjBJRk41TlVYajhHQnVyOGl5RS1Nc0ItQjQtdnVLSDF5Mkl3MnBMTU1uREVpU2VOenFwZjVETWFIbDBvMmJEenpZRk1ERFNJOWhvM1hjV2hiczlBUGNLNnQ0MHhUSnlqaHlfSGhVQkFz?oc=5",
@@ -163,6 +156,20 @@
     "event": true
    },
    {
+    "title": "Gold retreats from over two-week high, Fed rate decision in focus - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNU1g3SFRnd1hrTlpLT2NSb3dPdFVnTlRyc2FVdGx5dUc5Y1N2MTRLWk5iZDVnYlJQeXAzZm83UlhMbzdPX3k4ZUpfWmRGTmhrTVh1aWhrbDdwamtRelUtS29mSlBmU1Q2dFc4eG9yZ0RUVWtfalhUREY0cDVUM2Qyd3NkQklkNERmb1VXNk45TVZJdUtRZDFDWlhzTDJoSXRJ?oc=5",
+    "time": "2026-12-07T02:20:00+00:00",
+    "sentiment": "neu",
+    "event": true
+   },
+   {
+    "title": "Gold Price Analysis Today | Forex Gold Analysis | XAU/USD Analysis - December 8, 2026 - Mitrade",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdnVwSS1RdjlfZHFzazhHU0hQNHZtTlNTX2FUaXBKS1cwZW5odGZRUmdCMml5NlFDUm5xOHlYbkhXdk9WU3NXOHd4TjJXdFZsMHJ1bTZHRF9vTUxQWWpkazg3TTdfSmxBNDlSTGpNRzUwN0JET1NDelp5cHJ3WUNsczRHbXY3aUZsWFAxa2FveG5QM25Xa2FJ?oc=5",
+    "time": "2026-12-08T02:07:12+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
     "title": "Gold Price Today: Why Gold Prices Are Falling Ahead of Fed Meeting - Coinpedia",
     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWVhoS1p2anhpeW0wMnJMcnJNaEc2Y24za28waWlaQTAyUE8zMENiNjdLQUtfUGlVdHRSOVo0TmtvcEI2aVduNVI2RmQ1SGlEN2JRd0MxZ3BtYkdwNlQyS3JuT25VMHVMcXAtQ1IwTm03Y3JHNlVfa0NLRU1IYkYtQ1FNVHczRnc2VlBHeUg5SEtDNlpPelVLcFdhc2xOMXA0TTNhRnlR0gGrAUFVX3lxTE5wVXo2cy1GM0ptcVlPWk9qWjNGZXo3OGk3NkUyQ21SSlEwNnAwMXFMbEFVZGJJbVpTMC1XcHRUSHpCOHozZTRLNldwZ3F5TS1HQUpLM0cyOExQYjlucko5NU9pNExHNktKejh1SnYwaGVQd0VTR3VVSnlHWDY2Ri1ScGk2VkNxX245NUl1amVLT3A4YXZsTlJJSDRmVUd0ekQ3dFFYd2xzVXN6QQ?oc=5",
     "time": "2026-12-07T12:01:17+00:00",
@@ -173,13 +180,6 @@
     "title": "Gold prices mixed as investors weigh Fed outlook ahead of policy meeting By Investing.com - Investing.com",
     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTzZaeEIya2M1QW5OelZOMFlCTkhDUGFfMi05WXNjcm1rS3Q2QXJWWnBkTXRYajJyVGtLY1hMTHlyUmYwUV9paUVnY3BQUDRzMHBoSldGUXp1aVczbE1PZFNic1BzSms4Y0Jyc3Vveld6amQ4VXg5dWQwaGpib01qWmhWN0hCZ2ozRnhrbXlBa0p5d3BVUThsMWYxeGxaSXZEMlprZ2xyQ05CWHBCVk5xeWItN3djVlFsY09GT1UwMjd2QW00alpz?oc=5",
     "time": "2026-12-08T01:08:54+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "The first batch of young people who once loved hoarding small gold beans are collectively cooling off on this trend. - 36Kr",
-    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1XdDFxSjhEdmVpVGoxa1hIS2xSdnNsZDk5Q29McW9RRjRnaDVmR05uZEpEZVVVLU1Rc05vOEFpdEFpZGN0WjJJazA4RDJsa2ZLU3Rr?oc=5",
-    "time": "2026-12-08T00:54:53+00:00",
     "sentiment": "neu",
     "event": false
    }
@@ -209,8 +209,6 @@
   }
  ],
  "series": [
-  3590.7,
-  3597.4,
   3615.4,
   3602.1,
   3620.4,
@@ -358,6 +356,8 @@
   3805.7,
   3802.9,
   3787.7,
-  3810.6
+  3810.6,
+  3805.4,
+  3812.0
  ]
 }
