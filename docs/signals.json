@@ -67,14 +67,14 @@
   "edge": true,
   "optimized": "2026-12-06T01:10:09.165258+00:00"
  },
- "updated": "2026-12-07T23:09:04.559335+00:00",
+ "updated": "2026-12-08T01:16:09.461083+00:00",
  "demo": false,
  "symbol": "GC=F",
- "price": 3805.7,
+ "price": 3787.7,
  "status": "active",
  "session": {
   "filter": true,
-  "now": null,
+  "now": "Cambodia",
   "windows": {
    "Cambodia": [
     "Asia/Phnom_Penh",
@@ -96,7 +96,7 @@
   "net_pips": 724
  },
  "news": {
-  "score": -0.08,
+  "score": 0.0,
   "event_risk": false,
   "items": [
    {
@@ -128,13 +128,6 @@
     "event": true
    },
    {
-    "title": "Gold price surrenders $3,800 as Fed decision, US CPI lurk - FXStreet",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTDVxVnFKNzBoZVFlNldKSkJsNWhONnB4QXFfMmdEU1JCWW9oZF9fTnFjSkxDWEFwUFdYbkdaMDZqQnAtZHZmRGR4ZkNUM0syb0ZaT3RXN3A2YlNRV1ctbTVOZFRrdmJkejlCMjQyMWptVjRDMXU5R29rTUhLNGM5RHdwQmR0TEIxWDVOTG91bWJPbTZsZ1BKejgtZm83QlE?oc=5",
-    "time": "2026-12-07T18:16:22+00:00",
-    "sentiment": "neu",
-    "event": true
-   },
-   {
     "title": "Gold Price Forecast 2027: Could Gold Reach $5,000? - GoldSilver",
     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4wTVlqSHUwakhpWlNFa2dCZ1d4azN2bm9VRUtVLXhSTzRUbDduMDJhN3A2U1YydFZXeUtEM0czc3g5NWdoYkpQRTdkTURCVGk5VWY5RkUyN0pqajZIWkszeDVDc2tUaU1LcnFBX1pfRF9ETzRkRXpyRVBR?oc=5",
     "time": "2026-12-07T17:33:20+00:00",
@@ -142,9 +135,23 @@
     "event": false
    },
    {
+    "title": "Gold price surrenders $3,800 as Fed decision, US CPI lurk - FXStreet",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTDVxVnFKNzBoZVFlNldKSkJsNWhONnB4QXFfMmdEU1JCWW9oZF9fTnFjSkxDWEFwUFdYbkdaMDZqQnAtZHZmRGR4ZkNUM0syb0ZaT3RXN3A2YlNRV1ctbTVOZFRrdmJkejlCMjQyMWptVjRDMXU5R29rTUhLNGM5RHdwQmR0TEIxWDVOTG91bWJPbTZsZ1BKejgtZm83QlE?oc=5",
+    "time": "2026-12-07T18:16:22+00:00",
+    "sentiment": "neu",
+    "event": true
+   },
+   {
     "title": "Current price of gold as of December 7, 2026 - Fortune",
     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE54WW1fUl9WTFQtaEV0MkNKQmZSMXY0NGxIUWd5d1J5d1dtVVh4MjF0T2tjUHRZX0lCUEswMHZZUGRhYWNTcl9hRkN3WEJVSFJWcGVUNmg3b1VMMnZrRmc4OFNaVGd0VDZGVUZjYVhn?oc=5",
     "time": "2026-12-07T14:03:00+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Gold Rate Today in India, 08 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oS1doakpSUWg2blRCZGtNeWp5UXFadUo5cVZtTzd5bzBsdHNnUHlsTG9KVEN5UGVMaENmNVNDSGxrVmVLaHgtYWRPeEE?oc=5",
+    "time": "2026-12-08T00:21:09+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -163,9 +170,9 @@
     "event": false
    },
    {
-    "title": "Gold Rate Today in India, 07 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
-    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oS1doakpSUWg2blRCZGtNeWp5UXFadUo5cVZtTzd5bzBsdHNnUHlsTG9KVEN5UGVMaENmNVNDSGxrVmVLaHgtYWRPeEE?oc=5",
-    "time": "2026-12-07T18:20:11+00:00",
+    "title": "The first batch of young people who once loved hoarding small gold beans are collectively cooling off on this trend. - 36Kr",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1XdDFxSjhEdmVpVGoxa1hIS2xSdnNsZDk5Q29McW9RRjRnaDVmR05uZEpEZVVVLU1Rc05vOEFpdEFpZGN0WjJJazA4RDJsa2ZLU3Rr?oc=5",
+    "time": "2026-12-08T00:54:53+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -174,13 +181,6 @@
     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5JV05UbmlIelh6ZW5HYWFqdnN1RTlIbHVUNEcxMjVEWHVjU1M2eHZ2S3l2a2VKYTAtUmI3Q3Q0ZVBWbGJkZFVkLWtHMGRaQzZ6Mm9NR1N3dTVKOGhoZFk2WFRDcGtxMkxFRy1SbzZGUlrSAXZBVV95cUxQUEVlOWV3cDhySHEycjFDWThvM0lVUEVaN0JQSHo4dzNaRVdRdnk5WVozTDlXMnM5Y0NXOGZPaXMtTTdMcUJ6eTNMNVJTNk9hM2JRYzhXREZYSGgtOUJLM25naWVhb0lVa0JabVVjcHJXZFdndTd3?oc=5",
     "time": "2026-12-07T15:20:46+00:00",
     "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Gold drops 1% as investors anticipate Fed rate hike, assess 2027 outlook - Crypto Briefing",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQk5qamRING5TcDJETTRsMmlDbE80WXBVaGtiWEZxbG5qeHNSWHJ2eFNFRERFdHhDVEtiTng0VXUtVXhzZWJoQ1FuRERWeVh1cXM0dmlsYmJEaDVCaUtERklFQnIzSGE0T2FqTjBJZ2lzYVBJSnJPUEZlWGQ5U0gxYmd6N0RxUm5nUXd0NGhyNGpRVDJYLUxBS0MzRG5xLVU?oc=5",
-    "time": "2026-12-07T18:05:50+00:00",
-    "sentiment": "bear",
     "event": false
    }
   ]
@@ -200,7 +200,7 @@
    "t": "Momentum agrees without being stretched"
   },
   {
-   "ok": false,
+   "ok": true,
    "t": "Price is near the 50 average, not chasing"
   },
   {
@@ -209,8 +209,6 @@
   }
  ],
  "series": [
-  3602.7,
-  3617.8,
   3603.8,
   3590.7,
   3597.8,
@@ -358,6 +356,8 @@
   3782.7,
   3793.1,
   3805.8,
-  3805.7
+  3805.7,
+  3802.9,
+  3787.7
  ]
 }
