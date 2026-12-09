@@ -67,14 +67,14 @@
   "edge": true,
   "optimized": "2026-12-06T01:10:09.165258+00:00"
  },
- "updated": "2026-12-09T20:24:17.321247+00:00",
+ "updated": "2026-12-09T22:14:24.518899+00:00",
  "demo": false,
  "symbol": "GC=F",
- "price": 3815.4,
+ "price": 3858.8,
  "status": "active",
  "session": {
   "filter": true,
-  "now": "New York",
+  "now": null,
   "windows": {
    "Cambodia": [
     "Asia/Phnom_Penh",
@@ -96,7 +96,7 @@
   "net_pips": 724
  },
  "news": {
-  "score": 0.0,
+  "score": -0.08,
   "event_risk": false,
   "items": [
    {
@@ -109,7 +109,21 @@
    {
     "title": "Gold Price Forecast: Gold Rebounds as Treasury Yields Ease - FXEmpire",
     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUVdjb1RpWF9uREEya0hOVUx6VHhfRnJxWVlxMEpERjhIY25yQU9YbDdabEhESGtZVUZ2NGJVWWtnRDVadENvMHo1X1RDRGJyN0hmUjRBbi1zNERXZjFuY3Fud3ZRUDltMHAyODNVWjJpTTlkWloyZ0QtSjk5NmNIN1hRS0d0YkZHVmt5Y19TVWpwSHRCUGVLel9HYlh2dUttOWdtV21lNDZuenFH?oc=5",
-    "time": "2026-12-09T19:37:44+00:00",
+    "time": "2026-12-09T22:09:20+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Gold price nears $3,800 as Fed decision puts 2027 rates in focus - FXStreet",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZlppenl5UHhaN2sxRGRHeFpDUWpKYmtqY3pUWGlpZnlRcXB4VWMwWGhlbWlQMjhPY0tDUWVSZFRlQ2dhR252TWxheFNQM205d2Y5TV9JNzh6NTY2Wm82WUVhdVkwSkt6NnhtRkZhQXludUJRczF1YWx3U3IxMlhjcTZPS1AwcGpibzRvZi1DM1E3Yk80QVZBUGtyQmd6U3dZOTkwZU0yTGtFdw?oc=5",
+    "time": "2026-12-09T18:03:55+00:00",
+    "sentiment": "neu",
+    "event": true
+   },
+   {
+    "title": "Gold Price Today on December 09, 2026 - USA Today",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZnpQUF9tUGdJVFA3ci0tVWxic1Z2eW9rVHhtVEN2WGF0QjhYaFFCbjBmTkpEUGNuQmRPc2JlMHBUN182RXFjUzA5OTVDZ0E4bXFYdVdoQUlCOFg3MjdBamt6a1A4R1k5ZkI5dTh3TVpMRmJSUzZLclZVTUpyc1FJZXZ0Vm9YeGVqQWxjSTFrTmNrQmNXRUQzeWdlVjk5RkowUDlz?oc=5",
+    "time": "2026-12-09T21:04:00+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -121,11 +135,11 @@
     "event": false
    },
    {
-    "title": "Gold Price Today on December 09, 2026 - USA Today",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZnpQUF9tUGdJVFA3ci0tVWxic1Z2eW9rVHhtVEN2WGF0QjhYaFFCbjBmTkpEUGNuQmRPc2JlMHBUN182RXFjUzA5OTVDZ0E4bXFYdVdoQUlCOFg3MjdBamt6a1A4R1k5ZkI5dTh3TVpMRmJSUzZLclZVTUpyc1FJZXZ0Vm9YeGVqQWxjSTFrTmNrQmNXRUQzeWdlVjk5RkowUDlz?oc=5",
-    "time": "2026-12-09T17:09:00+00:00",
+    "title": "Gold Gains Ahead Of Fed Rate Decision \u2014 Strategist Says It\u2019s Making Him \u2018A Little Nervous\u2019 - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUTJUVThJZndjaFdBNS11b0xxZlVFNW43ZlFkZWZVTWUyWFhoMkNOWEl4NnB5Ulh5dWVPRzRQWXBQeHl2WkJ5d0lEcmNSc3hmbnlua1ZWbVlqUzEzaHh3ZFd4Y3FBNXI3YkNMeUZwN1JTMTNINWF0WnRlNDc1SjlVZUJzc1BUTkxGNTJNc05jdGZRbVVha0hHQXExdw?oc=5",
+    "time": "2026-12-09T17:31:51+00:00",
     "sentiment": "neu",
-    "event": false
+    "event": true
    },
    {
     "title": "Gold price pushes above $3,800 as US existing home sales drops 6.2% in November - Kitco",
@@ -135,25 +149,11 @@
     "event": false
    },
    {
-    "title": "Gold price today, Wednesday, December 9, 2026: Gold prices open lower ahead of widely expected Fed decision - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPUlNGNURudXhTYWhiUzVXRXZ5YXVtMFhYVmNiREJRUkgwaGNkVjJNNUE5WG1UMEdPNUszSWtpNkZjZFVMdmR3OWlYeUFxbkxLa1ZsdzBJR1daQUFoNUkxVTJLS3hPRnJsUThMdUZCVHl3Y2hTTnA2aDk2cXNoYllPQWVzbGd1VXlvUTJkV2lvNHU3cVN0Z2xwektPeGlVZjRPRzU1UFVNMUU1U25ZYkpmUEJ3QUpyUFRZY01VU2w0eVp2enYzc25OSzFfbG9qMFd3dVNmbHpER2xCT2tRY2N6UFpEZEFJN1hKSk4xUms3VFVoZ2FWVHBBRWp6Y2trbzVTdXlubVUwQmNxb2c?oc=5",
-    "time": "2026-12-09T12:19:59+00:00",
-    "sentiment": "neu",
-    "event": true
-   },
-   {
     "title": "Current price of gold as of December 9, 2026 - Fortune",
     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9TM3JxMjR6NUNneWVYeXhHTFRTeFJFdWxvVGJidHJIdnRVeDFfM1dzR3V3XzlUN0RCMUtjaGhlY3VMZlpPZHRIMFFiOTQzUnRKUHhma04ybjhuR0h5WVFpT1JWZDFXdDlEaExFLUNn?oc=5",
     "time": "2026-12-09T14:08:00+00:00",
     "sentiment": "neu",
     "event": false
-   },
-   {
-    "title": "Gold price nears $3,800 as Fed decision puts 2027 rates in focus - FXStreet",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZlppenl5UHhaN2sxRGRHeFpDUWpKYmtqY3pUWGlpZnlRcXB4VWMwWGhlbWlQMjhPY0tDUWVSZFRlQ2dhR252TWxheFNQM205d2Y5TV9JNzh6NTY2Wm82WUVhdVkwSkt6NnhtRkZhQXludUJRczF1YWx3U3IxMlhjcTZPS1AwcGpibzRvZi1DM1E3Yk80QVZBUGtyQmd6U3dZOTkwZU0yTGtFdw?oc=5",
-    "time": "2026-12-09T18:03:55+00:00",
-    "sentiment": "neu",
-    "event": true
    },
    {
     "title": "Gold price slips as Fed signals more rate hikes ahead in 2027 - Mining.com",
@@ -170,17 +170,17 @@
     "event": false
    },
    {
+    "title": "Fed Dashes Hopes Of Gold Rally After Signaling More Interest Rate Hikes - Forbes",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObGNSU0p5b0ZybmE2bkYzdkV0VnRJeEx3bnFJQTdpcEs2R0RZSGlvVVNncEljNDh0Y2NrNHRLalR0OVhEQTFYTjE2SVpBMVFCWWNFYVQxQmVOeUdSNDdRX3Zpb21XRTRhYW1IR2Z1cm5Cc2tPSE91SElfY2tYSWJzTVFTMTluMktfZGx4RnFoTkdpR21WOVBTTGozWUxReXdQaTN2dm9QZTNfRVhXWWhZRUZOY0JWQ3MtSWM4emRYb05iZw?oc=5",
+    "time": "2026-12-09T20:06:00+00:00",
+    "sentiment": "bear",
+    "event": false
+   },
+   {
     "title": "Gold rebounds toward $3,800, silver jumps over 1% before Fed rate announcement - Kitco AM Report - Kitco",
     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa3Z3VWl4Z2c2dkI1SExSX2hzMkx5ZFFwMVNWVEtIZTlfckxVRDJoeFoxNXNxRHZxVG1FV2hmUDFwNFduMDlNeTNSdGIxYndVOU9iTjFERmF6NFUzQnByUGt0Y2h1ZWZmRFdEQ0ZmamtYaGNSZnIwY0dfNkF0MWVUMmxzOEh6clZhUVVQejhrMDhDVFVyS1didzZPWk9UWnB5bTZMdE42VHRSNDhYSm8tLVk3REg2dzhrbE5Z?oc=5",
     "time": "2026-12-09T14:03:55+00:00",
     "sentiment": "bull",
-    "event": false
-   },
-   {
-    "title": "Gold and Silver Price Forecast: Fed Guidance Could Revive the Rally - FXEmpire",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNU1nOGRFU2NQRDNQZHdVRE1ERl9xSVVsQkpwZFQzYTBSdWJNM1N2SEkwU0pFX3lhSFFGUmtmdmNUaFoxVG40VE01NG9rVTIwTlZIeDBvQnpYZnItcVBJRWI5M3lOVjAyNHRPRi1DRVZrbmJQbFYtSEExU1VSOGpRYzE5elE5QkhzTGxjeFlrbWlLZ3lKNGpac25sRUVCRl9NdVBadDlGUzlJWEZ3SS1wSWEzNVRHUUs1?oc=5",
-    "time": "2026-12-09T07:33:35+00:00",
-    "sentiment": "neu",
     "event": false
    }
   ]
@@ -200,7 +200,7 @@
    "t": "Momentum agrees without being stretched"
   },
   {
-   "ok": true,
+   "ok": false,
    "t": "Price is near the 50 average, not chasing"
   },
   {
@@ -209,8 +209,6 @@
   }
  ],
  "series": [
-  3674.7,
-  3672.2,
   3679.4,
   3686.2,
   3689.9,
@@ -358,6 +356,8 @@
   3811.3,
   3805.6,
   3810.2,
-  3815.4
+  3815.4,
+  3876.2,
+  3858.8
  ]
 }
