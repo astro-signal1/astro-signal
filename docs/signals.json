@@ -67,10 +67,10 @@
   "edge": true,
   "optimized": "2026-12-06T01:10:09.165258+00:00"
  },
- "updated": "2026-12-09T19:02:28.074046+00:00",
+ "updated": "2026-12-09T20:24:17.321247+00:00",
  "demo": false,
  "symbol": "GC=F",
- "price": 3805.3,
+ "price": 3815.4,
  "status": "active",
  "session": {
   "filter": true,
@@ -97,12 +97,19 @@
  },
  "news": {
   "score": 0.0,
-  "event_risk": true,
+  "event_risk": false,
   "items": [
    {
     "title": "Fed Could Trigger Gold Price Rally Even If Interest Rates Rise, Analysts Say - Forbes",
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRGFWSEFwd3hRdHZtaEFhVjVHQWVnTkkyZnB0U2kyMm5FZHQ4Yk1kenVxai1SVmxOQXlObDJOME5lMHVTYmszeldJZC1mMnJ2LTI5a0dmY0gzRkxhYW5XdnVMcG9JMk9oMkVjRHJvcUpJNXM0Yml1ekE1YWdtTUp0UWlxZEtJTlNBZG0yTUJHN05MaTI4MUNrMTd4SXdIbnJRTnlpOUtDTnN3QQ?oc=5",
     "time": "2026-12-09T15:40:02+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Gold Price Forecast: Gold Rebounds as Treasury Yields Ease - FXEmpire",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUVdjb1RpWF9uREEya0hOVUx6VHhfRnJxWVlxMEpERjhIY25yQU9YbDdabEhESGtZVUZ2NGJVWWtnRDVadENvMHo1X1RDRGJyN0hmUjRBbi1zNERXZjFuY3Fud3ZRUDltMHAyODNVWjJpTTlkWloyZ0QtSjk5NmNIN1hRS0d0YkZHVmt5Y19TVWpwSHRCUGVLel9HYlh2dUttOWdtV21lNDZuenFH?oc=5",
+    "time": "2026-12-09T19:37:44+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -135,23 +142,9 @@
     "event": true
    },
    {
-    "title": "Gold and Silver Price Forecast: Fed Guidance Could Revive the Rally - FXEmpire",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNU1nOGRFU2NQRDNQZHdVRE1ERl9xSVVsQkpwZFQzYTBSdWJNM1N2SEkwU0pFX3lhSFFGUmtmdmNUaFoxVG40VE01NG9rVTIwTlZIeDBvQnpYZnItcVBJRWI5M3lOVjAyNHRPRi1DRVZrbmJQbFYtSEExU1VSOGpRYzE5elE5QkhzTGxjeFlrbWlLZ3lKNGpac25sRUVCRl9NdVBadDlGUzlJWEZ3SS1wSWEzNVRHUUs1?oc=5",
-    "time": "2026-12-09T07:33:35+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
     "title": "Current price of gold as of December 9, 2026 - Fortune",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HR2U0NnJfZ0tuTUR3cUFhUFlva0p4U0xhNlFNNGl6YkZad2kweXFfUUw3X1Z3dGRkQ2hNSWJIQ242ZTZBeEZaNU5TOEtNSnRpanpMV21McE5hZDA3eDBBVGstRURKS3RVWmxnRQ?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9TM3JxMjR6NUNneWVYeXhHTFRTeFJFdWxvVGJidHJIdnRVeDFfM1dzR3V3XzlUN0RCMUtjaGhlY3VMZlpPZHRIMFFiOTQzUnRKUHhma04ybjhuR0h5WVFpT1JWZDFXdDlEaExFLUNn?oc=5",
     "time": "2026-12-09T14:08:00+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Gold price checks outrank the IPL in India's 2026 Google searches - PPC Land",
-    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMzktMGpDNnFaOWpQOVBUSXBaQUJKYW51UWRBNUtMZlY4ZnRlRGZkXzR6UW16cmpaaVpZY0FnSDlnN0dQY3Izbnp6ZFBHRzRuT3IzbzZfd0dQSEdKMzNLeXd6d3czVmZKZGpXU1p0Z3RObHNXcE5JN3RlWWg2R2xxZ0F3RmdMclR5OGc?oc=5",
-    "time": "2026-12-09T18:00:00+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -163,23 +156,30 @@
     "event": true
    },
    {
-    "title": "Gold Rate Today in India, 09 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
-    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oS1doakpSUWg2blRCZGtNeWp5UXFadUo5cVZtTzd5bzBsdHNnUHlsTG9KVEN5UGVMaENmNVNDSGxrVmVLaHgtYWRPeEE?oc=5",
-    "time": "2026-12-09T15:35:30+00:00",
+    "title": "Gold price slips as Fed signals more rate hikes ahead in 2027 - Mining.com",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVE15SHlMSXI4N3ZZbWdUOU5QcGsteWViMm5tc0UwWWQ2U3d3eFVwUkJIVmZVUFlzcFA2U1AzLWY1SjFLbFRTZ3R6LTV3R2xjSmFEX3I3bHBXZ3d4V2xYLVVNN1pIZm9VNmxvQ09YVzFqdm9UNHhEeHJ1WkY5cU1OYlJBbS1FOHE3b3NKWHowSnlUR00?oc=5",
+    "time": "2026-12-09T20:06:43+00:00",
+    "sentiment": "bear",
+    "event": false
+   },
+   {
+    "title": "Gold price checks outrank the IPL in India's 2026 Google searches - PPC Land",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMzktMGpDNnFaOWpQOVBUSXBaQUJKYW51UWRBNUtMZlY4ZnRlRGZkXzR6UW16cmpaaVpZY0FnSDlnN0dQY3Izbnp6ZFBHRzRuT3IzbzZfd0dQSEdKMzNLeXd6d3czVmZKZGpXU1p0Z3RObHNXcE5JN3RlWWg2R2xxZ0F3RmdMclR5OGc?oc=5",
+    "time": "2026-12-09T18:00:00+00:00",
     "sentiment": "neu",
     "event": false
    },
    {
-    "title": "Gold (XAU/USD) Price Forecast: Bullish Momentum Faces Key Test - FXEmpire",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQjJvRUNUbUktOWEyVUFBQklSRVItVG92TVpJaVBQSkxfNlZlSEZtdDloUC1xMHl2QmFTb2kyeVd6NHhNQkJTcUREZGxTUUl6Q3E4MF9XdWYxRWhsbzNkUDRZbmZOMUhDZEFSaHBYTXdKdkdoMW9UY19TZWs0aERQcGdOSE5iUjNIV0lZNk9oMnZKZDUxdFZoS0drUHA5cWJ5SjBpaUZIUFItb2dwUnNB?oc=5",
-    "time": "2026-12-09T06:17:00+00:00",
-    "sentiment": "neu",
+    "title": "Gold rebounds toward $3,800, silver jumps over 1% before Fed rate announcement - Kitco AM Report - Kitco",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa3Z3VWl4Z2c2dkI1SExSX2hzMkx5ZFFwMVNWVEtIZTlfckxVRDJoeFoxNXNxRHZxVG1FV2hmUDFwNFduMDlNeTNSdGIxYndVOU9iTjFERmF6NFUzQnByUGt0Y2h1ZWZmRFdEQ0ZmamtYaGNSZnIwY0dfNkF0MWVUMmxzOEh6clZhUVVQejhrMDhDVFVyS1didzZPWk9UWnB5bTZMdE42VHRSNDhYSm8tLVk3REg2dzhrbE5Z?oc=5",
+    "time": "2026-12-09T14:03:55+00:00",
+    "sentiment": "bull",
     "event": false
    },
    {
-    "title": "Gold price at CAD$5,418/oz after Bank of Canada raises 25 bps, sees stronger growth in early 2028 - Kitco",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYW5wTHcwS3VrTnVrTlNtVWk5Q0RKVGxZX3Y0MFh5SV9hRVJSN21MZGw1ZHJrWklRbGxJVGlTQnRzeURmOHFSVDIxeWtFXzRSVVEtUnhyVzY3dzVGY1BqX29ubEQ3U0tXZk14VDY2bWZPVDJVWW96eXpmSG9aeFFuQ1BFMHZLWElSbFpYWmZPZjg3NzlQR3ptNFM5UTVHWldWMFRBaTlaUEM4RndSZGNnaUtSN0M1cUdscnkw?oc=5",
-    "time": "2026-12-09T14:45:12+00:00",
+    "title": "Gold and Silver Price Forecast: Fed Guidance Could Revive the Rally - FXEmpire",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNU1nOGRFU2NQRDNQZHdVRE1ERl9xSVVsQkpwZFQzYTBSdWJNM1N2SEkwU0pFX3lhSFFGUmtmdmNUaFoxVG40VE01NG9rVTIwTlZIeDBvQnpYZnItcVBJRWI5M3lOVjAyNHRPRi1DRVZrbmJQbFYtSEExU1VSOGpRYzE5elE5QkhzTGxjeFlrbWlLZ3lKNGpac25sRUVCRl9NdVBadDlGUzlJWEZ3SS1wSWEzNVRHUUs1?oc=5",
+    "time": "2026-12-09T07:33:35+00:00",
     "sentiment": "neu",
     "event": false
    }
@@ -209,7 +209,6 @@
   }
  ],
  "series": [
-  3676.2,
   3674.7,
   3672.2,
   3679.4,
@@ -358,6 +357,7 @@
   3823.1,
   3811.3,
   3805.6,
-  3805.3
+  3810.2,
+  3815.4
  ]
 }
