@@ -67,10 +67,10 @@
   "edge": true,
   "optimized": "2026-12-06T01:10:09.165258+00:00"
  },
- "updated": "2026-12-09T13:37:13.207226+00:00",
+ "updated": "2026-12-09T15:41:57.108274+00:00",
  "demo": false,
  "symbol": "GC=F",
- "price": 3801.4,
+ "price": 3817.6,
  "status": "active",
  "session": {
   "filter": true,
@@ -97,12 +97,12 @@
  },
  "news": {
   "score": 0.17,
-  "event_risk": true,
+  "event_risk": false,
   "items": [
    {
     "title": "Gold rises as dollar pauses ahead of Fed rate decision - Reuters",
     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdDZnZV9vOHJ6R3l6NXlzZXIwU0dXd2xxRlJWb3MtUDcxWXp6Z1RXck9mUS1kZmJFbXlxcTQ1WDBCR2g4MWVLTEhLajd6aTlOLWd2dk5kZnd6dVdtZ0pDNkhpNk1IcE9pN1NHZ3JzdXJIZFotTnU2Sjk4c0NweTBRa1RkQzFiLXZrbkRoWkowSGs?oc=5",
-    "time": "2026-12-09T11:58:26+00:00",
+    "time": "2026-12-09T13:32:19+00:00",
     "sentiment": "bull",
     "event": true
    },
@@ -128,23 +128,9 @@
     "event": false
    },
    {
-    "title": "Gold trades steady as investors await Fed rate decision - CNBC",
-    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1GdVhLbDNKZ1J5dkdaMGF2bWRCR1BpV19xeGhNMlhKaW4tS3VVYWpRSWFJVEFvdXNaOHMxZTJKTEVKeEdGSDZaSUJYYnltSUJYU2FkTEFIZ0FQZ19OOXpGY0FZTTEtRExYb1k1TU80SnkxRW9IeW9oZDBYUdIBgAFBVV95cUxNdi16NjV1MTg2dUd2ZFBTZGJoS3ZUV3RGRnlQSnc4dmJ6eUx5NnZ1SUFCelVmZGpWSHBDbDZRRFZHdE1XTDdJVmZ5S2Z3aXFQMkVTaXczZTJoRFI4N1NtNnVZczI5cENNc1B6UmJiNktxSEJZMDl2cEstNlFqaWhtdg?oc=5",
-    "time": "2026-12-09T06:07:02+00:00",
-    "sentiment": "neu",
-    "event": true
-   },
-   {
-    "title": "Gold price could struggle for another 3-6 months as Fed tightening weighs on demand \u2013 Metals Focus - Kitco",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORXdnNk5XVk9UNVNkNDlpb281dTZZQTZkMDRMUldXazlVWEQxZC1FdGdFMzYwNWt2U29hVHpYMWp4Mm5ZVDZTTklVd0hVU1NPRFJLUmF3cEJ6Q2RSeWJvY0FfZG5MNEFRNld2S0V4alU4U2hjTHZMMXk4bGRSaEwwbVQ3cEFoamg0ZE94N3BpNHNKY1VkUnRoRU9DSkYtMkQ2Z2hud2U3dDRheWxyUTdSZGc5UzRCNm1UcHln?oc=5",
-    "time": "2026-12-08T21:03:53+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Gold price prediction today: Will gold prices continue to recover? Check December 9, 2026 outlook - The Times of India",
-    "link": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxQdWgwUVNXQmhkdTBVa2E4Nmo3cGtmY1ZoVkpwNnFRT2JncW5RaUpEcjAwY1Qxc2RETy1SMlBWMW03MGlRNlhWWk1XUExDckh0a0k4MTgxTV82WDlFcV92WUhPYVVTRXlWZWxodmtiZmU4M1lwSVhQQWp4V01kRUdlOXd0SlAxeVhPVnIwOTZsWWxVQlMxbFAtaTFpWXNzeEp1a2tDal84bGcyWW5mSkJVdGpkaUZoamFSdGhzYXptRGlOZVRxSkFmQ3VnSnd4bU9Id1Zabkoyc2QxNldzTVBmVWdRdXNVOHRTd0syVzBIVU1UQVVwWnBoRU1wR0c5VmhJWlpyaXVmUVRuYVZKYWtpdTJoUGowY1cybGQxRG9ObWQzT3k4ODFVbE9hemw0NzByNzFTMjZWY3JZWndNUV9MNTRfNE5MRkhBR01UQ1JVa3BOQ05vTzU0ci15c1NEc2o2aVUxSNIB6gJBVV95cUxQZ0ZZby02ZktoRjBkWEYtdndNZjR0eTVFUWU0MzRtUzBiZHY4RUVHMUFVZUhXbm15SGFkeG1lMDhaRmVXZHhyeDgybnZEUXVZWEJmeWFWbUMxYmdIampWbG1KV3NHQkZrTG5FQkR1cVlZbldveVFaR1VIcGxaTS02UW15WXpjdWFYdlNOU09jZjR2V2hJeVNXNGlDel9BT2R3cTZTTndHQjItb2Q3eUx0aXphQVhOMkpkMTlkOWJ5dDB1bXdiZmphOHlqWjhIRU96X0d2dGVmbTZobmJBN21OOWxreTktd2tJQkl3ZDJDQ2NudzFpVkNybEo4M2x3aEFGT3VaNW51dGRoLXNRT0tfX05LaUl5ank3eGMxT3Vva053WjlWNmIwZzBuM0U0ekRFdnJWeHc5TWV4dlZ6WVY1bzF3Z2lETDBvaUlaSmY2VUZOekVVR25Xc0JPaTQtZ3JsSUl4THRQZzliQQ?oc=5",
-    "time": "2026-12-09T06:27:00+00:00",
+    "title": "Gold price pushes above $3,800 as US existing home sales drops 6.2% in November - Kitco",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNN25KdG50bVp4SFdSMENRU1NzV1Y0VHBFUk43d2JtM1R4UFF2bWtsclVSOU1BOUpQeEcxSG9Xd0hJdzU4ZFZsVHJCaml2RmJQal9lRXdELUdYOU84V3pnZjQ5UkpLX19lWHRCazhCdlkzOEJmMWJaZ29GZWdEQWlHQ3VPYlJCNlljUXlvbkZ1dDRVMGVScThQQjY4ekU1VVhtMTdkbU1kZnJrWWs3eDNSOHFYT0t3Zw?oc=5",
+    "time": "2026-12-09T15:01:43+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -170,6 +156,13 @@
     "event": false
    },
    {
+    "title": "Gold price today: a $1.6 billion warning emerges just hours before Fed decision - TradingView",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdEozWFBfTXNLS0dIVEdobkR1RDR1ZzJpUGJnYkJ2NWo0NnJjTnVsVHBjVEtXODAydFZpX1ppelNGQ2Nkb3M1bDN4UDgydVVXS2w0SHNBNkFBNTFaSEktT1NaWkxGR3lEY1ViUEdTVUxGbllxdzBBTzZSTDNmMzVBcFFKeUhLX2pqcWVFUmVCaXRMdmZFTFpXcEJOczd0VTRrNkN2cno0T1FoSHVtNXFieVF6dkNMUjBqX0hJaG90TFlrSU5ROTVuY1R4aVRxTjg?oc=5",
+    "time": "2026-12-09T11:49:31+00:00",
+    "sentiment": "bull",
+    "event": true
+   },
+   {
     "title": "Gold price seen struggling for 3-6 more months amid Fed tightening, Metals Focus says (GLD:NYSEARCA) - Seeking Alpha",
     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOa1VmXy16VVRLLTA5cGh5bG0wSXZ3c2pNek00WUNOSTYzS0Rhbng5a0pMTDJEeGN1RlNkT2N2N1R6ZklYMlNJeDBqdGZuMGNLZVlGTXlJb0g5ZzN2ZVBGQ2FUSmREQ2Nodm8teE5RZ2VBWV9BMlJpeGZDYWF2Tmk3dFF3REZtOWNLM09PUFllNVpHX0tvOUtPN21UampfM0ZBT1MzeDAwRmFnY0dkYzgtQmZUendHT3JjaG01ajZ4cGFpdUxvaUE?oc=5",
     "time": "2026-12-08T22:40:55+00:00",
@@ -177,11 +170,18 @@
     "event": false
    },
    {
-    "title": "Gold price today: a $1.6 billion warning emerges just hours before Fed decision - TradingView",
-    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdEozWFBfTXNLS0dIVEdobkR1RDR1ZzJpUGJnYkJ2NWo0NnJjTnVsVHBjVEtXODAydFZpX1ppelNGQ2Nkb3M1bDN4UDgydVVXS2w0SHNBNkFBNTFaSEktT1NaWkxGR3lEY1ViUEdTVUxGbllxdzBBTzZSTDNmMzVBcFFKeUhLX2pqcWVFUmVCaXRMdmZFTFpXcEJOczd0VTRrNkN2cno0T1FoSHVtNXFieVF6dkNMUjBqX0hJaG90TFlrSU5ROTVuY1R4aVRxTjg?oc=5",
-    "time": "2026-12-09T11:49:31+00:00",
-    "sentiment": "bull",
-    "event": true
+    "title": "Gold price could struggle for another 3-6 months as Fed tightening weighs on demand \u2013 Metals Focus - Kitco",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORXdnNk5XVk9UNVNkNDlpb281dTZZQTZkMDRMUldXazlVWEQxZC1FdGdFMzYwNWt2U29hVHpYMWp4Mm5ZVDZTTklVd0hVU1NPRFJLUmF3cEJ6Q2RSeWJvY0FfZG5MNEFRNld2S0V4alU4U2hjTHZMMXk4bGRSaEwwbVQ3cEFoamg0ZE94N3BpNHNKY1VkUnRoRU9DSkYtMkQ2Z2hud2U3dDRheWxyUTdSZGc5UzRCNm1UcHln?oc=5",
+    "time": "2026-12-08T21:03:53+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Gold (XAU/USD) Price Forecast: Bullish Momentum Faces Key Test - FXEmpire",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQjJvRUNUbUktOWEyVUFBQklSRVItVG92TVpJaVBQSkxfNlZlSEZtdDloUC1xMHl2QmFTb2kyeVd6NHhNQkJTcUREZGxTUUl6Q3E4MF9XdWYxRWhsbzNkUDRZbmZOMUhDZEFSaHBYTXdKdkdoMW9UY19TZWs0aERQcGdOSE5iUjNIV0lZNk9oMnZKZDUxdFZoS0drUHA5cWJ5SjBpaUZIUFItb2dwUnNB?oc=5",
+    "time": "2026-12-09T06:17:00+00:00",
+    "sentiment": "neu",
+    "event": false
    }
   ]
  },
@@ -200,7 +200,7 @@
    "t": "Momentum agrees without being stretched"
   },
   {
-   "ok": true,
+   "ok": false,
    "t": "Price is near the 50 average, not chasing"
   },
   {
@@ -209,22 +209,20 @@
   }
  ],
  "series": [
-  3616.8,
-  3641.4,
   3666.6,
   3668.7,
-  3659.4,
+  3659.5,
   3672.3,
   3676.2,
   3674.7,
   3672.2,
   3679.4,
-  3686.2,
+  3685.8,
   3689.9,
   3669.8,
   3677.4,
-  3630.6,
-  3635.6,
+  3630.5,
+  3635.7,
   3622.0,
   3633.0,
   3641.5,
@@ -236,12 +234,12 @@
   3600.8,
   3611.9,
   3626.2,
-  3628.3,
+  3628.0,
   3632.8,
   3637.4,
   3650.1,
   3648.5,
-  3656.9,
+  3657.0,
   3659.4,
   3665.5,
   3686.3,
@@ -255,21 +253,21 @@
   3686.1,
   3667.3,
   3667.1,
-  3688.0,
+  3688.3,
   3698.8,
   3693.8,
   3678.0,
   3675.3,
   3707.3,
-  3689.6,
+  3689.1,
   3677.1,
   3724.3,
   3761.8,
-  3763.5,
+  3763.6,
   3780.5,
-  3775.3,
+  3775.7,
   3788.1,
-  3775.5,
+  3774.7,
   3763.5,
   3776.3,
   3780.6,
@@ -279,25 +277,25 @@
   3752.8,
   3765.9,
   3758.0,
-  3721.8,
+  3722.3,
   3713.9,
   3697.6,
   3668.1,
-  3669.6,
-  3654.3,
+  3669.2,
+  3654.4,
   3665.1,
-  3663.9,
+  3664.0,
   3669.1,
   3679.2,
   3672.1,
-  3732.9,
+  3731.9,
   3749.9,
   3756.9,
   3790.7,
   3787.5,
   3791.3,
   3808.9,
-  3811.2,
+  3811.0,
   3783.3,
   3835.0,
   3817.9,
@@ -306,7 +304,7 @@
   3791.1,
   3792.1,
   3780.0,
-  3789.7,
+  3789.4,
   3793.1,
   3819.7,
   3801.5,
@@ -314,8 +312,8 @@
   3785.5,
   3785.0,
   3781.8,
-  3808.3,
-  3781.8,
+  3808.2,
+  3781.7,
   3781.8,
   3775.0,
   3782.7,
@@ -343,11 +341,11 @@
   3793.0,
   3792.2,
   3787.9,
-  3786.4,
+  3786.8,
   3783.6,
   3775.4,
   3786.3,
-  3770.0,
+  3769.6,
   3776.9,
   3801.9,
   3806.1,
@@ -358,6 +356,8 @@
   3806.7,
   3805.5,
   3802.1,
-  3801.4
+  3801.4,
+  3803.9,
+  3817.6
  ]
 }
