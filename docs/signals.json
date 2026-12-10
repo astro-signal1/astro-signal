@@ -67,10 +67,10 @@
   "edge": true,
   "optimized": "2026-12-06T01:10:09.165258+00:00"
  },
- "updated": "2026-12-10T15:45:47.070058+00:00",
+ "updated": "2026-12-10T17:36:57.952669+00:00",
  "demo": false,
  "symbol": "GC=F",
- "price": 3788.8,
+ "price": 3758.2,
  "status": "active",
  "session": {
   "filter": true,
@@ -114,9 +114,23 @@
     "event": false
    },
    {
-    "title": "Gold Price Today on December 10, 2026 - USA Today",
+    "title": "Gold Price Today: Gold Falls 2.33% on December 10, 2026 - USA Today",
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORVNzSDVncGVnLXljcDBrNDFKQk5PMm53bVJVaUZaNk5ucUZJM21ybnJFdVhKN0dqY3BPUEZXRjAtQTduQ0t0Z19DQ3FBWFZzakxBWmFEdHVVUWJrdkZJMF9FRElUMU5hS28wNkRiNGRoM2V1XzRjbmJQdDRMUnZIZDFkZUpKQkJ1U2NGbEpyYUhNVzFON043RmNMZG53SlJhS1lB?oc=5",
-    "time": "2026-12-10T14:14:00+00:00",
+    "time": "2026-12-10T17:09:00+00:00",
+    "sentiment": "bear",
+    "event": false
+   },
+   {
+    "title": "Gold Price Unmoved as 'Unhinged' Trump Attacks Rate-Raising Fed - BullionVault",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYXYxSUE1NzgtYi1RM2pveTBJN004a25tYVprSEN6eFNlOFJuMzk1bFJUdXRwR1ZmaWs3dWFLSk0yZmtWOVZIZmVrYkQ2c1MwNXA4c1ozckpOdXFQVzJqaEdLaXRfbTFFVHBWMlhOaU5CZ3hmdFA0TGRKeG9GSmNQbzFzTmZReUhVM1M2cEdWQ1BIZy1TN291SHMxMldHUQ?oc=5",
+    "time": "2026-12-10T16:39:22+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Gold is heading for its worst year since 2013 with market looking for a bottom - CNBC",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBjQ3hNd0E5cEFGckUtNzQyOGNiaWFtRjZIa3VYMDJicnZuZ3V4eWxPV29JZmtteHBUcVJpblg3cENaWDBqXzhfQWstLVVEOEh2OTE2Z183RlRFVVo5RjlqLTBXNWFtNnZkUmgwYtIBckFVX3lxTE9Fa0FmakdWVGg2THB1YlBHN0ZkeUpJeXlCVlN1Wk9Ra0QtYmNhNDk3UjZMTFhMa0tRaVMwNHJVQklOQ0RqOUE1R2ZfLThfdzZLQXdING40Q3g1T1BVQTRha2JqcjlXVzBnN2VJamExdVlKUQ?oc=5",
+    "time": "2026-12-10T05:27:47+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -128,16 +142,16 @@
     "event": true
    },
    {
-    "title": "Gold is heading for its worst year since 2013 with market looking for a bottom - CNBC",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBjQ3hNd0E5cEFGckUtNzQyOGNiaWFtRjZIa3VYMDJicnZuZ3V4eWxPV29JZmtteHBUcVJpblg3cENaWDBqXzhfQWstLVVEOEh2OTE2Z183RlRFVVo5RjlqLTBXNWFtNnZkUmgwYtIBckFVX3lxTE9Fa0FmakdWVGg2THB1YlBHN0ZkeUpJeXlCVlN1Wk9Ra0QtYmNhNDk3UjZMTFhMa0tRaVMwNHJVQklOQ0RqOUE1R2ZfLThfdzZLQXdING40Q3g1T1BVQTRha2JqcjlXVzBnN2VJamExdVlKUQ?oc=5",
-    "time": "2026-12-10T05:27:47+00:00",
+    "title": "Current price of gold as of December 10, 2026 - Fortune",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBKZko3NXdaMW4wajdWRExaM3AzOWhqcWdzZjVnUGtMZlF0MUpZY25ZcnEyQ3NTTFZQU1FFRHlfcW15eXVRLXRkWW51WUFoaGVIZl9KcGlDQTl3azRSalB5VE1wYmpkSU1rdUYwZFNR?oc=5",
+    "time": "2026-12-10T14:04:00+00:00",
     "sentiment": "neu",
     "event": false
    },
    {
-    "title": "Current price of gold as of December 10, 2026 - Fortune",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBKZko3NXdaMW4wajdWRExaM3AzOWhqcWdzZjVnUGtMZlF0MUpZY25ZcnEyQ3NTTFZQU1FFRHlfcW15eXVRLXRkWW51WUFoaGVIZl9KcGlDQTl3azRSalB5VE1wYmpkSU1rdUYwZFNR?oc=5",
-    "time": "2026-12-10T14:04:00+00:00",
+    "title": "Gold price sees further selling pressure as U.S. inflation remains stubbornly elevated - Kitco",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORFZaUnJLZkpVSnZiSGptb1ZPVXp0ME1jQUNsc0o0anp2dl9mS2pPQkhtYThlQVNuNkxmWElHM2puNDlEUUJlOGo0cWhfMEJGRlpQM1BvTXc0T2J6WEY3dU03QU5WZFItWHJWWUtvM0ZyeTl4Qzl6aFdTVV91M3RvYnE4Q1dsWG1hdzRGazdDUDExQWRCOEUyc2JrWVBNYlBRQnVwYmp0TnBTRWxXRlZBNXpraUo4VERyWHc?oc=5",
+    "time": "2026-12-10T13:31:54+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -146,13 +160,6 @@
     "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPQkFUWEl1S2NuZGd1bVJ0YTFnQjItUkM1X3FtUkdYTGx2aTZKOUpzcEFuMGpmZFB6VjlDVTV5MDZoSlFhcml1UXZVSkZSdE5KRVJHdUtwRlJyeHJhb0szWVA3OFZRYktvT040R0M3RXFYYXphTjNpd1dmRzBLZzl5UFBndUl0WC1JVVBIcXROb3NOVXMzbFNlS2ZqS1V4Tm1TY1IzOE1YQWZKbGxndnlQR3lZQjB4SmpqRjNqQU80dmNiRVRrd0txaUpqaWRSbjl6TUdYYWkxQmNYa2VDTXh4bEI3QmkxR1JSQXZJN3oxWU9RSHBTQ292QkdaX0lmellLdm1ua1I3QVY0X2diN3RHMUpqUGR5MHNWRmc?oc=5",
     "time": "2026-12-10T12:31:42+00:00",
     "sentiment": "bear",
-    "event": false
-   },
-   {
-    "title": "Gold price sees further selling pressure as U.S. inflation remains stubbornly elevated - Kitco",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORFZaUnJLZkpVSnZiSGptb1ZPVXp0ME1jQUNsc0o0anp2dl9mS2pPQkhtYThlQVNuNkxmWElHM2puNDlEUUJlOGo0cWhfMEJGRlpQM1BvTXc0T2J6WEY3dU03QU5WZFItWHJWWUtvM0ZyeTl4Qzl6aFdTVV91M3RvYnE4Q1dsWG1hdzRGazdDUDExQWRCOEUyc2JrWVBNYlBRQnVwYmp0TnBTRWxXRlZBNXpraUo4VERyWHc?oc=5",
-    "time": "2026-12-10T13:31:54+00:00",
-    "sentiment": "neu",
     "event": false
    },
    {
@@ -170,33 +177,26 @@
     "event": false
    },
    {
-    "title": "Gold falls from 3-week peak as Fed's hawkish outlook dents appeal - CNBC",
-    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBpVVlMc0R6NGFtY3FDekNXRm1sV1pHUlFvRmp5Nzh4VDZtWjNuS1RSR0U3ZUNZdGl3TGFJWnM2eU9vcU5Gdi1XYkFXcXRmM1g5V0lmd3o4eVlmVnpndlRlb3Z1S2FLT3JQc3ZYeWRPSUJHd2syRkpiSmhZLS1jd9IBgwFBVV95cUxQUlhUNWo3UXk3WnhUZHlnMlYtcHF3NzNLRlpjYUNua3R1aWdlRUFORE1zYjJLYUprS0xPY3NmMG9tNkozNWtZR2NJVDFvZjFTNFlaQlhCOWdral8xb2wydTdQZzBPeGJ5UDB1Z2ozNXdaeHhvaXFGQzlpSUJSaFpxQXNCaw?oc=5",
-    "time": "2026-12-10T05:22:03+00:00",
-    "sentiment": "bear",
-    "event": false
-   },
-   {
-    "title": "Gold Price Forecast: Gold Rebounds as Treasury Yields Ease - FXEmpire",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUVdjb1RpWF9uREEya0hOVUx6VHhfRnJxWVlxMEpERjhIY25yQU9YbDdabEhESGtZVUZ2NGJVWWtnRDVadENvMHo1X1RDRGJyN0hmUjRBbi1zNERXZjFuY3Fud3ZRUDltMHAyODNVWjJpTTlkWloyZ0QtSjk5NmNIN1hRS0d0YkZHVmt5Y19TVWpwSHRCUGVLel9HYlh2dUttOWdtV21lNDZuenFH?oc=5",
-    "time": "2026-12-10T00:06:00+00:00",
+    "title": "Gold Price Forecast: Can US CPI inflation data revive XAU/USD bulls? - FXStreet",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPN1lPc3FkbTdHVVFEbzZZWC1IeW5Rd3dscFdsZUZ1WGFqb0VWanZlRFp4X09LSzBsQmhuUjI4NnlGWnIwWDU1WENEa2ZyS3FWT0EwZUpNTk84dDVPU094UW05a1NuWUpQNFJWTmNVZE90bTA0MlNZSWRWVHJJcFh0cEp1MjllX2dKdk85T1cyaGRmUHpjZFZsbk40M2pISmExNnNGdUFLYnM1LWFmanNuNVNyUQ?oc=5",
+    "time": "2026-12-10T03:41:54+00:00",
     "sentiment": "neu",
-    "event": false
+    "event": true
    }
   ]
  },
- "lean": "BUY",
+ "lean": "SELL",
  "checks_now": [
   {
-   "ok": true,
+   "ok": false,
    "t": "Trend agrees (50 average vs 100 average)"
   },
   {
-   "ok": true,
+   "ok": false,
    "t": "50 average has sloped the same way for 20 candles"
   },
   {
-   "ok": false,
+   "ok": true,
    "t": "Momentum agrees without being stretched"
   },
   {
@@ -209,8 +209,6 @@
   }
  ],
  "series": [
-  3611.9,
-  3626.2,
   3628.0,
   3632.8,
   3637.4,
@@ -358,6 +356,8 @@
   3804.4,
   3799.8,
   3806.2,
-  3788.8
+  3788.8,
+  3758.2,
+  3758.2
  ]
 }
