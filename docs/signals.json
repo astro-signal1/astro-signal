@@ -67,14 +67,14 @@
   "edge": true,
   "optimized": "2026-12-06T01:10:09.165258+00:00"
  },
- "updated": "2026-12-10T11:46:33.772015+00:00",
+ "updated": "2026-12-10T13:48:35.415727+00:00",
  "demo": false,
  "symbol": "GC=F",
- "price": 3801.3,
+ "price": 3799.8,
  "status": "active",
  "session": {
   "filter": true,
-  "now": null,
+  "now": "New York",
   "windows": {
    "Cambodia": [
     "Asia/Phnom_Penh",
@@ -96,15 +96,22 @@
   "net_pips": 724
  },
  "news": {
-  "score": -0.42,
-  "event_risk": false,
+  "score": -0.33,
+  "event_risk": true,
   "items": [
    {
-    "title": "Gold falls after 3-week peak as Fed's hawkish outlook dents appeal - Reuters",
+    "title": "Gold falls as Fed signals higher-rate outlook, CPI data in focus - Reuters",
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORldfMC1ycDBqODdPN3NQRTZYLVJnenY5YmxJcm1sUTN2aU50blFYUWxpSWRQUldWT0ZEWEJpMEI2eDBRSGxuc3k5NEx4TTFVTVZyNjhURHlaNmxZUjZxdnBUc3ppQ2tGTkpWWVVqNjFia2I4S0dmLWFBS3ZTM0V6QWtpcG92V29QV2lLTFhFZUtYWlJObWRJdXlNN3JCQTBuRmNR?oc=5",
-    "time": "2026-12-10T10:39:33+00:00",
+    "time": "2026-12-10T13:05:27+00:00",
     "sentiment": "bear",
-    "event": false
+    "event": true
+   },
+   {
+    "title": "Gold Price Forecast: Fed Hike Risks Slow Recovery Ahead of CPI - FXEmpire",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTUc4VXp4SDl1LXFXXzBkSEdqdTdVZ0hZMXpHTW5LSjBMem1sZENPeXJhNGJDRlRsS0hieEhZSWlzam1LUHYwcFp6MVZ0RXFyRFN5M0FvT2o0X3RNT1A0eTdQb3BMYlhkVjZNWlNxTGpJOW5ubkVhQkJTNEFSbnhVRjcxZFlHYWQ5TWNYNXVBUjJYblhQYVVIZ3BtbDE0RkNOSDVWb3lrRW1FODUzUkNjTGtR?oc=5",
+    "time": "2026-12-10T12:23:20+00:00",
+    "sentiment": "neu",
+    "event": true
    },
    {
     "title": "Gold is heading for its worst year since 2013 with market looking for a bottom - CNBC",
@@ -121,9 +128,9 @@
     "event": false
    },
    {
-    "title": "Gold Price Forecast: Gold Rebounds as Treasury Yields Ease - FXEmpire",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUVdjb1RpWF9uREEya0hOVUx6VHhfRnJxWVlxMEpERjhIY25yQU9YbDdabEhESGtZVUZ2NGJVWWtnRDVadENvMHo1X1RDRGJyN0hmUjRBbi1zNERXZjFuY3Fud3ZRUDltMHAyODNVWjJpTTlkWloyZ0QtSjk5NmNIN1hRS0d0YkZHVmt5Y19TVWpwSHRCUGVLel9HYlh2dUttOWdtV21lNDZuenFH?oc=5",
-    "time": "2026-12-10T00:06:00+00:00",
+    "title": "Gold price below $3,800/oz after U.S. weekly jobless claims rise to 193k - Kitco",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQlA2N29MWFNibThJcGppVDVNYkRFQjhXRDhMUmRqQk1ZaTVSTzZicXNjOGdjbDVqNUQ0bU83ZTVhMmIydXZZUFRMSHFmOVg4N3drUVNYMjh0S0liQnlIYm5WeE0zVnYwcHg0Qmo3eTlFdG53OXc4TE5uczRsNTdZR3hGeGQ2NXZreFI1dGE5cFVQQWtMNWVjZjl3dmpQTENOVU5UZFpQZnAydUdrQXZZ?oc=5",
+    "time": "2026-12-10T13:31:01+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -132,13 +139,6 @@
     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObGNSU0p5b0ZybmE2bkYzdkV0VnRJeEx3bnFJQTdpcEs2R0RZSGlvVVNncEljNDh0Y2NrNHRLalR0OVhEQTFYTjE2SVpBMVFCWWNFYVQxQmVOeUdSNDdRX3Zpb21XRTRhYW1IR2Z1cm5Cc2tPSE91SElfY2tYSWJzTVFTMTluMktfZGx4RnFoTkdpR21WOVBTTGozWUxReXdQaTN2dm9QZTNfRVhXWWhZRUZOY0JWQ3MtSWM4emRYb05iZw?oc=5",
     "time": "2026-12-09T20:06:00+00:00",
     "sentiment": "bear",
-    "event": false
-   },
-   {
-    "title": "Gold jumps nearly 2%, silver surges over 4% after Fed rate hike - Kitco PM Report - Kitco",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZnQzRGlwM1dndjBpb2lzWXJzMVRaWVNkVl80dlBtQmtIelNxYWh2N1lRRS1jVHVqUDVfSVV6RnpkNTBnMjUxMWNXaHowMVBHbnMyT3RoWHJ4ZEJXTUttOUhuZk9ISjRCYTZoMjJwRFgzcE5mUGNnOTZnUEdxRXFDV0w2ZldjQUhwVEFUQWh1ZHJUdkVVY0lWX3JIRkdMekhtdUpKbDU4MmZ3alFnOTB2WDdMM0Vfdw?oc=5",
-    "time": "2026-12-09T22:11:57+00:00",
-    "sentiment": "neu",
     "event": false
    },
    {
@@ -163,25 +163,25 @@
     "event": false
    },
    {
-    "title": "Gold Could Gain Up to 20% Next Year, Industry Body Says - WSJ",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTnZuazFoX2t2dVNjUmEzNjlxME81YTlmdXRldDBQUWVfeWNhN1JNLVhVRHRhbDJFQzNXcGhQMnlCcmFvREFiMnJUbmQxbkxNMHlrVkhiaGFBRlNHem55OWRZWmhkbjJXcnB2elRRZWplczFWUjNSdFFtTUN4MHRXeExhemxMTEdWYjltTFlxd1ZIYzhORFVKWUROM1VSbnZ4UzU4YmZ6d1V3WGlvdUVr?oc=5",
-    "time": "2026-12-10T08:16:00+00:00",
+    "title": "What to Expect for Gold Price (XAU) Ahead of US CPI Data Drop Today? - Cryptonews.net",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5mblo4QnNzbmxGM3NDcWg2VHcwTnAyN1F1bU5XQ0dBZVRuTTdyMFlvZVBPS19mbmxqZzF0VXFNcFlkdV9QbFdWOHh4Q2lWVGZCYmJjWThkeEg?oc=5",
+    "time": "2026-12-10T11:54:15+00:00",
+    "sentiment": "neu",
+    "event": true
+   },
+   {
+    "title": "Gold Price Today on December 09, 2026 - USA Today",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZnpQUF9tUGdJVFA3ci0tVWxic1Z2eW9rVHhtVEN2WGF0QjhYaFFCbjBmTkpEUGNuQmRPc2JlMHBUN182RXFjUzA5OTVDZ0E4bXFYdVdoQUlCOFg3MjdBamt6a1A4R1k5ZkI5dTh3TVpMRmJSUzZLclZVTUpyc1FJZXZ0Vm9YeGVqQWxjSTFrTmNrQmNXRUQzeWdlVjk5RkowUDlz?oc=5",
+    "time": "2026-12-09T21:04:00+00:00",
     "sentiment": "neu",
     "event": false
    },
    {
-    "title": "Gold price today, Wednesday, December 9, 2026: Gold prices open lower ahead of widely expected Fed decision - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPUlNGNURudXhTYWhiUzVXRXZ5YXVtMFhYVmNiREJRUkgwaGNkVjJNNUE5WG1UMEdPNUszSWtpNkZjZFVMdmR3OWlYeUFxbkxLa1ZsdzBJR1daQUFoNUkxVTJLS3hPRnJsUThMdUZCVHl3Y2hTTnA2aDk2cXNoYllPQWVzbGd1VXlvUTJkV2lvNHU3cVN0Z2xwektPeGlVZjRPRzU1UFVNMUU1U25ZYkpmUEJ3QUpyUFRZY01VU2w0eVp2enYzc25OSzFfbG9qMFd3dVNmbHpER2xCT2tRY2N6UFpEZEFJN1hKSk4xUms3VFVoZ2FWVHBBRWp6Y2trbzVTdXlubVUwQmNxb2c?oc=5",
-    "time": "2026-12-09T12:19:59+00:00",
+    "title": "Gold Price Forecast: Gold Rebounds as Treasury Yields Ease - FXEmpire",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUVdjb1RpWF9uREEya0hOVUx6VHhfRnJxWVlxMEpERjhIY25yQU9YbDdabEhESGtZVUZ2NGJVWWtnRDVadENvMHo1X1RDRGJyN0hmUjRBbi1zNERXZjFuY3Fud3ZRUDltMHAyODNVWjJpTTlkWloyZ0QtSjk5NmNIN1hRS0d0YkZHVmt5Y19TVWpwSHRCUGVLel9HYlh2dUttOWdtV21lNDZuenFH?oc=5",
+    "time": "2026-12-10T00:06:00+00:00",
     "sentiment": "neu",
-    "event": true
-   },
-   {
-    "title": "Gold falls from 3-week high as markets assess Fed decision - CNBC",
-    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBpVVlMc0R6NGFtY3FDekNXRm1sV1pHUlFvRmp5Nzh4VDZtWjNuS1RSR0U3ZUNZdGl3TGFJWnM2eU9vcU5Gdi1XYkFXcXRmM1g5V0lmd3o4eVlmVnpndlRlb3Z1S2FLT3JQc3ZYeWRPSUJHd2syRkpiSmhZLS1jd9IBgwFBVV95cUxQUlhUNWo3UXk3WnhUZHlnMlYtcHF3NzNLRlpjYUNua3R1aWdlRUFORE1zYjJLYUprS0xPY3NmMG9tNkozNWtZR2NJVDFvZjFTNFlaQlhCOWdral8xb2wydTdQZzBPeGJ5UDB1Z2ozNXdaeHhvaXFGQzlpSUJSaFpxQXNCaw?oc=5",
-    "time": "2026-12-10T05:22:03+00:00",
-    "sentiment": "bear",
-    "event": true
+    "event": false
    }
   ]
  },
@@ -209,8 +209,6 @@
   }
  ],
  "series": [
-  3619.4,
-  3611.2,
   3606.5,
   3600.8,
   3611.9,
@@ -358,6 +356,8 @@
   3788.5,
   3793.1,
   3783.4,
-  3801.3
+  3801.3,
+  3804.4,
+  3799.8
  ]
 }
