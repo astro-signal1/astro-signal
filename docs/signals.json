@@ -67,10 +67,10 @@
   "edge": true,
   "optimized": "2026-12-06T01:10:09.165258+00:00"
  },
- "updated": "2026-12-10T17:36:57.952669+00:00",
+ "updated": "2026-12-10T19:26:31.516752+00:00",
  "demo": false,
  "symbol": "GC=F",
- "price": 3758.2,
+ "price": 3736.2,
  "status": "active",
  "session": {
   "filter": true,
@@ -107,9 +107,9 @@
     "event": false
    },
    {
-    "title": "Gold on track for biggest intraday decline in over two weeks as Fed outlook weighs - Reuters",
+    "title": "Gold set for biggest intraday drop in over two weeks as Fed outlook weighs - Reuters",
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORldfMC1ycDBqODdPN3NQRTZYLVJnenY5YmxJcm1sUTN2aU50blFYUWxpSWRQUldWT0ZEWEJpMEI2eDBRSGxuc3k5NEx4TTFVTVZyNjhURHlaNmxZUjZxdnBUc3ppQ2tGTkpWWVVqNjFia2I4S0dmLWFBS3ZTM0V6QWtpcG92V29QV2lLTFhFZUtYWlJObWRJdXlNN3JCQTBuRmNR?oc=5",
-    "time": "2026-12-10T14:33:39+00:00",
+    "time": "2026-12-10T16:57:03+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -128,13 +128,6 @@
     "event": false
    },
    {
-    "title": "Gold is heading for its worst year since 2013 with market looking for a bottom - CNBC",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBjQ3hNd0E5cEFGckUtNzQyOGNiaWFtRjZIa3VYMDJicnZuZ3V4eWxPV29JZmtteHBUcVJpblg3cENaWDBqXzhfQWstLVVEOEh2OTE2Z183RlRFVVo5RjlqLTBXNWFtNnZkUmgwYtIBckFVX3lxTE9Fa0FmakdWVGg2THB1YlBHN0ZkeUpJeXlCVlN1Wk9Ra0QtYmNhNDk3UjZMTFhMa0tRaVMwNHJVQklOQ0RqOUE1R2ZfLThfdzZLQXdING40Q3g1T1BVQTRha2JqcjlXVzBnN2VJamExdVlKUQ?oc=5",
-    "time": "2026-12-10T05:27:47+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
     "title": "Gold Price Forecast: Fed Hike Risks Slow Recovery Ahead of CPI - FXEmpire",
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTUc4VXp4SDl1LXFXXzBkSEdqdTdVZ0hZMXpHTW5LSjBMem1sZENPeXJhNGJDRlRsS0hieEhZSWlzam1LUHYwcFp6MVZ0RXFyRFN5M0FvT2o0X3RNT1A0eTdQb3BMYlhkVjZNWlNxTGpJOW5ubkVhQkJTNEFSbnhVRjcxZFlHYWQ5TWNYNXVBUjJYblhQYVVIZ3BtbDE0RkNOSDVWb3lrRW1FODUzUkNjTGtR?oc=5",
     "time": "2026-12-10T12:23:20+00:00",
@@ -142,16 +135,23 @@
     "event": true
    },
    {
-    "title": "Current price of gold as of December 10, 2026 - Fortune",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBKZko3NXdaMW4wajdWRExaM3AzOWhqcWdzZjVnUGtMZlF0MUpZY25ZcnEyQ3NTTFZQU1FFRHlfcW15eXVRLXRkWW51WUFoaGVIZl9KcGlDQTl3azRSalB5VE1wYmpkSU1rdUYwZFNR?oc=5",
-    "time": "2026-12-10T14:04:00+00:00",
+    "title": "Gold is heading for its worst year since 2013 with market looking for a bottom - CNBC",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBjQ3hNd0E5cEFGckUtNzQyOGNiaWFtRjZIa3VYMDJicnZuZ3V4eWxPV29JZmtteHBUcVJpblg3cENaWDBqXzhfQWstLVVEOEh2OTE2Z183RlRFVVo5RjlqLTBXNWFtNnZkUmgwYtIBckFVX3lxTE9Fa0FmakdWVGg2THB1YlBHN0ZkeUpJeXlCVlN1Wk9Ra0QtYmNhNDk3UjZMTFhMa0tRaVMwNHJVQklOQ0RqOUE1R2ZfLThfdzZLQXdING40Q3g1T1BVQTRha2JqcjlXVzBnN2VJamExdVlKUQ?oc=5",
+    "time": "2026-12-10T05:27:47+00:00",
     "sentiment": "neu",
     "event": false
    },
    {
-    "title": "Gold price sees further selling pressure as U.S. inflation remains stubbornly elevated - Kitco",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORFZaUnJLZkpVSnZiSGptb1ZPVXp0ME1jQUNsc0o0anp2dl9mS2pPQkhtYThlQVNuNkxmWElHM2puNDlEUUJlOGo0cWhfMEJGRlpQM1BvTXc0T2J6WEY3dU03QU5WZFItWHJWWUtvM0ZyeTl4Qzl6aFdTVV91M3RvYnE4Q1dsWG1hdzRGazdDUDExQWRCOEUyc2JrWVBNYlBRQnVwYmp0TnBTRWxXRlZBNXpraUo4VERyWHc?oc=5",
-    "time": "2026-12-10T13:31:54+00:00",
+    "title": "Gold falls below $3,800, silver tumbles as Fed signals more rate hikes - Kitco AM Report - Kitco",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMnlLYU51X1NSZnJoQ2Nnak9VWFQ4QktxQzFIVUN2aDNGRVZKY05DNmYwcUU3a2Q1NFlBNk95R0dCaEdJRlJRdXVOaVE5N1NDWHlIbXpCaTdEUjRPbnBCUFowQ0dpVDVtR1Vpd2xQSlJJM2RsNVBzSmNxekNiR2YxY09oMFJ2OG9UbzJseVA5WU5PU0hHUndkbjczWHdMajdZeG9saXdiX0ZOTGxXSUlWdWo1ZDJxcnJxSzh3?oc=5",
+    "time": "2026-12-10T13:58:36+00:00",
+    "sentiment": "bear",
+    "event": false
+   },
+   {
+    "title": "Current price of gold as of December 10, 2026 - Fortune",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBKZko3NXdaMW4wajdWRExaM3AzOWhqcWdzZjVnUGtMZlF0MUpZY25ZcnEyQ3NTTFZQU1FFRHlfcW15eXVRLXRkWW51WUFoaGVIZl9KcGlDQTl3azRSalB5VE1wYmpkSU1rdUYwZFNR?oc=5",
+    "time": "2026-12-10T14:04:00+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -163,16 +163,16 @@
     "event": false
    },
    {
-    "title": "Fed Dashes Hopes Of Gold Rally After Signaling More Interest Rate Hikes - Forbes",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObGNSU0p5b0ZybmE2bkYzdkV0VnRJeEx3bnFJQTdpcEs2R0RZSGlvVVNncEljNDh0Y2NrNHRLalR0OVhEQTFYTjE2SVpBMVFCWWNFYVQxQmVOeUdSNDdRX3Zpb21XRTRhYW1IR2Z1cm5Cc2tPSE91SElfY2tYSWJzTVFTMTluMktfZGx4RnFoTkdpR21WOVBTTGozWUxReXdQaTN2dm9QZTNfRVhXWWhZRUZOY0JWQ3MtSWM4emRYb05iZw?oc=5",
-    "time": "2026-12-09T20:06:00+00:00",
-    "sentiment": "bear",
+    "title": "Gold Rate Today in India, 10 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oS1doakpSUWg2blRCZGtNeWp5UXFadUo5cVZtTzd5bzBsdHNnUHlsTG9KVEN5UGVMaENmNVNDSGxrVmVLaHgtYWRPeEE?oc=5",
+    "time": "2026-12-10T18:48:17+00:00",
+    "sentiment": "neu",
     "event": false
    },
    {
-    "title": "How Tariffs and Global Trade Shifts Move the Gold Price - Global Trade Magazine",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRXpOd0plNEo2X0VvM1NmeHZodU9SZ0RJYlVOR0o2bVdWb3B6Mnd6TENkSUJMZFRpWV8zcVVmSlZFYW1tdVZUa2dKVUItejN2cXJ0YUpYSGFyakNBYzIxM1gxUmNQQjhXekc4bktNaE9Sc0w1VXUxbHI3THBhZDVYNzl3aVVxWkNTMnNKRXVlUEk?oc=5",
-    "time": "2026-12-10T10:02:49+00:00",
+    "title": "Fed Could Trigger Gold Price Rally Even If Interest Rates Rise, Analysts Say - Forbes",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRGFWSEFwd3hRdHZtaEFhVjVHQWVnTkkyZnB0U2kyMm5FZHQ4Yk1kenVxai1SVmxOQXlObDJOME5lMHVTYmszeldJZC1mMnJ2LTI5a0dmY0gzRkxhYW5XdnVMcG9JMk9oMkVjRHJvcUpJNXM0Yml1ekE1YWdtTUp0UWlxZEtJTlNBZG0yTUJHN05MaTI4MUNrMTd4SXdIbnJRTnlpOUtDTnN3QQ?oc=5",
+    "time": "2026-12-09T15:40:02+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -192,7 +192,7 @@
    "t": "Trend agrees (50 average vs 100 average)"
   },
   {
-   "ok": false,
+   "ok": true,
    "t": "50 average has sloped the same way for 20 candles"
   },
   {
@@ -200,7 +200,7 @@
    "t": "Momentum agrees without being stretched"
   },
   {
-   "ok": true,
+   "ok": false,
    "t": "Price is near the 50 average, not chasing"
   },
   {
@@ -209,8 +209,6 @@
   }
  ],
  "series": [
-  3628.0,
-  3632.8,
   3637.4,
   3650.1,
   3648.5,
@@ -358,6 +356,8 @@
   3806.2,
   3788.8,
   3758.2,
-  3758.2
+  3758.2,
+  3744.8,
+  3736.2
  ]
 }
