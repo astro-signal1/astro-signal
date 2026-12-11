@@ -67,14 +67,14 @@
   "edge": true,
   "optimized": "2026-12-06T01:10:09.165258+00:00"
  },
- "updated": "2026-12-11T11:36:03.112956+00:00",
+ "updated": "2026-12-11T13:37:45.757415+00:00",
  "demo": false,
  "symbol": "GC=F",
- "price": 3751.7,
+ "price": 3737.7,
  "status": "active",
  "session": {
   "filter": true,
-  "now": null,
+  "now": "New York",
   "windows": {
    "Cambodia": [
     "Asia/Phnom_Penh",
@@ -96,28 +96,21 @@
   "net_pips": 724
  },
  "news": {
-  "score": 0.0,
+  "score": 0.08,
   "event_risk": false,
   "items": [
    {
+    "title": "Gold price today, Friday, December 11, 2026: Gold prices fall hard at open as rate increase makes presence felt across markets - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPcEktanJ3ZDRHc2RVUmxaT0tENkZ4cVJOa1JOQ3VpaWp3dEp6VGdabjdhTDZSUFh2RlFGSGZobHp3czdCa013a09qSWZQYnQ0eV9yaTVpVE9CU3dWM285SzNXbk13SVRaTTRYYnVEb1U3Q1g2TEhqTHVVeWNlWWc0T0NraFNUd0VocVhIaENwNTZaREhsYWRMUm0yTWtOZEs1QUNKaEFXQ1ZhaGtvbDFxOTR2R0RyRktWeGNFRVNNZXA3enpnWEtwbzE1NS1uN0xGZXlEbFdFWjVDREVvU2xSUW93ZTVoYWpmTzZ2UEdRZXoyWDVTUk1CcmlBeVMydGRMTFpqZTVHWUhmUXlOajJEX3o0MkhqV0tZQmdfY0xoSkZ5UWFp?oc=5",
+    "time": "2026-12-11T12:24:26+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
     "title": "Gold Price Today: Gold Rises 1.74% on December 11, 2026 - USA Today",
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2xJRWFvM0FYdHNtVWhmZXktS2hDYkVMdmdiZVNqVkh4cUNrOUVTSlJQbldxd3M0RWFGc0s4ZFAxN0VteVQ4NUk4QzRzZllmVnhoNkRLX1pNcmlCZ3JCWkUzNU05LURQclNvd1U1anFJZ1dsOFhyYUZsWlgwMVlLdjRUQnlYV3g1XzdkT3pxclEwUmFPYVk5OFVFSVZZck0zZjVz?oc=5",
-    "time": "2026-12-11T11:11:28+00:00",
+    "time": "2026-12-11T11:14:23+00:00",
     "sentiment": "bull",
-    "event": false
-   },
-   {
-    "title": "Gold Price Unmoved as 'Unhinged' Trump Attacks Rate-Raising Fed - BullionVault",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYXYxSUE1NzgtYi1RM2pveTBJN004a25tYVprSEN6eFNlOFJuMzk1bFJUdXRwR1ZmaWs3dWFLSk0yZmtWOVZIZmVrYkQ2c1MwNXA4c1ozckpOdXFQVzJqaEdLaXRfbTFFVHBWMlhOaU5CZ3hmdFA0TGRKeG9GSmNQbzFzTmZReUhVM1M2cEdWQ1BIZy1TN291SHMxMldHUQ?oc=5",
-    "time": "2026-12-10T16:39:22+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Is Newmont (NEM) Expensive Following Gold Price Weakness And A Strong Sell Rating? - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOb2ZITEotdEZZcTFabFVLTjlMOUhfeEpPbnFBNjBJZzFDWjFhNW1XOUJnb09WVHp2UnlWSmRMMll1aFVBMmxqOHhpXzNRcDcwbW9uSENaN2tXZTJ5RFBzMVM5bEV2YUFmczVNTmRCNUF4N3BNTmJWbGhjUWZIYmpyX1lhbkZWanV3RUF6LVZrVHVLaUJsY3FteGRpWlBzekJHN19v?oc=5",
-    "time": "2026-12-11T06:11:00+00:00",
-    "sentiment": "neu",
     "event": false
    },
    {
@@ -128,9 +121,23 @@
     "event": true
    },
    {
+    "title": "Gold Price Unmoved as 'Unhinged' Trump Attacks Rate-Raising Fed - BullionVault",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYXYxSUE1NzgtYi1RM2pveTBJN004a25tYVprSEN6eFNlOFJuMzk1bFJUdXRwR1ZmaWs3dWFLSk0yZmtWOVZIZmVrYkQ2c1MwNXA4c1ozckpOdXFQVzJqaEdLaXRfbTFFVHBWMlhOaU5CZ3hmdFA0TGRKeG9GSmNQbzFzTmZReUhVM1M2cEdWQ1BIZy1TN291SHMxMldHUQ?oc=5",
+    "time": "2026-12-10T16:39:22+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
     "title": "Treasury Issuance Lifts the Gold Price and Squeezes Stock Valuations - www.stonex.com",
     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVUk1MUwzb19WV0FvakFaa2tDSWNBNEswNFJuVUExWXJabEpGMkpLVW1lR0ZpYXk2N28zMXpvYk9DX1VMZ2FpZnJZbU05Zm9fUGI3R1phQUJWVXpZUGs1ZFN5aEdqWkg0bHA4MFZKbVhPbFAxNE1qVEtBOW5CeGVlTnl1R1RpUDFzUWRVQURscG9DWG5rVkNSSllweVI0aVh6Qlc0UUZYdGl1a1E?oc=5",
     "time": "2026-12-11T10:46:53+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Gold set for biggest intraday drop in over one month as Fed outlook weighs - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORldfMC1ycDBqODdPN3NQRTZYLVJnenY5YmxJcm1sUTN2aU50blFYUWxpSWRQUldWT0ZEWEJpMEI2eDBRSGxuc3k5NEx4TTFVTVZyNjhURHlaNmxZUjZxdnBUc3ppQ2tGTkpWWVVqNjFia2I4S0dmLWFBS3ZTM0V6QWtpcG92V29QV2lLTFhFZUtYWlJObWRJdXlNN3JCQTBuRmNR?oc=5",
+    "time": "2026-12-10T19:26:31+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -142,16 +149,23 @@
     "event": false
    },
    {
-    "title": "Gold Price Forecast: XAU/USD finds support at $3,635 area to return above $3,700 - FXStreet",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSDJNcDJUbHZuaHNZb19YNjBJaUs4MjRvcjR6bG83OEI0Ty02WExJaE9wVjY5U0wyaDNXUGdwR0o1dmN0SHZZMVpHNDE4SXN0VXFVV3RydnhvT2lxTzB4TEg3ZG11RDB5aEhIZU1tQkhwdmNLZ0ktRy14TVdoeWtoSE40TzR0V0dEQ3E2RU1faTNtMFhldTY4M2ZjWUVIZDJkSnVQU3NzTmFGbkQzTV93WGFkbDlJLTgzdmxNVQ?oc=5",
-    "time": "2026-12-11T09:52:52+00:00",
+    "title": "Gold Outlook 2027: Navigating the bends - World Gold Council",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Pay1CTDItcVd3djlUWVFVclVYNUVRSkhNeko1QXdvVW8wYkdWd3BGUG1lVjFLcXFQQ0tEdVJGTDluMWpCQlRYRThpamlqdFBYazZUaXhuX2xLSS02MWtiN0h5eElsUQ?oc=5",
+    "time": "2026-12-10T12:00:00+00:00",
     "sentiment": "neu",
     "event": false
    },
    {
-    "title": "Gold Outlook 2027: Navigating the bends - World Gold Council",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Pay1CTDItcVd3djlUWVFVclVYNUVRSkhNeko1QXdvVW8wYkdWd3BGUG1lVjFLcXFQQ0tEdVJGTDluMWpCQlRYRThpamlqdFBYazZUaXhuX2xLSS02MWtiN0h5eElsUQ?oc=5",
-    "time": "2026-12-10T12:00:00+00:00",
+    "title": "Gold Rate Today in India, 11 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oS1doakpSUWg2blRCZGtNeWp5UXFadUo5cVZtTzd5bzBsdHNnUHlsTG9KVEN5UGVMaENmNVNDSGxrVmVLaHgtYWRPeEE?oc=5",
+    "time": "2026-12-11T11:03:50+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Gold Price Forecast: XAU/USD finds support at $3,635 area to return above $3,700 - FXStreet",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSDJNcDJUbHZuaHNZb19YNjBJaUs4MjRvcjR6bG83OEI0Ty02WExJaE9wVjY5U0wyaDNXUGdwR0o1dmN0SHZZMVpHNDE4SXN0VXFVV3RydnhvT2lxTzB4TEg3ZG11RDB5aEhIZU1tQkhwdmNLZ0ktRy14TVdoeWtoSE40TzR0V0dEQ3E2RU1faTNtMFhldTY4M2ZjWUVIZDJkSnVQU3NzTmFGbkQzTV93WGFkbDlJLTgzdmxNVQ?oc=5",
+    "time": "2026-12-11T09:52:52+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -163,24 +177,10 @@
     "event": false
    },
    {
-    "title": "Gold Rate Today in India, 11 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
-    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oS1doakpSUWg2blRCZGtNeWp5UXFadUo5cVZtTzd5bzBsdHNnUHlsTG9KVEN5UGVMaENmNVNDSGxrVmVLaHgtYWRPeEE?oc=5",
-    "time": "2026-12-11T09:56:25+00:00",
+    "title": "Is Newmont (NEM) Expensive Following Gold Price Weakness And A Strong Sell Rating? - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOb2ZITEotdEZZcTFabFVLTjlMOUhfeEpPbnFBNjBJZzFDWjFhNW1XOUJnb09WVHp2UnlWSmRMMll1aFVBMmxqOHhpXzNRcDcwbW9uSENaN2tXZTJ5RFBzMVM5bEV2YUFmczVNTmRCNUF4N3BNTmJWbGhjUWZIYmpyX1lhbkZWanV3RUF6LVZrVHVLaUJsY3FteGRpWlBzekJHN19v?oc=5",
+    "time": "2026-12-11T06:11:00+00:00",
     "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Gold (XAU/USD) Price Forecast: Critical Support Holds as Recovery Faces Test - FXEmpire",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWFpkUWtfM1AtaXdLZzNoVXkwSmNYOUI2RmNXSEhpYk1XS1FSU3ByWVNUaEhSTkRTc2tvTl9PY082d05TRXhubHVlQV9wNVk2UEJvMVJRMmJQcW4xNHMtU3BGYjV6Y3RSRFNsZElzS0tQSFd6UVJkeTVWbnBGdUZNVE1FZmVzanJ1V0p0YnNCeld5dVh2RzkwbVd2TkhHZ1Zyb19ma3Q4azZjdU1YVTlXeWJQYVFGSF9vSVlJVW5kbDJXUQ?oc=5",
-    "time": "2026-12-11T06:14:00+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Gold prices today, Thursday, December 10, 2026: Gold prices open at highest point since Nov. 17 following Fed rate hike - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPQkFUWEl1S2NuZGd1bVJ0YTFnQjItUkM1X3FtUkdYTGx2aTZKOUpzcEFuMGpmZFB6VjlDVTV5MDZoSlFhcml1UXZVSkZSdE5KRVJHdUtwRlJyeHJhb0szWVA3OFZRYktvT040R0M3RXFYYXphTjNpd1dmRzBLZzl5UFBndUl0WC1JVVBIcXROb3NOVXMzbFNlS2ZqS1V4Tm1TY1IzOE1YQWZKbGxndnlQR3lZQjB4SmpqRjNqQU80dmNiRVRrd0txaUpqaWRSbjl6TUdYYWkxQmNYa2VDTXh4bEI3QmkxR1JSQXZJN3oxWU9RSHBTQ292QkdaX0lmellLdm1ua1I3QVY0X2diN3RHMUpqUGR5MHNWRmc?oc=5",
-    "time": "2026-12-10T12:31:42+00:00",
-    "sentiment": "bear",
     "event": false
    }
   ]
@@ -209,23 +209,21 @@
   }
  ],
  "series": [
-  3667.3,
-  3667.1,
-  3688.3,
+  3688.0,
   3698.8,
   3693.8,
   3678.0,
   3675.3,
   3707.3,
-  3689.1,
+  3689.6,
   3677.1,
   3724.3,
   3761.8,
-  3763.6,
+  3763.5,
   3780.5,
-  3775.7,
+  3775.3,
   3788.1,
-  3774.7,
+  3775.5,
   3763.5,
   3776.3,
   3780.6,
@@ -235,25 +233,25 @@
   3752.8,
   3765.9,
   3758.0,
-  3722.3,
+  3721.8,
   3713.9,
   3697.6,
   3668.1,
-  3669.2,
-  3654.4,
+  3669.6,
+  3654.3,
   3665.1,
-  3664.0,
+  3663.9,
   3669.1,
   3679.2,
   3672.1,
-  3731.9,
+  3732.9,
   3749.9,
   3756.9,
   3790.7,
   3787.5,
   3791.3,
   3808.9,
-  3811.0,
+  3811.2,
   3783.3,
   3835.0,
   3817.9,
@@ -262,7 +260,7 @@
   3791.1,
   3792.1,
   3780.0,
-  3789.4,
+  3789.7,
   3793.1,
   3819.7,
   3801.5,
@@ -270,8 +268,8 @@
   3785.5,
   3785.0,
   3781.8,
-  3808.2,
-  3781.7,
+  3808.3,
+  3781.8,
   3781.8,
   3775.0,
   3782.7,
@@ -299,11 +297,11 @@
   3793.0,
   3792.2,
   3787.9,
-  3786.8,
+  3786.4,
   3783.6,
   3775.4,
   3786.3,
-  3769.6,
+  3770.0,
   3776.9,
   3801.9,
   3806.1,
@@ -315,17 +313,17 @@
   3805.5,
   3802.1,
   3801.4,
-  3803.9,
-  3817.6,
+  3804.0,
+  3817.7,
   3823.1,
   3811.3,
   3805.6,
-  3810.7,
+  3810.2,
   3815.4,
-  3876.7,
+  3876.2,
   3858.8,
   3847.3,
-  3840.0,
+  3840.2,
   3784.5,
   3804.5,
   3801.1,
@@ -338,12 +336,12 @@
   3801.3,
   3804.4,
   3799.8,
-  3806.2,
+  3806.1,
   3788.8,
   3758.2,
-  3758.2,
+  3758.7,
   3744.8,
-  3736.2,
+  3736.1,
   3721.3,
   3714.9,
   3705.4,
@@ -358,6 +356,8 @@
   3721.2,
   3734.2,
   3752.4,
-  3751.7
+  3751.7,
+  3760.4,
+  3737.7
  ]
 }
