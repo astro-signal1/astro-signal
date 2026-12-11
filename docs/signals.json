@@ -67,14 +67,14 @@
   "edge": true,
   "optimized": "2026-12-06T01:10:09.165258+00:00"
  },
- "updated": "2026-12-11T21:10:55.908805+00:00",
+ "updated": "2026-12-11T23:11:23.819061+00:00",
  "demo": false,
  "symbol": "GC=F",
- "price": 3742.9,
+ "price": 3753.4,
  "status": "active",
  "session": {
   "filter": true,
-  "now": "New York",
+  "now": null,
   "windows": {
    "Cambodia": [
     "Asia/Phnom_Penh",
@@ -107,20 +107,6 @@
     "event": false
    },
    {
-    "title": "Gold Price Forecast \u2013 A Brief Pullback Before Heading Higher - FXEmpire",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNX09CR0ZPRHZUVWczSWszU3BPRzIyVGlaT1lLWFVudS1SRTRDMXJUTTVxYmZKci05WXdvS0pXTW9kU2FrY3ZEZTBhUmxIaFRvVk1rN25vQkYyaWxlUDlwbkdycHlsNnptLXc5WGFTUG4xR3lGVXRSR0RSWHlSUXRRcTZtbXM4dnNzX2t6M0JTWTdKTG5iMFhRaklrWUZ1bkZZTGo4TlpiaW5MbTV2NXc?oc=5",
-    "time": "2026-12-11T15:45:27+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Gold Price Today: Gold Rises 1.67% on December 11, 2026 - USA Today",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2xJRWFvM0FYdHNtVWhmZXktS2hDYkVMdmdiZVNqVkh4cUNrOUVTSlJQbldxd3M0RWFGc0s4ZFAxN0VteVQ4NUk4QzRzZllmVnhoNkRLX1pNcmlCZ3JCWkUzNU05LURQclNvd1U1anFJZ1dsOFhyYUZsWlgwMVlLdjRUQnlYV3g1XzdkT3pxclEwUmFPYVk5OFVFSVZZck0zZjVz?oc=5",
-    "time": "2026-12-11T19:09:00+00:00",
-    "sentiment": "bull",
-    "event": false
-   },
-   {
     "title": "Gold price holding $3,700 support, but strong U.S. dollar remains biggest obstacle to recovery - Kitco",
     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdXFiZ2lfVF90dW9oRnF4S3JxVXY4OEpsSnU5VlNCTk04bFkyYm5EdUNRU0NSZXRveFRqT2xSekNNTDB6R3dHb2hsUXRva0w5TEFVS0RVTkV3Tjd2MnNvMmhkRlpLZGxTeUc0dGZOMWtyVFJmNFQ0bkJBTTBIbTlWZVhpZGJvTmpYbFJIN2FCR0pBQ216bGNQdWt5WnA2akNPSFo2NlNNR1NmZHJhTjN4dHptY2hwYThvN1dR?oc=5",
     "time": "2026-12-11T20:37:30+00:00",
@@ -128,9 +114,23 @@
     "event": false
    },
    {
-    "title": "Gold Price Short-term Outlook: XAU/USD Recovery on the Line After Post-Fed Selloff - FOREX.com",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPYmdUbURTbldJYThkWWRFQXh6dGZQYlV6VS1IWVVHVG45dV9RSTJ4QmxTQWVMMGxLc2NWMVFUZ3dMb3E5RkFjSkRnNUVaOEsxRkFScndpc1dFZ3JFNkcwWnpHcU9vSVZTQ1k2cUxyRndoOTQzNWlqbDRTdnhoMzR4YjU1MlktSE01TWpQeGZ3bU90bkM0M2wtOFl1TE9kYkEzSFJHNk5MYnF1d0Y3dG16Tkd0Qmh1VnJRd2FOdE1XdzhxbFBmOFJxX3ZnZnlsV0JNT3ltN19R0gHiAUFVX3lxTE9RSXF4NHRtZHA5X0NRNlFKQlljNkhWaERnaFY1Y2hKWmZpbVhrbWRiRGcxLThuQUtYeVU2NTl4X1JJMGptRWZqd2tVb3ZmQ2JUSjFCSHJ0eXlrMDlFUmZhakNES1pob0pXSHloVkNYZmplaEVPZF9nRGRHZjBlYkYtZFVNNjU0a2tSZU9acm9aWjFCLWI0UWR2NVREVmxOYWl1NnljZ3NSeVd5SHh2MFpFc3lqdUxRd1gtaVFkZHF2ZWdNV1RCdXN5SHhUREp5a19KeWE5eVRDSXUxQ3Bjd01idmc?oc=5",
-    "time": "2026-12-11T19:46:16+00:00",
+    "title": "Gold Price Forecast \u2013 A Brief Pullback Before Heading Higher - FXEmpire",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNX09CR0ZPRHZUVWczSWszU3BPRzIyVGlaT1lLWFVudS1SRTRDMXJUTTVxYmZKci05WXdvS0pXTW9kU2FrY3ZEZTBhUmxIaFRvVk1rN25vQkYyaWxlUDlwbkdycHlsNnptLXc5WGFTUG4xR3lGVXRSR0RSWHlSUXRRcTZtbXM4dnNzX2t6M0JTWTdKTG5iMFhRaklrWUZ1bkZZTGo4TlpiaW5MbTV2NXc?oc=5",
+    "time": "2026-12-11T15:45:27+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Gold Price Today: Gold Rises 1.53% on December 11, 2026 - USA Today",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2xJRWFvM0FYdHNtVWhmZXktS2hDYkVMdmdiZVNqVkh4cUNrOUVTSlJQbldxd3M0RWFGc0s4ZFAxN0VteVQ4NUk4QzRzZllmVnhoNkRLX1pNcmlCZ3JCWkUzNU05LURQclNvd1U1anFJZ1dsOFhyYUZsWlgwMVlLdjRUQnlYV3g1XzdkT3pxclEwUmFPYVk5OFVFSVZZck0zZjVz?oc=5",
+    "time": "2026-12-11T21:04:00+00:00",
+    "sentiment": "bull",
+    "event": false
+   },
+   {
+    "title": "Gold Price Short-term Outlook: XAU/USD Recovery on the Line After Post-Fed Selloff - www.stonex.com",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeGtyVEt3WmYzM0tzaHl6TUJFcEZSZHhZR1c0Q2RBcXd6ek0tOW5lRFpWYV8tcHdXbEs4RUg2UFlLZUh2MXJhRV9RLU5sVTQwS1l2T0JRR2FlT1lRck5TNndZOUxUbXlraFZKdGZTenI1aGVQckRDTHVwRjVHOFNjeFVyTFNkRTFhV2VyNl9QRk55ZFVxMVpUOFUxdjA5dE5lRnhyS2ppNnhWbktPTmc1bXBqX0ZGZEhOaEJCUzhZVVQ4LVFkU2U1aw?oc=5",
+    "time": "2026-12-11T19:07:01+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -149,9 +149,9 @@
     "event": false
    },
    {
-    "title": "Gold price rebounds as dollar, Treasury yields retreat; on track for weekly loss - Mining.com",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNC03Zk5vNEw5Xzdaa296TWo3N3IzOXZCdWN5bWVncld2enRqTm92UXQ1dGNYN3M5Vkl5RTNXcl9SRFNyM0N2VW95Z19lMk1PZmc4UEtVZDFGTHRRc2RFaU1uUFF2VWN1OHFhUkhIT2lLTTdEX2xGeVBlMV9Id0ZyUUQxQW9xT0QzWkJxQmlpbFJNdUJlQkRGQmpodS1kelFQdF85SDdYTjBBUQ?oc=5",
-    "time": "2026-12-11T19:33:04+00:00",
+    "title": "Gold Outlook 2027: Navigating the bends - World Gold Council",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Pay1CTDItcVd3djlUWVFVclVYNUVRSkhNeko1QXdvVW8wYkdWd3BGUG1lVjFLcXFQQ0tEdVJGTDluMWpCQlRYRThpamlqdFBYazZUaXhuX2xLSS02MWtiN0h5eElsUQ?oc=5",
+    "time": "2026-12-10T12:00:00+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -163,16 +163,9 @@
     "event": false
    },
    {
-    "title": "Gold Outlook 2027: Navigating the bends - World Gold Council",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Pay1CTDItcVd3djlUWVFVclVYNUVRSkhNeko1QXdvVW8wYkdWd3BGUG1lVjFLcXFQQ0tEdVJGTDluMWpCQlRYRThpamlqdFBYazZUaXhuX2xLSS02MWtiN0h5eElsUQ?oc=5",
-    "time": "2026-12-10T12:00:00+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Treasury Issuance Lifts the Gold Price and Squeezes Stock Valuations - www.stonex.com",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMzIxdDVEcm5ZM3ByNXI0emFNR0w4Q2lYWDRlVjBoZjYwbzgwbURaM2dIR3A1SWlzZldKazI1TEJmQUd3ZDZTeF9zSlcxV0U1TVB0ODl2aUhtWlppU0s5SkZsVkNQdUEza0RhbjJJcmZmM0lBaFJjZmxpM3BVUzFRb3h3ZTZlX3NxWDhIZERNRzcwWGNWQm1wejZjWE91N05keGNVbTFVVDZKWEU?oc=5",
-    "time": "2026-12-11T14:17:15+00:00",
+    "title": "Lower gold prices boost Indian demand; activity remains muted in other hubs - Mining.com",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObUVjbXUwN3g2NkxZMDZCdHV5ci00OEFmT2ptbU9CenBFYXlETUlDRldkQ2R5QU1hdkFsOVEtZFdNNk5OX0I4WHhycVZheXFCV3RGbmJCc0FoVmk4Mk1EbEl0R2FJcmttbDVNaWtIWUVWXzgwdlNJMUtoNVZLbVk5UGw3ZzdpUGZ5QU1LUmVtMW5xS0xCb214ajJNeS1WUV9MRGZIOQ?oc=5",
+    "time": "2026-12-11T18:12:56+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -180,6 +173,13 @@
     "title": "Gold Rate Today in India, 12 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oS1doakpSUWg2blRCZGtNeWp5UXFadUo5cVZtTzd5bzBsdHNnUHlsTG9KVEN5UGVMaENmNVNDSGxrVmVLaHgtYWRPeEE?oc=5",
     "time": "2026-12-11T20:07:16+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Gold price goes up, morning cut reversed - New Age BD",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeFVtVDNHc25jWVBET3lBZDgwSzdtdVdXaUxuX1NIMnZrQ2taemp2blNGcnQ5M2xJVk5qVUY0Y3lQSDBwaFJUcHJkcEZsVzJWa2tadzlkSER1MjhjVkRQX2FkbDBvQTFWWU5vajd6Vmd0VVd1ZmZKUC1MZjBmanE4VEpDNGFETjM4RzZfLTlDU2tqV01wcGpBYVBWMno?oc=5",
+    "time": "2026-12-11T18:00:00+00:00",
     "sentiment": "neu",
     "event": false
    }
@@ -209,7 +209,6 @@
   }
  ],
  "series": [
-  3724.3,
   3761.8,
   3763.6,
   3780.5,
@@ -358,6 +357,7 @@
   3741.8,
   3749.0,
   3743.9,
-  3742.9
+  3742.9,
+  3753.4
  ]
 }
