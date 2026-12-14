@@ -67,14 +67,14 @@
   "edge": true,
   "optimized": "2026-12-13T01:44:20.771139+00:00"
  },
- "updated": "2026-12-14T00:00:38.364286+00:00",
+ "updated": "2026-12-14T01:40:46.557725+00:00",
  "demo": false,
  "symbol": "GC=F",
- "price": 3754.4,
+ "price": 3755.9,
  "status": "active",
  "session": {
   "filter": true,
-  "now": null,
+  "now": "Cambodia",
   "windows": {
    "Cambodia": [
     "Asia/Phnom_Penh",
@@ -100,16 +100,9 @@
   "event_risk": false,
   "items": [
    {
-    "title": "Gold prices fell sharply in 2026. Will they recover in 2027? - Euronews.com",
+    "title": "Gold prices fell sharply in 2026. Will they recover in 2027? - Euronews",
     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUXRueS1WejduVU9Xcy0zWFRKaG9RNUZaSzBzRnUwMU5Cc195eVZQXzBzSEVCUGlpOHluMW9tSzAxM243UkNweEdjeDdWVnRpUnBLZW9MRWc5ZU5MbFRRb1ZhbTl6THJEd2ZSVnlQNjVNUHRmLWNNUnFWQ0dkTTYwSnpqSmxIU1YxVk1Fd2N6TGE5VVh5MmkyRXRIQllZbFVMUUVPVnQ0c1l5cUZxekUybTE4SzBjM0R1eXhpckRR?oc=5",
     "time": "2026-12-13T06:16:56+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Gold price forecast: Is $3,400 the bottom? Key signal investors must watch before buying the precious metal in 2027 - Livemint",
-    "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPTERiOGtiMmpPWnJvMnQxczVYaXAtdGVjVWlydnVoTzExSGRQUU85b0VlOHREX09Pal9IRDZLdlBZdDZSeUhuY1NLQThkb0I5SXJwMzZUTk5ibTE5R3FrZFVfdmkzMEJTM0dEa1Bsa0JsQmxVT3BEcXl4TmtaQ3NSOXo4bGw1MTBuRGdKUjY1bENuUE5ZZE9XZjgtbDJjb0xoSk5GWkJPMUlPTm8wUnFHdW1WQldnZnVOQWFfdTI5QUtWaWpjSC1TV3VlZUw3dWdTOUtKdkhBS1lSTmM4M0dLVTYxUzJxNlc5X19LWFdyRTRSTk5qNXRrQlFjTGtEendRVGNJcVl5V2RaNUNk0gGSAkFVX3lxTFBQX1hYS09JYWx3NTRqUThrZkpySS1heXAtV1B1SVcyd3drVXRoSEN3VzVuVnRlTUtCdUFubHhDdVZVT0FtTkNCWEw0bmxjTEptNE1UVGRuM1pWOWludnYwWXFBcTFpNHppTEVXOE1BMXhLdTJMb1dfYkF0Y2tPVEV5b2lOZHk0ZXVlTnRqbkEydUtpUUlrVThCdXZvOVBFVjRsNGplUmZNeWZ6YlBYdWV2My1sdnhqbWttenBiM3lFLXBUSTFkU1NSbnpJQzdHVnR3bXJveGdBNEJuRElDYkdMZkFmVnhyTEtFbUtBa00xWkhCcUFpc3g3dEthYmNiamkzNHR1OFZ2RkMwTUpyS3QxeUE?oc=5",
-    "time": "2026-12-13T12:47:38+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -121,9 +114,23 @@
     "event": false
    },
    {
+    "title": "Gold price forecast: Is $3,400 the bottom? Key signal investors must watch before buying the precious metal in 2027 - Livemint",
+    "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPTERiOGtiMmpPWnJvMnQxczVYaXAtdGVjVWlydnVoTzExSGRQUU85b0VlOHREX09Pal9IRDZLdlBZdDZSeUhuY1NLQThkb0I5SXJwMzZUTk5ibTE5R3FrZFVfdmkzMEJTM0dEa1Bsa0JsQmxVT3BEcXl4TmtaQ3NSOXo4bGw1MTBuRGdKUjY1bENuUE5ZZE9XZjgtbDJjb0xoSk5GWkJPMUlPTm8wUnFHdW1WQldnZnVOQWFfdTI5QUtWaWpjSC1TV3VlZUw3dWdTOUtKdkhBS1lSTmM4M0dLVTYxUzJxNlc5X19LWFdyRTRSTk5qNXRrQlFjTGtEendRVGNJcVl5V2RaNUNk0gGSAkFVX3lxTFBQX1hYS09JYWx3NTRqUThrZkpySS1heXAtV1B1SVcyd3drVXRoSEN3VzVuVnRlTUtCdUFubHhDdVZVT0FtTkNCWEw0bmxjTEptNE1UVGRuM1pWOWludnYwWXFBcTFpNHppTEVXOE1BMXhLdTJMb1dfYkF0Y2tPVEV5b2lOZHk0ZXVlTnRqbkEydUtpUUlrVThCdXZvOVBFVjRsNGplUmZNeWZ6YlBYdWV2My1sdnhqbWttenBiM3lFLXBUSTFkU1NSbnpJQzdHVnR3bXJveGdBNEJuRElDYkdMZkFmVnhyTEtFbUtBa00xWkhCcUFpc3g3dEthYmNiamkzNHR1OFZ2RkMwTUpyS3QxeUE?oc=5",
+    "time": "2026-12-13T12:47:38+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
     "title": "Gold Rate Today in India, 14 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oS1doakpSUWg2blRCZGtNeWp5UXFadUo5cVZtTzd5bzBsdHNnUHlsTG9KVEN5UGVMaENmNVNDSGxrVmVLaHgtYWRPeEE?oc=5",
     "time": "2026-12-13T20:26:35+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Gold stays below $4,000, on track for worst annual performance since 2013 - Crypto Briefing",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcDA4ajc5LXlndVdhUjRkTGtTQnJHS082TlI2RWI5aDlaN0xUT1NCOEU3TUFCNEtLMzE1Ym93eGdYRURwYTNDcFhEM1EybHR3UVlHR2RxMXRsZWJJQkRhdHpWcGtpc3VDeFpnTXFwYlNNZGQ5MHFaQi1PTWk3d2NGd0FrSXBPOE5sUzY2cERtUnRNR0poMGtjcHItVVVscWM?oc=5",
+    "time": "2026-12-14T00:31:40+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -149,17 +156,17 @@
     "event": false
    },
    {
-    "title": "AngloGold Ashanti's Earnings Will Depend On The Price Of Gold Through 2030 (Rating Downgrade) - Seeking Alpha",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPc0hhSGRDa2JQX2l3Wk1fbzlqOWVpVGU1NEtQck9tVlpHRVpaRWJtbG9DM2IySV9Ia2EyZEZMR0ZsVURsZmZ1Qk5Bek96dlItd09JT2xsS0NFdGt5T0FkUDFELVhNYWotdUtnRk93TWlJLTU2NFV3bWtuRU8xM0kwU2htNEUzTjZEWjZGQ0NzU1dHTGtJcGVRUHpMRG1SWUtmdFlYakthLV9LTmdObkVkM2Y1bGY?oc=5",
-    "time": "2026-12-13T12:46:02+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
     "title": "Hawkish US rate outlook keeps gold prices in check - Bangkok Post",
     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOa29Hb0RVTHVFTTFtMEtsUlhaMmJCd1UtVmd3ZHNhZE1GTjgxMG9OZkpDd3QtdjlwNlNtY0c3NGlJWjh2THpheEU4OVowQ1NGbzFaZ24wNEl6U25NR2ZyZU01a3plbWNsOEVzMHJybEtncTdCRVZIdUdWY1FVeHRsbTloamZKRE1FdU1CMzB4LWFYeVpsTGlyUkhBUGw3NERXY0ZsWURB?oc=5",
     "time": "2026-12-13T23:12:00+00:00",
     "sentiment": "bear",
+    "event": false
+   },
+   {
+    "title": "AngloGold Ashanti's Earnings Will Depend On The Price Of Gold Through 2030 (Rating Downgrade) - Seeking Alpha",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPc0hhSGRDa2JQX2l3Wk1fbzlqOWVpVGU1NEtQck9tVlpHRVpaRWJtbG9DM2IySV9Ia2EyZEZMR0ZsVURsZmZ1Qk5Bek96dlItd09JT2xsS0NFdGt5T0FkUDFELVhNYWotdUtnRk93TWlJLTU2NFV3bWtuRU8xM0kwU2htNEUzTjZEWjZGQ0NzU1dHTGtJcGVRUHpMRG1SWUtmdFlYakthLV9LTmdObkVkM2Y1bGY?oc=5",
+    "time": "2026-12-13T12:46:02+00:00",
+    "sentiment": "neu",
     "event": false
    },
    {
@@ -170,16 +177,9 @@
     "event": false
    },
    {
-    "title": "Gold seen gaining up to 20% next year, WGC says - Financial Newswire",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaVAzblBYbloyOGVLeE5ON3Y5Mk9QY3hrT3BacWxCZl9oZlY0UUVKa0w1SW1UckRGdDBxdzhPbW9xZ3ZtNTFSekNhTDE3WkJLTUN5dXV0SG9BdjE0Uk9rZlp1Qnk1RUd2cG1GOGVfSkFjQUNLSEZPUzRnazRIMnd4bTZMOVNiX3hXSUtiQ2pjcTdqcF9U?oc=5",
-    "time": "2026-12-13T19:31:23+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Jefferies' Wood sees gold bottoming near $3,500 as central banks buy 675 tonnes - investingLive",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMENNakh4anA3bDBaRmRPRzFEU0N6bHVXS3pScUtxYmNuZmcwaHcyY0VNa3NjTmFPT3RrWXlrQTFoeUZmdWdqZk1UVUFoV0ppajNmcm1QMzRtOGZlQjQ2MEFzMnQta1Rkd1RES2FRdTAweGlLa2VJLTBZM0dCWVFGNWZ1bml0RkcwalQyWklWVDUwUjctcFdFS0NOdVM5cl93VEhVMmhUUzRoTFBBZGtTRHNsVU5LV1U?oc=5",
-    "time": "2026-12-13T22:39:32+00:00",
+    "title": "Indonesia's Antam Gold Price Unchanged on December 12, 2026; Buyback at IDR 2.22 Million per Gram - BigGo Finance",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5HdGY1a0s2Z2dhQ1ZWOHlRelpaT3c5MHJFMzlmWksyNDExVnJlYVF3UkFZTS1adDBTWkozcVN1RkplWHB1STlSel90VjNVUDg1XzdsSHg2Yzl4MjFjaHhxcU5pR3k5ZzVqTHFvcW5FQTRjWFBoRnc?oc=5",
+    "time": "2026-12-13T18:55:00+00:00",
     "sentiment": "neu",
     "event": false
    }
@@ -209,7 +209,6 @@
   }
  ],
  "series": [
-  3763.6,
   3780.5,
   3775.7,
   3788.1,
@@ -358,6 +357,7 @@
   3743.9,
   3742.9,
   3743.7,
-  3754.4
+  3760.0,
+  3755.9
  ]
 }
