@@ -67,10 +67,10 @@
   "edge": true,
   "optimized": "2026-12-13T01:44:20.771139+00:00"
  },
- "updated": "2026-12-14T14:57:57.017047+00:00",
+ "updated": "2026-12-14T16:40:58.157713+00:00",
  "demo": false,
  "symbol": "GC=F",
- "price": 3730.0,
+ "price": 3692.9,
  "status": "active",
  "session": {
   "filter": true,
@@ -107,13 +107,6 @@
     "event": false
    },
    {
-    "title": "Gold Price Today on December 14, 2026 - USA Today",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOFNlcF95dHFxM0RmT0pCR0lwYU1Ub0ZGcUV6aF9MTnNlVk9pcHZ3dTduUVpXQUFIdGlJR3UtR1lhdnRsMmZybUg4R25xY1Q0dmx0TFRkdXpkTTJieG5XdVhrb2V6V256WEVRTGVKcWU1VHplWEhRQ2RLVFMyMi0wbU94N1ZQdWxYdkVUQWtKc1Fhd0wySkN0djlieUwxV1A3RTVj?oc=5",
-    "time": "2026-12-14T14:14:00+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
     "title": "Current price of gold as of December 14, 2026 - Fortune",
     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8zUjEzNC1iUy04YVloSHZvWE9qTHhkSl85bkxzN1dLTF9BQjRWOGw1ZVVVX3pBR2l2bi1PbGd5QVo0bHp4SFdWNUFIcWZXc29CSElvTXBaZVYwc2swWUM5Q2pZRXdSakxqWlBieDFB?oc=5",
     "time": "2026-12-14T14:13:00+00:00",
@@ -121,9 +114,37 @@
     "event": false
    },
    {
+    "title": "Gold Price Today on December 14, 2026 - USA Today",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOFNlcF95dHFxM0RmT0pCR0lwYU1Ub0ZGcUV6aF9MTnNlVk9pcHZ3dTduUVpXQUFIdGlJR3UtR1lhdnRsMmZybUg4R25xY1Q0dmx0TFRkdXpkTTJieG5XdVhrb2V6V256WEVRTGVKcWU1VHplWEhRQ2RLVFMyMi0wbU94N1ZQdWxYdkVUQWtKc1Fhd0wySkN0djlieUwxV1A3RTVj?oc=5",
+    "time": "2026-12-14T14:14:00+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Gold Price Over the Last 10 Years: The Moves That Shaped the Chart - GoldSilver",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbzZvb1lhSG1idUJCSTFxa1JJcmdmajdvbVVMcjJ1c2VjZ2RqTGN2TDZWXzNZeXlBXzZNbUc3SWxOSExtYk53dEZWUkZGOUE1eVhHNXdFa0ZjeG5FUnA3RlAxa044Qy1TYkt0enhMZTE1cEE3UC13TGZyajV0eGlQcG1qLUZtZw?oc=5",
+    "time": "2026-12-14T15:08:34+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
     "title": "Why the Gold Price, Bitcoin and U.S. Stocks Are Falling Together - www.stonex.com",
     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ1Y2M2pyWHV0Q28zR2pISE9BZ0JEOXNpVlYwelNjMXBVRkJDMVpBdm9MNmg3NUNXd0p5a1BQendlb2NhNFJTQkpUR0Z1Ul8wRXlaRXdMSVpRYlk2Uy1idjdWRElFVzRBVEtkZzdBUFNDdG9NX3BHNllCcl9URDdhOTJETTRWR3pseEN4QTFsQ1JQWXhtUDQ5QW5JbExuR1E?oc=5",
     "time": "2026-12-14T11:59:00+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Gold price outlook: will another pullback come before the recovery? - Kitco",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPX3B3Wm9RSXZxU0dWMXRpWkFkUHd1VTd3NHpBMWE4MDNEWkhrRm9ReUZHX0hDa19KRzdMRWNuMDFhNTh6OFN3U3pQM2ItUmJfRWhuUkJQWTFnLU12c3h5aDJnWHJlejNWaW1DclJwdXdjeXF0dkMwX1lKT3pMa1hIQ2pXbGpKTVNsbEN2TW9YUU9ZUjZCWVNZTWlNMA?oc=5",
+    "time": "2026-12-14T15:12:45+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Gold price outlook 2027: Upside potential outweighs downside risks, World Gold Council says - InvestmentNews",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPRlhEVy1Pbi1TSFdqNlU2NzhpX2ZSN2FQQzhvR2lFa1FKUV9ZX0hjLWQ3QTZaSkZKRGQzWmhWZElpMFNKLW5kLVZPWk9wWjMtSkhaQ1VEbG9KVmFhYlFvcms0V2NzcjZwc1VheDVtdE04ckRQT0dmdkZ6a0tleGhJenEwd2hwdXVlSUl2X241TERhcGQ2QzZtSWZfSFk1ZDJjNlBBelRaLXVoMUVKTEdZR2xHX1JGcklNMDVpbXFoak9FRVpIVWgzSzBBRkFCMENMR0JVcTUzQQ?oc=5",
+    "time": "2026-12-14T11:43:00+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -149,37 +170,16 @@
     "event": false
    },
    {
-    "title": "Gold Price Outlook: Could Another Pullback Come Before the Next Rally? - Investing.com",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOa1dMQnlOVFZZVDNzSFlNa0pzQlBDM1hTSFQzc0NjaS1IUTMyY2h2bVd4TnY4SE5HSklMeVVJamw1aWRVeVdOX2M3a3VPay1keXpUSS1lc3RlVVlJOHN0aDNRektselNMcnEyNUhRSWNHdHVuWXluQ3QzRDQ0Q1ljdGlwZ2sxWENRRHhEREtYYTgzVGE2RXNNZl9YTUNSTk9uanVhdzIzYjNwNlotc0NDY1p2MA?oc=5",
-    "time": "2026-12-14T09:06:30+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Buy Chinese miners\u2019 shares, as gold will regain record levels: Goldman Sachs - South China Morning Post",
-    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTW12bElDbmdsVThMaHFuQ2NTWWpMcVRaOUQtbkNXcUl3Tlc2ek01NnlzQUl1akRseGF1Wkw1aUtZWUhVSTJsTzAzandBakZ4NkVoRU9oZW9VWFFhT0E0WndsMWJWdS03S3c2Vng5emFtQklKQXlfX2xyckM2WEdPTC15V3Q4UnBhRGJ1UjZTYlVpNWFjZkprdThOa0luazFoM2MtaGdZN05vSHktb1piV2RpelFLdlR6UXZDVm0wQk5tSHVscUdJc3dRZzBCaG1L0gHQAUFVX3lxTFBzYW1LVFJadHJ0U2Z2RnIxQ3dTOG5KWFg1OE1vODVPeXFFQjNIakxERFlOQVdkR3JQYWdiWDY1UmFHTl80QmxTbjMyUlM3UlhPVkNsRGJuYVZYaExFTDNoLUlidlF0a085WDZBT0kzNnZPeVZ6TlhUUnVPakI0VGNGV0l3M1JuQWFkcklrNjNfcW9CMmprZGx6ZjJDSmRHdGRmTG4tTlFzU3ZkMGltLW9MOVVJVFl2ZHNPeWJ3MGZDVm4yQW43d2p3aWtCMUFhekc?oc=5",
-    "time": "2026-12-14T13:00:33+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Gold price outlook 2027: Upside potential outweighs downside risks, World Gold Council says - Wealth Professional",
-    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNckI5R1NMR29qSnc5ZEhVRkRYMWJmb050YVhxWFlIZ3lmMXdVaExaem42NDJIUHZzSnJUUllHRW1KNmlhYU9STGhjUmVqcGxRN3RXZFlscU9zYk9UcmJ2LUhlSnduUWNZZWxReXVxckFoOG9pejVzTVhlWW5ISXVlZ25rSUxraHVCc3lkdkVFVElRcmNFekFhSkVBcWZNeXlxdFF5d2N4eGdEVG9QM1JLU0haNzltZEt0SFhmVVBkc3NoTU9jWlRtNUc1UkR0TGJmRWNVemQ2WVMzM05WYTE2eGpLbWMxTTdQa1N6c0Nsa2xXUFVPc290TDdR?oc=5",
-    "time": "2026-12-14T12:00:00+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
     "title": "Gold Rate Today in India, 14 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oS1doakpSUWg2blRCZGtNeWp5UXFadUo5cVZtTzd5bzBsdHNnUHlsTG9KVEN5UGVMaENmNVNDSGxrVmVLaHgtYWRPeEE?oc=5",
-    "time": "2026-12-14T11:30:27+00:00",
+    "time": "2026-12-14T14:33:24+00:00",
     "sentiment": "neu",
     "event": false
    },
    {
-    "title": "Comex Silver Bulls Most Bearish in Nearly 3 Years - BullionVault",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVnVaUFhRV015QmJjMG9rU1R4RVlxMXZwUURHYTlGcUhCVktuU0MwZHZTR0tValFISXUxMGRKRUNZQjBLQVlCTXBLOXpkdGVQTE5oSkVTQXdtVTY1SFYxeHNsODNZUjhRbzU2NGJrdVJQeGJBZ2hXMkVBeFRCSkhlT2I2YklJYXVZb2NLZmU3LWY0TGN0UEE?oc=5",
-    "time": "2026-12-14T14:04:46+00:00",
+    "title": "Gold Price Outlook: Could Another Pullback Come Before the Next Rally? - Investing.com",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOa1dMQnlOVFZZVDNzSFlNa0pzQlBDM1hTSFQzc0NjaS1IUTMyY2h2bVd4TnY4SE5HSklMeVVJamw1aWRVeVdOX2M3a3VPay1keXpUSS1lc3RlVVlJOHN0aDNRektselNMcnEyNUhRSWNHdHVuWXluQ3QzRDQ0Q1ljdGlwZ2sxWENRRHhEREtYYTgzVGE2RXNNZl9YTUNSTk9uanVhdzIzYjNwNlotc0NDY1p2MA?oc=5",
+    "time": "2026-12-14T11:51:05+00:00",
     "sentiment": "neu",
     "event": false
    }
@@ -196,11 +196,11 @@
    "t": "50 average has sloped the same way for 20 candles"
   },
   {
-   "ok": false,
+   "ok": true,
    "t": "Momentum agrees without being stretched"
   },
   {
-   "ok": true,
+   "ok": false,
    "t": "Price is near the 50 average, not chasing"
   },
   {
@@ -209,8 +209,6 @@
   }
  ],
  "series": [
-  3721.8,
-  3713.9,
   3697.6,
   3668.1,
   3669.6,
@@ -358,6 +356,8 @@
   3701.7,
   3712.5,
   3732.1,
-  3730.0
+  3730.0,
+  3705.1,
+  3692.9
  ]
 }
