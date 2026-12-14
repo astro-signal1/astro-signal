@@ -67,14 +67,14 @@
   "edge": true,
   "optimized": "2026-12-13T01:44:20.771139+00:00"
  },
- "updated": "2026-12-14T20:24:09.143230+00:00",
+ "updated": "2026-12-14T22:06:35.998599+00:00",
  "demo": false,
  "symbol": "GC=F",
- "price": 3684.7,
+ "price": 3687.9,
  "status": "active",
  "session": {
   "filter": true,
-  "now": "New York",
+  "now": null,
   "windows": {
    "Cambodia": [
     "Asia/Phnom_Penh",
@@ -96,21 +96,28 @@
   "net_pips": 724
  },
  "news": {
-  "score": -0.17,
+  "score": -0.25,
   "event_risk": false,
   "items": [
    {
     "title": "Gold falls on dollar strength, higher energy prices stir hawkish Fed bets - Reuters",
     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSXRObjVLaVl3djVRaFFNb2tlNm1ZM0hCNF9QN05aRVo4dk9FRGJlSmw2c3JqVUpuQzNzRUJyLVBmb3hTZzA4WkxqWEhDS0pOZjJoZXhJRU9SbDNaTVRwYjU1dUFnTEpobWl1WGtsWnJITEx1d1kweDBoSlFyanJTa0NYdGcyRUdteWZtNW1WMTdKcTBOenc?oc=5",
-    "time": "2026-12-14T16:49:23+00:00",
+    "time": "2026-12-14T19:19:33+00:00",
     "sentiment": "bear",
     "event": false
    },
    {
-    "title": "Gold Price Today: Gold Falls 1.86% on December 14, 2026 - USA Today",
+    "title": "Gold Price Today: Gold Falls 2.01% on December 14, 2026 - USA Today",
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOFNlcF95dHFxM0RmT0pCR0lwYU1Ub0ZGcUV6aF9MTnNlVk9pcHZ3dTduUVpXQUFIdGlJR3UtR1lhdnRsMmZybUg4R25xY1Q0dmx0TFRkdXpkTTJieG5XdVhrb2V6V256WEVRTGVKcWU1VHplWEhRQ2RLVFMyMi0wbU94N1ZQdWxYdkVUQWtKc1Fhd0wySkN0djlieUwxV1A3RTVj?oc=5",
-    "time": "2026-12-14T19:09:00+00:00",
+    "time": "2026-12-14T21:04:00+00:00",
     "sentiment": "bear",
+    "event": false
+   },
+   {
+    "title": "Invest in gold?: The price outlook for 2027 as the market, U.S. dollar and rates weigh on metals - CNBC",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4zZm4xV3B6N3RpallhbGVQQmVtUGZpU1dDckp5LVBaSHgwTDRWUTVSZXhDX3Nvc2ZNQmE2WjlJVk16Qnd4NmxsREVrdjk0ek5lcGthZ3RobzI1YnVXQzVLakU5MFhTWjk1bVNWeUdZdUUtUGtEaVpybm5n0gF_QVVfeXFMTXdXZ19iLXhKMVN1VmU4c3ZjYWdYWDhURVdHeTdYaHZCR2Nycm9BTHRXRElyTXV4bDhaWjRKdS1PeUNpOWk0MEZ5VEdsWHFVeHp4T2tkYUpoMjhaekNPWHNGM194NlExOFdKaF94TC1DNFZOMFlUTGJRMFZWcmVBWQ?oc=5",
+    "time": "2026-12-14T13:59:04+00:00",
+    "sentiment": "neu",
     "event": false
    },
    {
@@ -142,9 +149,23 @@
     "event": false
    },
    {
-    "title": "Invest in gold?: The pricing outlook for 2027 as the market, U.S. dollar and rates weigh on metals - CNBC",
-    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4zZm4xV3B6N3RpallhbGVQQmVtUGZpU1dDckp5LVBaSHgwTDRWUTVSZXhDX3Nvc2ZNQmE2WjlJVk16Qnd4NmxsREVrdjk0ek5lcGthZ3RobzI1YnVXQzVLakU5MFhTWjk1bVNWeUdZdUUtUGtEaVpybm5n0gF_QVVfeXFMTXdXZ19iLXhKMVN1VmU4c3ZjYWdYWDhURVdHeTdYaHZCR2Nycm9BTHRXRElyTXV4bDhaWjRKdS1PeUNpOWk0MEZ5VEdsWHFVeHp4T2tkYUpoMjhaekNPWHNGM194NlExOFdKaF94TC1DNFZOMFlUTGJRMFZWcmVBWQ?oc=5",
-    "time": "2026-12-14T13:59:04+00:00",
+    "title": "Gold price falls on dollar strength, higher energy prices stir hawkish Fed bets - Mining.com",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYk9OeFFObDZxMEt0a2hMSjMzbE1xOHlyRGo5WElZM3dZbng1SzhhOGhlRXpjSGVpMUpqMWdyYzNmeElVUXNsajNBaC1vbEtfTnFYVVdBSTQtOThTeDRRRFR5M0NENUFXTzQwa1lvVTlTRHFfUXFmVTFhWC1EZ3hpeWMwN3ZFZXc5QkdDNlNBUUsyYlBLMzJPWFo0VVFIbHI2NzVmM3hmaXNnUQ?oc=5",
+    "time": "2026-12-14T17:51:28+00:00",
+    "sentiment": "bear",
+    "event": false
+   },
+   {
+    "title": "Gold Price Today: XAU Falls Toward $3,700 as Fed Rate Hike Pressures Precious Metals - Coinpaper",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeldTZFd6b2VySUJ1V21HX0c5Y0xTRjgxaWhZaHcwMEk3WFp4dHR1VjdMZVFjWnlWY2xMT0hoMXlZcklaVkRvTUR2MGR2TlFTc2c0cEgzZWc4MWNZaG5XWWdjQW0tbk9ic0JhMnJYalAtOGtMYm1La2hMMFRjd2FYclh4TEs3TDN0WDRBckF4NWJsWVRpWVp0SHhQVkpiRXZVdjlNSWJVdXI3SDdlc0JZ?oc=5",
+    "time": "2026-12-14T21:00:00+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Gold prices today, Monday, December 14, 2026: Gold prices remain under $3,800 as G20 Leaders' Summit begins this week - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOb1E1M1M4S2R0a0ZCZ1RuU1hFaDQtYjVEcEVPbmpTeF9JblhvZ0tubzcxM09oVnhKRzFCR0VfZGMtWDBkTzlOOWpkem93ODZTRHBBN05BMWxKRTFqYVNLdGlfdHVoemVzZC11SnBtS2RjdU5vN0l4VFZlbGszNEZJcnoxTHhjUUppb3Fma3lJeDMxQWlfNnhxalJyUy0zMXMzYzZLeEZFSW1OQWhjUUYzd19VVFRHTUx0dFJ2ajFsSndQQVhuX1FqRUxVTmZSLWNtc2Exbi1NNXZQaVpYaDU3cDctNGlFd0ZlREFqdWNQN0h0WVNGQUVjVmhNdHVXMDNjRVV6amNKdTdHTWY2dDFCS2pYNTY?oc=5",
+    "time": "2026-12-14T12:29:54+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -159,27 +180,6 @@
     "title": "Gold Price December 15 2026 - Robinhood",
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONjJqUTY5Szd2T1VCZHV5X1VoczNvMUxEdTEwbU5DZ1RxaUZLdFdlVm9OZ2xFcXZvUW8zWWVIMVZiU0p0T0dMUURvUUNDRFhIVGdBZFpEOGc3cFA3d0FrNWFKMTBpVnc0QWU3dGJHYng4dzk5elRsdFJDc251MFNmbnhpaDNFOF9LVXdEYVV4Zm1TVFNYWXUyNDEtbTZKSVZxbzhB?oc=5",
     "time": "2026-12-14T18:54:05+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Gold Prices Today: What Investors Need to Know About Gold\u2019s Latest Move - 24/7 Wall St.",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZ0QwTXAtVlZjYVoxenVON1pVT2VEcUZ3Rl9ZWm5JWEd0SVg4T2Z1eUVmTUlib2ZpZXVhcGNBWTZQMHRRUkFTSmtoSGRkYk5sZHlXRW5yZFVCT0lrNUNzTHEwa2hyTGg1QS1lTVRXalA5MFhLdTZJeFl1WTY4dzZXQ3M5YjR3Uk9VVXVHNXY4VlVpR055Yld3QWN6cVd4djNxVnUxbmlPbi1TRnBWa204dXJEZl9jdw?oc=5",
-    "time": "2026-12-14T14:33:00+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Gold prices today, Monday, December 14, 2026: Gold prices remain under $3,800 as G20 Leaders' Summit begins this week - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOb1E1M1M4S2R0a0ZCZ1RuU1hFaDQtYjVEcEVPbmpTeF9JblhvZ0tubzcxM09oVnhKRzFCR0VfZGMtWDBkTzlOOWpkem93ODZTRHBBN05BMWxKRTFqYVNLdGlfdHVoemVzZC11SnBtS2RjdU5vN0l4VFZlbGszNEZJcnoxTHhjUUppb3Fma3lJeDMxQWlfNnhxalJyUy0zMXMzYzZLeEZFSW1OQWhjUUYzd19VVFRHTUx0dFJ2ajFsSndQQVhuX1FqRUxVTmZSLWNtc2Exbi1NNXZQaVpYaDU3cDctNGlFd0ZlREFqdWNQN0h0WVNGQUVjVmhNdHVXMDNjRVV6amNKdTdHTWY2dDFCS2pYNTY?oc=5",
-    "time": "2026-12-14T12:29:54+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Gold Rate Today in India, 14 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
-    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oS1doakpSUWg2blRCZGtNeWp5UXFadUo5cVZtTzd5bzBsdHNnUHlsTG9KVEN5UGVMaENmNVNDSGxrVmVLaHgtYWRPeEE?oc=5",
-    "time": "2026-12-14T17:32:00+00:00",
     "sentiment": "neu",
     "event": false
    }
@@ -209,8 +209,6 @@
   }
  ],
  "series": [
-  3665.1,
-  3664.0,
   3669.1,
   3679.2,
   3672.1,
@@ -358,6 +356,8 @@
   3684.3,
   3685.0,
   3689.4,
-  3684.7
+  3684.7,
+  3683.2,
+  3687.9
  ]
 }
