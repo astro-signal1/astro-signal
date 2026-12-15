@@ -67,10 +67,10 @@
   "edge": true,
   "optimized": "2026-12-13T01:44:20.771139+00:00"
  },
- "updated": "2026-12-15T06:39:45.530511+00:00",
+ "updated": "2026-12-15T09:02:13.593005+00:00",
  "demo": false,
  "symbol": "GC=F",
- "price": 3717.6,
+ "price": 3722.4,
  "status": "active",
  "session": {
   "filter": true,
@@ -100,9 +100,23 @@
   "event_risk": false,
   "items": [
    {
+    "title": "Gold prices climb with US inflation data in focus - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdjlDZGVwQXNYcTZPSVZkSldjRnhHclgtQ3FJOWJTTjdkUndZU1NDdUZ3SUxkUXNmUnREM0VlWjU5M1ctV3lRWDRtcldLMm5PSmVCVnhETTItZlFBTGx0b3ByYzU1WHRzZldCRlhva2tlMUZyRFh0QktjaWwtY0dSS1Jmdm9VclFnWE13Nm1uRDNaUnFh?oc=5",
+    "time": "2026-12-15T06:44:42+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
     "title": "Gold News: Dollar Hits 20-Month High as Gold Prices Fall Ahead of PPI - FXEmpire",
     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeDNfYnRlUi1hMThmc3NCT01fT3pXOElZRU82SHZEOWM0ZU96NFluajAzd0l0RDR4aUhic0NaLTVseEw4UDl4cDlCZ0hraURESHRiUmk1TnNSSVV3d0t2ZHBpbmh5ZTgwbnlEaDFJUzcyZkxtX3NaQzBsMElLb1A1bUhaQkViOTZvc3lkcWlVMEZ4a3N1a3Z2MzM1Rm1lRDlWS2V0S3BLaFVPWnkwUkFqWXJDcXBVUk9rSWRB?oc=5",
-    "time": "2026-12-15T03:57:42+00:00",
+    "time": "2026-12-15T04:46:00+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Gold Price Short-term Outlook: XAU/USD Recovery on the Line After Post-Fed Selloff - www.stonex.com",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeGtyVEt3WmYzM0tzaHl6TUJFcEZSZHhZR1c0Q2RBcXd6ek0tOW5lRFpWYV8tcHdXbEs4RUg2UFlLZUh2MXJhRV9RLU5sVTQwS1l2T0JRR2FlT1lRck5TNndZOUxUbXlraFZKdGZTenI1aGVQckRDTHVwRjVHOFNjeFVyTFNkRTFhV2VyNl9QRk55ZFVxMVpUOFUxdjA5dE5lRnhyS2ppNnhWbktPTmc1bXBqX0ZGZEhOaEJCUzhZVVQ4LVFkU2U1aw?oc=5",
+    "time": "2026-12-15T05:26:32+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -121,17 +135,17 @@
     "event": false
    },
    {
-    "title": "Gold drifts higher, US inflation data on radar - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdjlDZGVwQXNYcTZPSVZkSldjRnhHclgtQ3FJOWJTTjdkUndZU1NDdUZ3SUxkUXNmUnREM0VlWjU5M1ctV3lRWDRtcldLMm5PSmVCVnhETTItZlFBTGx0b3ByYzU1WHRzZldCRlhva2tlMUZyRFh0QktjaWwtY0dSS1Jmdm9VclFnWE13Nm1uRDNaUnFh?oc=5",
-    "time": "2026-12-15T03:32:53+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
     "title": "Gold price falls on dollar strength, higher energy prices stir hawkish Fed bets - Mining.com",
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYk9OeFFObDZxMEt0a2hMSjMzbE1xOHlyRGo5WElZM3dZbng1SzhhOGhlRXpjSGVpMUpqMWdyYzNmeElVUXNsajNBaC1vbEtfTnFYVVdBSTQtOThTeDRRRFR5M0NENUFXTzQwa1lvVTlTRHFfUXFmVTFhWC1EZ3hpeWMwN3ZFZXc5QkdDNlNBUUsyYlBLMzJPWFo0VVFIbHI2NzVmM3hmaXNnUQ?oc=5",
     "time": "2026-12-15T04:23:47+00:00",
     "sentiment": "bear",
+    "event": false
+   },
+   {
+    "title": "Gold Price Today: XAU/USD Faces Selling Pressure Ahead of US PPI Data - Coinpedia",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWEVZSnhUUG9WcGdkbGg1Q2hNMnJzWFdBRVFrOTJBMGlIeWIxajZtZFNaX0x0OG1MTUZxcm42NzBHQXBfSWlnUnFNbFZzTWlTYzhnVWJPNmlHOUJ5cVc1VmNqM1BaV0lMUkl3cGlwMFJGVmRxZzJzOGxHMHN4NVUtWWxHWGdXSXdvbmpxOThnN0lFQ2o5RjBEUVFTZ2pjbWQyYzhDeXlEZWw3alAx0gGyAUFVX3lxTFBzWnFMTzFwb2hrVnhsYkpjZS1UaFlURFluTVlLS1ExRXB3cUJfQzdONmhYWEdEdkZ0NVgzbFNqSXgyQnN1emhmSldNS2V2SVdZQnpRelU3TmdwZHB5NGJOMjdmbjBVeF9UeGVpOTdueEdYRDJXOEFQdE9tanFDUXZpQ2NHUGgzdk1iRjhDOERDZl8teWw4OGtkZUNwX2g1M0dtVUNQMktfTmM0N21LcTBVblE?oc=5",
+    "time": "2026-12-15T06:01:33+00:00",
+    "sentiment": "neu",
     "event": false
    },
    {
@@ -160,20 +174,6 @@
     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbEMtbk1mSi1CYVhrRWJWMWlkbzlzZE1OX0ZlSGEyR1Vnb1JGOVE4cWlyTnV1Z2lBZlNPb3ZlSlM4QzhhcjV6d3prdU1XNE5JQU9LWW44QWFTWF9QTHhTQUYzX0owOUY3Y2Z1M056TU1CeGE5TF9zV2hVdlM2bWc0ZFZCZFJMLTcta2dSMGlTbWxIQnpzR2NKZExMblFwVGxLVkxKUWtjallwaEZuVnM3MGZSTQ?oc=5",
     "time": "2026-12-14T22:40:04+00:00",
     "sentiment": "bear",
-    "event": false
-   },
-   {
-    "title": "Why the Gold Price, Bitcoin and U.S. Stocks Are Falling Together - StoneX",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ1Y2M2pyWHV0Q28zR2pISE9BZ0JEOXNpVlYwelNjMXBVRkJDMVpBdm9MNmg3NUNXd0p5a1BQendlb2NhNFJTQkpUR0Z1Ul8wRXlaRXdMSVpRYlk2Uy1idjdWRElFVzRBVEtkZzdBUFNDdG9NX3BHNllCcl9URDdhOTJETTRWR3pseEN4QTFsQ1JQWXhtUDQ5QW5JbExuR1E?oc=5",
-    "time": "2026-12-14T11:59:00+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Gold Price Over the Last 10 Years: The Moves That Shaped the Chart - GoldSilver",
-    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbzZvb1lhSG1idUJCSTFxa1JJcmdmajdvbVVMcjJ1c2VjZ2RqTGN2TDZWXzNZeXlBXzZNbUc3SWxOSExtYk53dEZWUkZGOUE1eVhHNXdFa0ZjeG5FUnA3RlAxa044Qy1TYkt0enhMZTE1cEE3UC13TGZyajV0eGlQcG1qLUZtZw?oc=5",
-    "time": "2026-12-14T15:08:34+00:00",
-    "sentiment": "neu",
     "event": false
    },
    {
@@ -209,9 +209,6 @@
   }
  ],
  "series": [
-  3787.5,
-  3791.3,
-  3808.9,
   3811.0,
   3783.3,
   3835.0,
@@ -358,6 +355,9 @@
   3708.1,
   3716.1,
   3718.8,
-  3717.6
+  3717.6,
+  3717.8,
+  3729.2,
+  3722.4
  ]
 }
