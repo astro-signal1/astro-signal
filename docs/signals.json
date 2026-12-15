@@ -67,14 +67,14 @@
   "edge": true,
   "optimized": "2026-12-13T01:44:20.771139+00:00"
  },
- "updated": "2026-12-15T20:20:32.021781+00:00",
+ "updated": "2026-12-15T22:16:59.671639+00:00",
  "demo": false,
  "symbol": "GC=F",
- "price": 3736.1,
+ "price": 3724.9,
  "status": "active",
  "session": {
   "filter": true,
-  "now": "New York",
+  "now": null,
   "windows": {
    "Cambodia": [
     "Asia/Phnom_Penh",
@@ -96,7 +96,7 @@
   "net_pips": 724
  },
  "news": {
-  "score": -0.08,
+  "score": 0.08,
   "event_risk": false,
   "items": [
    {
@@ -107,23 +107,23 @@
     "event": false
    },
    {
+    "title": "Gold rises on bargain hunting; inflation fears keep Fed hike bets alive - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdjlDZGVwQXNYcTZPSVZkSldjRnhHclgtQ3FJOWJTTjdkUndZU1NDdUZ3SUxkUXNmUnREM0VlWjU5M1ctV3lRWDRtcldLMm5PSmVCVnhETTItZlFBTGx0b3ByYzU1WHRzZldCRlhva2tlMUZyRFh0QktjaWwtY0dSS1Jmdm9VclFnWE13Nm1uRDNaUnFh?oc=5",
+    "time": "2026-12-15T19:19:22+00:00",
+    "sentiment": "bull",
+    "event": false
+   },
+   {
     "title": "Gold Price Today on December 15, 2026 - USA Today",
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPa19VUVJQbmdQUW9nbFcyYVFqWjdrN0dqczBGQjdQOUgwczFrNnZvR2FFNlQySHdTQUtHb05DelBWQTJubWJVTVRRczN2YWFKREdBNjJHbzkxbGdsblBDOHRqYXRnN2MtSGlxVmx4Yi05Rjg4d0ZFN0tMTHJpZlFyNkRiLXJaMGRnc3ZjWjI2RG5EVDBMLWhfbWlWcVlxRy1CRUdr?oc=5",
-    "time": "2026-12-15T19:09:00+00:00",
+    "time": "2026-12-15T21:04:00+00:00",
     "sentiment": "neu",
     "event": false
    },
    {
-    "title": "Gold pares gains as inflation fears keep Fed hike bets alive - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdjlDZGVwQXNYcTZPSVZkSldjRnhHclgtQ3FJOWJTTjdkUndZU1NDdUZ3SUxkUXNmUnREM0VlWjU5M1ctV3lRWDRtcldLMm5PSmVCVnhETTItZlFBTGx0b3ByYzU1WHRzZldCRlhva2tlMUZyRFh0QktjaWwtY0dSS1Jmdm9VclFnWE13Nm1uRDNaUnFh?oc=5",
-    "time": "2026-12-15T14:29:39+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Current price of gold as of December 15, 2026 - Fortune",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA3d3JJV3pwbWpTZlVxeGgwaXVyQkVQUUd4YUNrR3hQWmV0UUI5YkIyN2Z3QlA4OEdaUVN2eXJzVTBaOHNxTnZVN21mNjQ4WlhzNnZNTVN4MFBDWFdjb1RqbzRLSHMtZzFoSC02a2Fn?oc=5",
-    "time": "2026-12-15T14:03:00+00:00",
+    "title": "Gold Has Pulled Back From Its 2026 Highs. Is Now a Good Time to Add It to Your IRA? - Fortune",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1DUjJkNW5DWDdmcjZQeVFBUThkaXl5T1o1UWF3Z293RXZ2REU0WUltdzd6M0tXOXh2cTduc0tMUmc3dk4wbTRRQTN4aVM1WFpYQnRfVVVwelFranZrTkEtWDNXdGIwUk1xZ0hjdEIxMHdsREhwdHc?oc=5",
+    "time": "2026-12-15T21:07:00+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -144,42 +144,42 @@
    {
     "title": "Gold, Silver Price Among Top Google Searches in 2026 - nationaljeweler.com",
     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeFdOMGNBUGJFOGtTRjV2aUJOSzd1SGJGajlYdlp1ZUk2QXExa0kwdVdRcUdBVVVlWXhXQmhVMm5mZTF0bHpmendlcjlwWjl4U3c2Tnp4Z0VZWWhIaDA4S2pPcVRmQm4xOHpoT2RnN2lYWXpoRExsZjMyZjdqeTVodThMQzlMUU9zQzRSdUVjYnBIQ1U0czYwRktR?oc=5",
-    "time": "2026-12-15T17:26:15+00:00",
+    "time": "2026-12-15T18:31:06+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Gold Rate Today in India, 16 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oS1doakpSUWg2blRCZGtNeWp5UXFadUo5cVZtTzd5bzBsdHNnUHlsTG9KVEN5UGVMaENmNVNDSGxrVmVLaHgtYWRPeEE?oc=5",
+    "time": "2026-12-15T20:44:34+00:00",
     "sentiment": "neu",
     "event": false
    },
    {
     "title": "Lebanon\u2019s gold is worth more than its price - OMFIF",
     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9QNWR2RmNpWjdvMzBYTjRqT05Wa2ZSSk9Xc1B4T1hrZWZFRlB0LXNBcUVYcVZ2NnJ5Z242dVpteFFVOERqczRPNVBRdk1ZZlh2X1BieTdRSEtUc1kycHpEdEZSYmNabVNpZmtvVU1mRnJBUTdzZDZyOVBBdXdLdw?oc=5",
-    "time": "2026-12-15T15:45:00+00:00",
+    "time": "2026-12-15T15:50:04+00:00",
     "sentiment": "neu",
     "event": false
    },
    {
-    "title": "Gold price today: How will Bullion end the year of 2026? Check experts views - The Economic Times",
-    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOVjJWMTAyMTlaOENyaUtfRi10dnNJNTl0VGIwMjRCU3o3M0JrNjFXTVVUVmxqcUQ5NEtMSkV6RW10bmRRaXB5MmVLSDBydUF4X0htU0poX3JHc3JmTlVUbngxR042LU9uUGRlLTJadkpkXzlVdTF0ZGlCcS1rUm9WSFNsbzNCeDNxWTlfTTVRN21XNk5jV1RURXZrOW5hbW9FTkloU0haLVpnRHhXbmpEV1dlVnprZEhfWDZKeThyLVcycXVXd1pCamJha1VuUVlQa1ZWdDNpcHRYN3fSAeABQVVfeXFMUFF0V2tGd21kZVVLRU10cDk1RDllbTNfTmxOM0U3SVpwUmxfTXN1S1VrOVBaSUQ3Sk1kdmZ1MUZPZ1JNeDhJRFQ3a3JDLThlQXBxYlZsOXE4MVU4Q2ExTTJMX1dtNnhsVGlJdzdralZtM3g5UHFBYlpCQ0ItMUh1bm9kTndIRjJ5aml2LVZGei1CTE5RT1Z0bVEtY0JDd25GWkZUNzFvNE5hdDkwME5aQ0NfZGVHdWVFc2ZScVY1QmVMTHY5VEtsOWlONkdkLWxUQlRqSjlzNndTTnlHQXBqbVo?oc=5",
-    "time": "2026-12-15T14:20:13+00:00",
+    "title": "Invest in gold?: The price outlook for 2027 as the market, U.S. dollar and rates weigh on metals - CNBC",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4zZm4xV3B6N3RpallhbGVQQmVtUGZpU1dDckp5LVBaSHgwTDRWUTVSZXhDX3Nvc2ZNQmE2WjlJVk16Qnd4NmxsREVrdjk0ek5lcGthZ3RobzI1YnVXQzVLakU5MFhTWjk1bVNWeUdZdUUtUGtEaVpybm5n0gF_QVVfeXFMTXdXZ19iLXhKMVN1VmU4c3ZjYWdYWDhURVdHeTdYaHZCR2Nycm9BTHRXRElyTXV4bDhaWjRKdS1PeUNpOWk0MEZ5VEdsWHFVeHp4T2tkYUpoMjhaekNPWHNGM194NlExOFdKaF94TC1DNFZOMFlUTGJRMFZWcmVBWQ?oc=5",
+    "time": "2026-12-14T13:59:04+00:00",
     "sentiment": "neu",
     "event": false
    },
    {
-    "title": "Gold holds gains but hawkish Fed outlook remains a headwind - FXStreet",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMHJoaHJpUHU3M25DaWdTWGpPdjNtbF9TdVF5cS1YYUNjQW13eEZNMldScmVKLW5idjdwOTFHbVAyN0p2VFFhamNmOEQ5R1JMY0tZVHdwWFhaSnVfXzBSMXpjbWVKWVlEdWJ4ekVKVzZiVHRHc0gtdVl1TExwQkxjVG54UEVCWV9wQ0NyYkpoVmpGRnZD?oc=5",
-    "time": "2026-12-15T15:37:12+00:00",
-    "sentiment": "bear",
+    "title": "Current price of gold as of December 15, 2026 - Fortune",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA3d3JJV3pwbWpTZlVxeGgwaXVyQkVQUUd4YUNrR3hQWmV0UUI5YkIyN2Z3QlA4OEdaUVN2eXJzVTBaOHNxTnZVN21mNjQ4WlhzNnZNTVN4MFBDWFdjb1RqbzRLSHMtZzFoSC02a2Fn?oc=5",
+    "time": "2026-12-15T14:03:00+00:00",
+    "sentiment": "neu",
     "event": false
    },
    {
     "title": "China\u2019s gold ETFs snap four-month inflow streak, but jewelry sales and imports surge on price dip \u2013 World Gold Council - Kitco",
     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZFRRdFlobkdhVElIMUR2YzVNQnhZNWQ5ZFpBSmtjU1U4aUotbHJtVFRCQkhNWTh1eUVxejEtcmxxRF8tWDVlZHFpRVg1YzJxNmc5UXdBTXZaMWRFTFhxWFhzZnBua1dsWk9WUk1yMGFsT1JUVExOZ0x1VXR2Y29mZ0o1UTBoc29hLV84MkZ5SVZfQkszdlE3ZWQyeUVHMkxPcTBJR1pndTV6Y2xiOVoyZDRhOWVuX0ZDRFE?oc=5",
     "time": "2026-12-15T18:39:16+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Gold News: Dollar Hits 20-Month High as Gold Prices Fall Ahead of PPI - FXEmpire",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeDNfYnRlUi1hMThmc3NCT01fT3pXOElZRU82SHZEOWM0ZU96NFluajAzd0l0RDR4aUhic0NaLTVseEw4UDl4cDlCZ0hraURESHRiUmk1TnNSSVV3d0t2ZHBpbmh5ZTgwbnlEaDFJUzcyZkxtX3NaQzBsMElLb1A1bUhaQkViOTZvc3lkcWlVMEZ4a3N1a3Z2MzM1Rm1lRDlWS2V0S3BLaFVPWnkwUkFqWXJDcXBVUk9rSWRB?oc=5",
-    "time": "2026-12-15T04:46:00+00:00",
     "sentiment": "neu",
     "event": false
    }
@@ -192,7 +192,7 @@
    "t": "Trend agrees (50 average vs 100 average)"
   },
   {
-   "ok": true,
+   "ok": false,
    "t": "50 average has sloped the same way for 20 candles"
   },
   {
@@ -209,14 +209,12 @@
   }
  ],
  "series": [
-  3819.7,
-  3801.5,
   3797.0,
   3785.5,
   3785.0,
   3781.8,
-  3808.2,
-  3781.7,
+  3808.3,
+  3781.8,
   3781.8,
   3775.0,
   3782.7,
@@ -244,11 +242,11 @@
   3793.0,
   3792.2,
   3787.9,
-  3786.8,
+  3786.4,
   3783.6,
   3775.4,
   3786.3,
-  3769.6,
+  3770.0,
   3776.9,
   3801.9,
   3806.1,
@@ -260,17 +258,17 @@
   3805.5,
   3802.1,
   3801.4,
-  3803.9,
-  3817.6,
+  3804.0,
+  3817.7,
   3823.1,
   3811.3,
   3805.6,
-  3810.7,
+  3810.2,
   3815.4,
-  3876.7,
+  3876.2,
   3858.8,
   3847.3,
-  3840.0,
+  3840.2,
   3784.5,
   3804.5,
   3801.1,
@@ -283,12 +281,12 @@
   3801.3,
   3804.4,
   3799.8,
-  3806.2,
+  3806.1,
   3788.8,
   3758.2,
-  3758.2,
+  3758.7,
   3744.8,
-  3736.2,
+  3736.1,
   3721.3,
   3714.9,
   3705.4,
@@ -310,9 +308,9 @@
   3710.6,
   3715.7,
   3743.0,
-  3741.8,
+  3742.2,
   3749.0,
-  3743.9,
+  3743.7,
   3742.9,
   3743.7,
   3760.0,
@@ -324,14 +322,14 @@
   3729.4,
   3731.4,
   3722.5,
-  3714.6,
+  3714.4,
   3711.1,
   3701.7,
   3712.5,
   3732.1,
   3730.0,
   3705.1,
-  3692.4,
+  3692.9,
   3684.3,
   3685.0,
   3689.4,
@@ -346,7 +344,7 @@
   3724.9,
   3717.6,
   3717.8,
-  3729.2,
+  3729.0,
   3721.0,
   3725.8,
   3722.4,
@@ -358,6 +356,8 @@
   3721.7,
   3741.0,
   3739.0,
-  3736.1
+  3736.1,
+  3724.1,
+  3724.9
  ]
 }
