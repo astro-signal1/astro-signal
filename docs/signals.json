@@ -67,14 +67,14 @@
   "edge": true,
   "optimized": "2026-12-13T01:44:20.771139+00:00"
  },
- "updated": "2026-12-15T00:12:02.044630+00:00",
+ "updated": "2026-12-15T02:46:46.000977+00:00",
  "demo": false,
  "symbol": "GC=F",
- "price": 3685.2,
+ "price": 3691.2,
  "status": "active",
  "session": {
   "filter": true,
-  "now": null,
+  "now": "Cambodia",
   "windows": {
    "Cambodia": [
     "Asia/Phnom_Penh",
@@ -96,9 +96,16 @@
   "net_pips": 724
  },
  "news": {
-  "score": -0.33,
+  "score": -0.42,
   "event_risk": false,
   "items": [
+   {
+    "title": "Gold Price Today: Gold Falls 2.01% on December 14, 2026 - USA Today",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOFNlcF95dHFxM0RmT0pCR0lwYU1Ub0ZGcUV6aF9MTnNlVk9pcHZ3dTduUVpXQUFIdGlJR3UtR1lhdnRsMmZybUg4R25xY1Q0dmx0TFRkdXpkTTJieG5XdVhrb2V6V256WEVRTGVKcWU1VHplWEhRQ2RLVFMyMi0wbU94N1ZQdWxYdkVUQWtKc1Fhd0wySkN0djlieUwxV1A3RTVj?oc=5",
+    "time": "2026-12-14T21:04:00+00:00",
+    "sentiment": "bear",
+    "event": false
+   },
    {
     "title": "Gold falls on dollar strength, higher energy prices stir hawkish Fed bets - Reuters",
     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSXRObjVLaVl3djVRaFFNb2tlNm1ZM0hCNF9QN05aRVo4dk9FRGJlSmw2c3JqVUpuQzNzRUJyLVBmb3hTZzA4WkxqWEhDS0pOZjJoZXhJRU9SbDNaTVRwYjU1dUFnTEpobWl1WGtsWnJITEx1d1kweDBoSlFyanJTa0NYdGcyRUdteWZtNW1WMTdKcTBOenc?oc=5",
@@ -111,13 +118,6 @@
     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4zZm4xV3B6N3RpallhbGVQQmVtUGZpU1dDckp5LVBaSHgwTDRWUTVSZXhDX3Nvc2ZNQmE2WjlJVk16Qnd4NmxsREVrdjk0ek5lcGthZ3RobzI1YnVXQzVLakU5MFhTWjk1bVNWeUdZdUUtUGtEaVpybm5n0gF_QVVfeXFMTXdXZ19iLXhKMVN1VmU4c3ZjYWdYWDhURVdHeTdYaHZCR2Nycm9BTHRXRElyTXV4bDhaWjRKdS1PeUNpOWk0MEZ5VEdsWHFVeHp4T2tkYUpoMjhaekNPWHNGM194NlExOFdKaF94TC1DNFZOMFlUTGJRMFZWcmVBWQ?oc=5",
     "time": "2026-12-14T13:59:04+00:00",
     "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Gold Price Today: Gold Falls 2.01% on December 14, 2026 - USA Today",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOFNlcF95dHFxM0RmT0pCR0lwYU1Ub0ZGcUV6aF9MTnNlVk9pcHZ3dTduUVpXQUFIdGlJR3UtR1lhdnRsMmZybUg4R25xY1Q0dmx0TFRkdXpkTTJieG5XdVhrb2V6V256WEVRTGVKcWU1VHplWEhRQ2RLVFMyMi0wbU94N1ZQdWxYdkVUQWtKc1Fhd0wySkN0djlieUwxV1A3RTVj?oc=5",
-    "time": "2026-12-14T21:04:00+00:00",
-    "sentiment": "bear",
     "event": false
    },
    {
@@ -149,13 +149,6 @@
     "event": false
    },
    {
-    "title": "Gold price falls on dollar strength, higher energy prices stir hawkish Fed bets - Mining.com",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYk9OeFFObDZxMEt0a2hMSjMzbE1xOHlyRGo5WElZM3dZbng1SzhhOGhlRXpjSGVpMUpqMWdyYzNmeElVUXNsajNBaC1vbEtfTnFYVVdBSTQtOThTeDRRRFR5M0NENUFXTzQwa1lvVTlTRHFfUXFmVTFhWC1EZ3hpeWMwN3ZFZXc5QkdDNlNBUUsyYlBLMzJPWFo0VVFIbHI2NzVmM3hmaXNnUQ?oc=5",
-    "time": "2026-12-14T17:51:28+00:00",
-    "sentiment": "bear",
-    "event": false
-   },
-   {
     "title": "Gold Price Over the Last 10 Years: The Moves That Shaped the Chart - GoldSilver",
     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbzZvb1lhSG1idUJCSTFxa1JJcmdmajdvbVVMcjJ1c2VjZ2RqTGN2TDZWXzNZeXlBXzZNbUc3SWxOSExtYk53dEZWUkZGOUE1eVhHNXdFa0ZjeG5FUnA3RlAxa044Qy1TYkt0enhMZTE1cEE3UC13TGZyajV0eGlQcG1qLUZtZw?oc=5",
     "time": "2026-12-14T15:08:34+00:00",
@@ -163,9 +156,16 @@
     "event": false
    },
    {
-    "title": "Gold and Silver Price Forecast: Fed Hike Bets Weigh Ahead of US PPI - FXEmpire",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbk8wcXB3Rk4zczJWbVlFVno3WlRfR2EtSW10VDVSclZRR094U0tvV25NbHlES3NSZkZFYndzdnl3TU5WZTV1VGZEWG1wTFppcUZRQmVPLTM4LXp6Z0NFTkRmWmxPWk13aXJyUkk1dm5EcF9UeHRoNFYyVmtoVzBuS3ZmdG55WnJJeHBHenBIYU1IX0lEcnlmM1JOZUlSRi1USG5YcWJUNFRHTGZuM21haElxYnNRTTRI?oc=5",
-    "time": "2026-12-14T09:09:07+00:00",
+    "title": "Gold price falls on dollar strength, higher energy prices stir hawkish Fed bets - Mining.com",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYk9OeFFObDZxMEt0a2hMSjMzbE1xOHlyRGo5WElZM3dZbng1SzhhOGhlRXpjSGVpMUpqMWdyYzNmeElVUXNsajNBaC1vbEtfTnFYVVdBSTQtOThTeDRRRFR5M0NENUFXTzQwa1lvVTlTRHFfUXFmVTFhWC1EZ3hpeWMwN3ZFZXc5QkdDNlNBUUsyYlBLMzJPWFo0VVFIbHI2NzVmM3hmaXNnUQ?oc=5",
+    "time": "2026-12-14T17:51:28+00:00",
+    "sentiment": "bear",
+    "event": false
+   },
+   {
+    "title": "Gold News: Dollar Hits 20-Month High as Gold Prices Fall Ahead of PPI - FXEmpire",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeDNfYnRlUi1hMThmc3NCT01fT3pXOElZRU82SHZEOWM0ZU96NFluajAzd0l0RDR4aUhic0NaLTVseEw4UDl4cDlCZ0hraURESHRiUmk1TnNSSVV3d0t2ZHBpbmh5ZTgwbnlEaDFJUzcyZkxtX3NaQzBsMElLb1A1bUhaQkViOTZvc3lkcWlVMEZ4a3N1a3Z2MzM1Rm1lRDlWS2V0S3BLaFVPWnkwUkFqWXJDcXBVUk9rSWRB?oc=5",
+    "time": "2026-12-15T00:56:41+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -177,10 +177,10 @@
     "event": false
    },
    {
-    "title": "Gold Price Today: XAU Falls Toward $3,700 as Fed Rate Hike Pressures Precious Metals - Coinpaper",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeldTZFd6b2VySUJ1V21HX0c5Y0xTRjgxaWhZaHcwMEk3WFp4dHR1VjdMZVFjWnlWY2xMT0hoMXlZcklaVkRvTUR2MGR2TlFTc2c0cEgzZWc4MWNZaG5XWWdjQW0tbk9ic0JhMnJYalAtOGtMYm1La2hMMFRjd2FYclh4TEs3TDN0WDRBckF4NWJsWVRpWVp0SHhQVkpiRXZVdjlNSWJVdXI3SDdlc0JZ?oc=5",
-    "time": "2026-12-14T21:00:00+00:00",
-    "sentiment": "neu",
+    "title": "Gold price extends retreat on strong dollar, outlook for more Fed rate hikes - TradingView",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUXJqeU4yZVd3U1dINGtXdmJoaEQxaC1XMkY3emc2S1pmRG82bzJ1VWYyYllKZGlOcUNwTXJldzdUeVBzUGk5c2lTalRfWHpRcURoazZMdDRxdkZnb3FPdjFJZzZuM0J6MlE2SGRlOXZMeG1PVDF3Qm4td25LVnhrY2g1Tk00TkFtaGczeFU0OFgtc3EtSU9WaWRMbHFqQ3NuamtPZ0ZvUGp3Sl9uU2dxbmhjdk12Z1JLZ0djVS1FSXM3RTFjQ29rMkZPUkw2X0p0UGZabg?oc=5",
+    "time": "2026-12-14T22:40:04+00:00",
+    "sentiment": "bear",
     "event": false
    }
   ]
@@ -209,8 +209,6 @@
   }
  ],
  "series": [
-  3679.2,
-  3672.1,
   3731.9,
   3749.9,
   3756.9,
@@ -358,6 +356,8 @@
   3684.7,
   3683.2,
   3686.5,
-  3685.2
+  3685.2,
+  3699.2,
+  3691.2
  ]
 }
