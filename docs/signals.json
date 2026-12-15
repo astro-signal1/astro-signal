@@ -67,10 +67,10 @@
   "edge": true,
   "optimized": "2026-12-13T01:44:20.771139+00:00"
  },
- "updated": "2026-12-15T10:49:10.432608+00:00",
+ "updated": "2026-12-15T12:33:11.582679+00:00",
  "demo": false,
  "symbol": "GC=F",
- "price": 3725.8,
+ "price": 3718.7,
  "status": "active",
  "session": {
   "filter": true,
@@ -96,7 +96,7 @@
   "net_pips": 724
  },
  "news": {
-  "score": -0.25,
+  "score": -0.17,
   "event_risk": false,
   "items": [
    {
@@ -107,10 +107,10 @@
     "event": false
    },
    {
-    "title": "Gold Price Today: Gold Falls 2.01% on December 14, 2026 - USA Today",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOFNlcF95dHFxM0RmT0pCR0lwYU1Ub0ZGcUV6aF9MTnNlVk9pcHZ3dTduUVpXQUFIdGlJR3UtR1lhdnRsMmZybUg4R25xY1Q0dmx0TFRkdXpkTTJieG5XdVhrb2V6V256WEVRTGVKcWU1VHplWEhRQ2RLVFMyMi0wbU94N1ZQdWxYdkVUQWtKc1Fhd0wySkN0djlieUwxV1A3RTVj?oc=5",
-    "time": "2026-12-14T21:04:00+00:00",
-    "sentiment": "bear",
+    "title": "Gold Price Today on December 15, 2026 - USA Today",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPa19VUVJQbmdQUW9nbFcyYVFqWjdrN0dqczBGQjdQOUgwczFrNnZvR2FFNlQySHdTQUtHb05DelBWQTJubWJVTVRRczN2YWFKREdBNjJHbzkxbGdsblBDOHRqYXRnN2MtSGlxVmx4Yi05Rjg4d0ZFN0tMTHJpZlFyNkRiLXJaMGRnc3ZjWjI2RG5EVDBMLWhfbWlWcVlxRy1CRUdr?oc=5",
+    "time": "2026-12-15T11:11:24+00:00",
+    "sentiment": "neu",
     "event": false
    },
    {
@@ -135,6 +135,27 @@
     "event": false
    },
    {
+    "title": "Gold price prediction 2027: Down 14% in 2026 YTD, can gold recover from its worst year since 2013? Should you still buy? - Livemint",
+    "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPZHR2YXFVbmpMZDRjZTNmWER1V0lqVExMZjFvcEt2VE1uVXQ0dExhbjlXbjRheWZ1NDh4cmEyaWhXNnN5Y0NZbnlGREg2VnFwb0hJVGJDZ2hicGgwOE9TV0k4dmFRUmQ1cjFJeUg1dVpWeWxaRjgxZW1TcV9hV2JtZDZXUllPS1ZDM2pPYTNvWTVtd0ZycWcwVzlVSW1kbU9qNWpiZEdNNjJkbDRaZEVNeG5vOHFyYlhPR3ZzT0xwM0dkMm1RdFh1T2pQdm9HUkRtdGFTX25lUlRGa3BwVEN3NmNlYnVLNkxldlVTdGVPY1FEV0Jvb0V0bl9VOFYzT2MzTEwxZ21qeFd6alHSAZACQVVfeXFMUE9WTkRkZ0E0Q2VjOHRIek9DVHhWT2RQQUZqeHRpUlRudFZmSXFCZUhWemFtazZBZjRXUDNPUHFtckVhLVRScTB5ZkR0Z29sUDBmWGRJR0dWRTM1dXZLYlpLSTVlcE45YU1rc2RKWUM4dTVwY2w3RzJ4MEFtYWNyaVpLb3dnR1BjWEFZdm1LeG42aV9ibkp1ZHlUZnBFRHdlQ1VCeDJJUmZoa2Q3ZVJmQUhFeVA4eXQ5WUNZYW1GWHhSWUZzTUtud3JYU2t4dDdoTWhJYnNDbG9uYWtxRTUtYm1XR1I3RWphaGpURG5FTGREUTBsVmZnS2g2NThGWFlOVG1Dbm9fRG8wd3BVV1c5bEE?oc=5",
+    "time": "2026-12-15T07:13:21+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Gold Price Analysis Today | Forex Gold Analysis | XAU/USD Analysis - December 15, 2026 - Mitrade",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQLTZEeEttM0FWUTFRQ191TFIxTDB4WU9QdS1xR2MzQXM3NHdIQTU2OE90Mk1ud0dpMDJxa1U0MXFZRWdrUXdVLUhfX3AyRndpalFudjlNMlZNRGE1dzFnS3h5NHRfV1dmX0dWMTRBeUlseWZtSkVQZzdUcFdMckRXMUZTVVRoTzRSNkI0VEZrUTJhZ1U?oc=5",
+    "time": "2026-12-15T08:20:17+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Gold Price Today: XAU/USD Faces Selling Pressure Ahead of US PPI Data - Coinpedia",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWEVZSnhUUG9WcGdkbGg1Q2hNMnJzWFdBRVFrOTJBMGlIeWIxajZtZFNaX0x0OG1MTUZxcm42NzBHQXBfSWlnUnFNbFZzTWlTYzhnVWJPNmlHOUJ5cVc1VmNqM1BaV0lMUkl3cGlwMFJGVmRxZzJzOGxHMHN4NVUtWWxHWGdXSXdvbmpxOThnN0lFQ2o5RjBEUVFTZ2pjbWQyYzhDeXlEZWw3alAx0gGyAUFVX3lxTFBzWnFMTzFwb2hrVnhsYkpjZS1UaFlURFluTVlLS1ExRXB3cUJfQzdONmhYWEdEdkZ0NVgzbFNqSXgyQnN1emhmSldNS2V2SVdZQnpRelU3TmdwZHB5NGJOMjdmbjBVeF9UeGVpOTdueEdYRDJXOEFQdE9tanFDUXZpQ2NHUGgzdk1iRjhDOERDZl8teWw4OGtkZUNwX2g1M0dtVUNQMktfTmM0N21LcTBVblE?oc=5",
+    "time": "2026-12-15T06:01:33+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
     "title": "Invest in gold?: The price outlook for 2027 as the market, U.S. dollar and rates weigh on metals - CNBC",
     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4zZm4xV3B6N3RpallhbGVQQmVtUGZpU1dDckp5LVBaSHgwTDRWUTVSZXhDX3Nvc2ZNQmE2WjlJVk16Qnd4NmxsREVrdjk0ek5lcGthZ3RobzI1YnVXQzVLakU5MFhTWjk1bVNWeUdZdUUtUGtEaVpybm5n0gF_QVVfeXFMTXdXZ19iLXhKMVN1VmU4c3ZjYWdYWDhURVdHeTdYaHZCR2Nycm9BTHRXRElyTXV4bDhaWjRKdS1PeUNpOWk0MEZ5VEdsWHFVeHp4T2tkYUpoMjhaekNPWHNGM194NlExOFdKaF94TC1DNFZOMFlUTGJRMFZWcmVBWQ?oc=5",
     "time": "2026-12-14T13:59:04+00:00",
@@ -142,17 +163,10 @@
     "event": false
    },
    {
-    "title": "Gold Price Today: XAU/USD Faces Selling Pressure Ahead of US PPI Data - Coinpedia",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQc1pxTE8xcG9oa1Z4bGJKY2UtVGhZVERZbk1ZS0tRMUVwd3FCX0M3TjZoWFhHRHZGdDVYM2xTakl4MkJzdXpoZkpXTUtldklXWUJ6UXpVN05ncGRweTRiTjI3Zm4wVXhfVHhlaTk3bnhHWEQyVzhBUHRPbWpxQ1F2aUNjR1BoM3ZNYkY4QzhEQ2ZfLXlsODhrZGVDcF9oNTNHbVVDUDJLX05jNDdtS3EwVW5R0gGyAUFVX3lxTFBzWnFMTzFwb2hrVnhsYkpjZS1UaFlURFluTVlLS1ExRXB3cUJfQzdONmhYWEdEdkZ0NVgzbFNqSXgyQnN1emhmSldNS2V2SVdZQnpRelU3TmdwZHB5NGJOMjdmbjBVeF9UeGVpOTdueEdYRDJXOEFQdE9tanFDUXZpQ2NHUGgzdk1iRjhDOERDZl8teWw4OGtkZUNwX2g1M0dtVUNQMktfTmM0N21LcTBVblE?oc=5",
-    "time": "2026-12-15T06:58:14+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Gold Prices Today: What Investors Need to Know About Gold\u2019s Latest Move - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSFVfbWFWQlJWZlJJU3BnUzJJXzAtWDRIX2ptcWphQnFVbDdBRl9rMVpudjZZTFE3QkU3VDdCbXNHak1yMXI3alRWaGJNdm1WbGNwZm5qMVZCNFlEa2wzNmo0ODhscHBPaHNNS0dNYmZPYzVUZEVwVUNQRWpic2lTc0RtTV9SSVZEMWpFN2c5LUQ2bkgxbUcwZmhEcFB3RnRsbGxlNw?oc=5",
-    "time": "2026-12-14T14:33:03+00:00",
-    "sentiment": "neu",
+    "title": "Gold price extends retreat on strong dollar, outlook for more Fed rate hikes (GLD:NYSEARCA) - Seeking Alpha",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbEMtbk1mSi1CYVhrRWJWMWlkbzlzZE1OX0ZlSGEyR1Vnb1JGOVE4cWlyTnV1Z2lBZlNPb3ZlSlM4QzhhcjV6d3prdU1XNE5JQU9LWW44QWFTWF9QTHhTQUYzX0owOUY3Y2Z1M056TU1CeGE5TF9zV2hVdlM2bWc0ZFZCZFJMLTcta2dSMGlTbWxIQnpzR2NKZExMblFwVGxLVkxKUWtjallwaEZuVnM3MGZSTQ?oc=5",
+    "time": "2026-12-14T22:40:04+00:00",
+    "sentiment": "bear",
     "event": false
    },
    {
@@ -167,20 +181,6 @@
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9wSzFPc0ZoU1VtM3VFeGhNNUFBZDVKM1Y0N1A5YUdHdFdpQ1JyT0JuV2FzWm85Q3FyMHdjYUZVOW5BQVRueXZ2Mk5FZ3ItN21wNXZpVVJXWVJLeFpISHc?oc=5",
     "time": "2026-12-15T03:27:57+00:00",
     "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Gold Price Analysis Today | Forex Gold Analysis | XAU/USD Analysis - December 15, 2026 - Mitrade",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQLTZEeEttM0FWUTFRQ191TFIxTDB4WU9QdS1xR2MzQXM3NHdIQTU2OE90Mk1ud0dpMDJxa1U0MXFZRWdrUXdVLUhfX3AyRndpalFudjlNMlZNRGE1dzFnS3h5NHRfV1dmX0dWMTRBeUlseWZtSkVQZzdUcFdMckRXMUZTVVRoTzRSNkI0VEZrUTJhZ1U?oc=5",
-    "time": "2026-12-15T02:16:30+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Gold price extends retreat on strong dollar, outlook for more Fed rate hikes (GLD:NYSEARCA) - Seeking Alpha",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbEMtbk1mSi1CYVhrRWJWMWlkbzlzZE1OX0ZlSGEyR1Vnb1JGOVE4cWlyTnV1Z2lBZlNPb3ZlSlM4QzhhcjV6d3prdU1XNE5JQU9LWW44QWFTWF9QTHhTQUYzX0owOUY3Y2Z1M056TU1CeGE5TF9zV2hVdlM2bWc0ZFZCZFJMLTcta2dSMGlTbWxIQnpzR2NKZExMblFwVGxLVkxKUWtjallwaEZuVnM3MGZSTQ?oc=5",
-    "time": "2026-12-14T22:40:04+00:00",
-    "sentiment": "bear",
     "event": false
    }
   ]
@@ -209,15 +209,13 @@
   }
  ],
  "series": [
-  3783.3,
-  3835.0,
   3817.9,
   3791.8,
   3798.6,
   3791.1,
   3792.1,
   3780.0,
-  3789.4,
+  3789.7,
   3793.1,
   3819.7,
   3801.5,
@@ -225,8 +223,8 @@
   3785.5,
   3785.0,
   3781.8,
-  3808.2,
-  3781.7,
+  3808.3,
+  3781.8,
   3781.8,
   3775.0,
   3782.7,
@@ -254,11 +252,11 @@
   3793.0,
   3792.2,
   3787.9,
-  3786.8,
+  3786.4,
   3783.6,
   3775.4,
   3786.3,
-  3769.6,
+  3770.0,
   3776.9,
   3801.9,
   3806.1,
@@ -270,17 +268,17 @@
   3805.5,
   3802.1,
   3801.4,
-  3803.9,
-  3817.6,
+  3804.0,
+  3817.7,
   3823.1,
   3811.3,
   3805.6,
-  3810.7,
+  3810.2,
   3815.4,
-  3876.7,
+  3876.2,
   3858.8,
   3847.3,
-  3840.0,
+  3840.2,
   3784.5,
   3804.5,
   3801.1,
@@ -293,12 +291,12 @@
   3801.3,
   3804.4,
   3799.8,
-  3806.2,
+  3806.1,
   3788.8,
   3758.2,
-  3758.2,
+  3758.7,
   3744.8,
-  3736.2,
+  3736.1,
   3721.3,
   3714.9,
   3705.4,
@@ -320,9 +318,9 @@
   3710.6,
   3715.7,
   3743.0,
-  3741.8,
+  3742.2,
   3749.0,
-  3743.9,
+  3743.7,
   3742.9,
   3743.7,
   3760.0,
@@ -334,14 +332,14 @@
   3729.4,
   3731.4,
   3722.5,
-  3714.6,
+  3714.4,
   3711.1,
   3701.7,
   3712.5,
   3732.1,
   3730.0,
   3705.1,
-  3692.4,
+  3692.9,
   3684.3,
   3685.0,
   3689.4,
@@ -356,8 +354,10 @@
   3724.9,
   3717.6,
   3717.8,
-  3729.2,
+  3729.0,
   3721.0,
-  3725.8
+  3725.8,
+  3722.4,
+  3718.7
  ]
 }
