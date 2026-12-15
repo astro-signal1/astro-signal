@@ -67,10 +67,10 @@
   "edge": true,
   "optimized": "2026-12-13T01:44:20.771139+00:00"
  },
- "updated": "2026-12-14T22:06:35.998599+00:00",
+ "updated": "2026-12-15T00:12:02.044630+00:00",
  "demo": false,
  "symbol": "GC=F",
- "price": 3687.9,
+ "price": 3685.2,
  "status": "active",
  "session": {
   "filter": true,
@@ -96,7 +96,7 @@
   "net_pips": 724
  },
  "news": {
-  "score": -0.25,
+  "score": -0.33,
   "event_risk": false,
   "items": [
    {
@@ -107,6 +107,13 @@
     "event": false
    },
    {
+    "title": "Invest in gold?: The price outlook for 2027 as the market, U.S. dollar and rates weigh on metals - CNBC",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4zZm4xV3B6N3RpallhbGVQQmVtUGZpU1dDckp5LVBaSHgwTDRWUTVSZXhDX3Nvc2ZNQmE2WjlJVk16Qnd4NmxsREVrdjk0ek5lcGthZ3RobzI1YnVXQzVLakU5MFhTWjk1bVNWeUdZdUUtUGtEaVpybm5n0gF_QVVfeXFMTXdXZ19iLXhKMVN1VmU4c3ZjYWdYWDhURVdHeTdYaHZCR2Nycm9BTHRXRElyTXV4bDhaWjRKdS1PeUNpOWk0MEZ5VEdsWHFVeHp4T2tkYUpoMjhaekNPWHNGM194NlExOFdKaF94TC1DNFZOMFlUTGJRMFZWcmVBWQ?oc=5",
+    "time": "2026-12-14T13:59:04+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
     "title": "Gold Price Today: Gold Falls 2.01% on December 14, 2026 - USA Today",
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOFNlcF95dHFxM0RmT0pCR0lwYU1Ub0ZGcUV6aF9MTnNlVk9pcHZ3dTduUVpXQUFIdGlJR3UtR1lhdnRsMmZybUg4R25xY1Q0dmx0TFRkdXpkTTJieG5XdVhrb2V6V256WEVRTGVKcWU1VHplWEhRQ2RLVFMyMi0wbU94N1ZQdWxYdkVUQWtKc1Fhd0wySkN0djlieUwxV1A3RTVj?oc=5",
     "time": "2026-12-14T21:04:00+00:00",
@@ -114,10 +121,17 @@
     "event": false
    },
    {
-    "title": "Invest in gold?: The price outlook for 2027 as the market, U.S. dollar and rates weigh on metals - CNBC",
-    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4zZm4xV3B6N3RpallhbGVQQmVtUGZpU1dDckp5LVBaSHgwTDRWUTVSZXhDX3Nvc2ZNQmE2WjlJVk16Qnd4NmxsREVrdjk0ek5lcGthZ3RobzI1YnVXQzVLakU5MFhTWjk1bVNWeUdZdUUtUGtEaVpybm5n0gF_QVVfeXFMTXdXZ19iLXhKMVN1VmU4c3ZjYWdYWDhURVdHeTdYaHZCR2Nycm9BTHRXRElyTXV4bDhaWjRKdS1PeUNpOWk0MEZ5VEdsWHFVeHp4T2tkYUpoMjhaekNPWHNGM194NlExOFdKaF94TC1DNFZOMFlUTGJRMFZWcmVBWQ?oc=5",
-    "time": "2026-12-14T13:59:04+00:00",
+    "title": "Why the Gold Price, Bitcoin and U.S. Stocks Are Falling Together - StoneX",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ1Y2M2pyWHV0Q28zR2pISE9BZ0JEOXNpVlYwelNjMXBVRkJDMVpBdm9MNmg3NUNXd0p5a1BQendlb2NhNFJTQkpUR0Z1Ul8wRXlaRXdMSVpRYlk2Uy1idjdWRElFVzRBVEtkZzdBUFNDdG9NX3BHNllCcl9URDdhOTJETTRWR3pseEN4QTFsQ1JQWXhtUDQ5QW5JbExuR1E?oc=5",
+    "time": "2026-12-14T11:59:00+00:00",
     "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Gold price extends retreat on strong dollar, outlook for more Fed rate hikes (GLD:NYSEARCA) - Seeking Alpha",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbEMtbk1mSi1CYVhrRWJWMWlkbzlzZE1OX0ZlSGEyR1Vnb1JGOVE4cWlyTnV1Z2lBZlNPb3ZlSlM4QzhhcjV6d3prdU1XNE5JQU9LWW44QWFTWF9QTHhTQUYzX0owOUY3Y2Z1M056TU1CeGE5TF9zV2hVdlM2bWc0ZFZCZFJMLTcta2dSMGlTbWxIQnpzR2NKZExMblFwVGxLVkxKUWtjallwaEZuVnM3MGZSTQ?oc=5",
+    "time": "2026-12-14T22:40:04+00:00",
+    "sentiment": "bear",
     "event": false
    },
    {
@@ -135,20 +149,6 @@
     "event": false
    },
    {
-    "title": "Gold Price Over the Last 10 Years: The Moves That Shaped the Chart - GoldSilver",
-    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbzZvb1lhSG1idUJCSTFxa1JJcmdmajdvbVVMcjJ1c2VjZ2RqTGN2TDZWXzNZeXlBXzZNbUc3SWxOSExtYk53dEZWUkZGOUE1eVhHNXdFa0ZjeG5FUnA3RlAxa044Qy1TYkt0enhMZTE1cEE3UC13TGZyajV0eGlQcG1qLUZtZw?oc=5",
-    "time": "2026-12-14T15:08:34+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Why the Gold Price, Bitcoin and U.S. Stocks Are Falling Together - StoneX",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ1Y2M2pyWHV0Q28zR2pISE9BZ0JEOXNpVlYwelNjMXBVRkJDMVpBdm9MNmg3NUNXd0p5a1BQendlb2NhNFJTQkpUR0Z1Ul8wRXlaRXdMSVpRYlk2Uy1idjdWRElFVzRBVEtkZzdBUFNDdG9NX3BHNllCcl9URDdhOTJETTRWR3pseEN4QTFsQ1JQWXhtUDQ5QW5JbExuR1E?oc=5",
-    "time": "2026-12-14T11:59:00+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
     "title": "Gold price falls on dollar strength, higher energy prices stir hawkish Fed bets - Mining.com",
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYk9OeFFObDZxMEt0a2hMSjMzbE1xOHlyRGo5WElZM3dZbng1SzhhOGhlRXpjSGVpMUpqMWdyYzNmeElVUXNsajNBaC1vbEtfTnFYVVdBSTQtOThTeDRRRFR5M0NENUFXTzQwa1lvVTlTRHFfUXFmVTFhWC1EZ3hpeWMwN3ZFZXc5QkdDNlNBUUsyYlBLMzJPWFo0VVFIbHI2NzVmM3hmaXNnUQ?oc=5",
     "time": "2026-12-14T17:51:28+00:00",
@@ -156,16 +156,9 @@
     "event": false
    },
    {
-    "title": "Gold Price Today: XAU Falls Toward $3,700 as Fed Rate Hike Pressures Precious Metals - Coinpaper",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeldTZFd6b2VySUJ1V21HX0c5Y0xTRjgxaWhZaHcwMEk3WFp4dHR1VjdMZVFjWnlWY2xMT0hoMXlZcklaVkRvTUR2MGR2TlFTc2c0cEgzZWc4MWNZaG5XWWdjQW0tbk9ic0JhMnJYalAtOGtMYm1La2hMMFRjd2FYclh4TEs3TDN0WDRBckF4NWJsWVRpWVp0SHhQVkpiRXZVdjlNSWJVdXI3SDdlc0JZ?oc=5",
-    "time": "2026-12-14T21:00:00+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Gold prices today, Monday, December 14, 2026: Gold prices remain under $3,800 as G20 Leaders' Summit begins this week - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOb1E1M1M4S2R0a0ZCZ1RuU1hFaDQtYjVEcEVPbmpTeF9JblhvZ0tubzcxM09oVnhKRzFCR0VfZGMtWDBkTzlOOWpkem93ODZTRHBBN05BMWxKRTFqYVNLdGlfdHVoemVzZC11SnBtS2RjdU5vN0l4VFZlbGszNEZJcnoxTHhjUUppb3Fma3lJeDMxQWlfNnhxalJyUy0zMXMzYzZLeEZFSW1OQWhjUUYzd19VVFRHTUx0dFJ2ajFsSndQQVhuX1FqRUxVTmZSLWNtc2Exbi1NNXZQaVpYaDU3cDctNGlFd0ZlREFqdWNQN0h0WVNGQUVjVmhNdHVXMDNjRVV6amNKdTdHTWY2dDFCS2pYNTY?oc=5",
-    "time": "2026-12-14T12:29:54+00:00",
+    "title": "Gold Price Over the Last 10 Years: The Moves That Shaped the Chart - GoldSilver",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbzZvb1lhSG1idUJCSTFxa1JJcmdmajdvbVVMcjJ1c2VjZ2RqTGN2TDZWXzNZeXlBXzZNbUc3SWxOSExtYk53dEZWUkZGOUE1eVhHNXdFa0ZjeG5FUnA3RlAxa044Qy1TYkt0enhMZTE1cEE3UC13TGZyajV0eGlQcG1qLUZtZw?oc=5",
+    "time": "2026-12-14T15:08:34+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -177,9 +170,16 @@
     "event": false
    },
    {
-    "title": "Gold Price December 15 2026 - Robinhood",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONjJqUTY5Szd2T1VCZHV5X1VoczNvMUxEdTEwbU5DZ1RxaUZLdFdlVm9OZ2xFcXZvUW8zWWVIMVZiU0p0T0dMUURvUUNDRFhIVGdBZFpEOGc3cFA3d0FrNWFKMTBpVnc0QWU3dGJHYng4dzk5elRsdFJDc251MFNmbnhpaDNFOF9LVXdEYVV4Zm1TVFNYWXUyNDEtbTZKSVZxbzhB?oc=5",
-    "time": "2026-12-14T18:54:05+00:00",
+    "title": "Gold prices today, Monday, December 14, 2026: Gold prices remain under $3,800 as G20 Leaders' Summit begins this week - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOb1E1M1M4S2R0a0ZCZ1RuU1hFaDQtYjVEcEVPbmpTeF9JblhvZ0tubzcxM09oVnhKRzFCR0VfZGMtWDBkTzlOOWpkem93ODZTRHBBN05BMWxKRTFqYVNLdGlfdHVoemVzZC11SnBtS2RjdU5vN0l4VFZlbGszNEZJcnoxTHhjUUppb3Fma3lJeDMxQWlfNnhxalJyUy0zMXMzYzZLeEZFSW1OQWhjUUYzd19VVFRHTUx0dFJ2ajFsSndQQVhuX1FqRUxVTmZSLWNtc2Exbi1NNXZQaVpYaDU3cDctNGlFd0ZlREFqdWNQN0h0WVNGQUVjVmhNdHVXMDNjRVV6amNKdTdHTWY2dDFCS2pYNTY?oc=5",
+    "time": "2026-12-14T12:29:54+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Gold Price Today: XAU Falls Toward $3,700 as Fed Rate Hike Pressures Precious Metals - Coinpaper",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeldTZFd6b2VySUJ1V21HX0c5Y0xTRjgxaWhZaHcwMEk3WFp4dHR1VjdMZVFjWnlWY2xMT0hoMXlZcklaVkRvTUR2MGR2TlFTc2c0cEgzZWc4MWNZaG5XWWdjQW0tbk9ic0JhMnJYalAtOGtMYm1La2hMMFRjd2FYclh4TEs3TDN0WDRBckF4NWJsWVRpWVp0SHhQVkpiRXZVdjlNSWJVdXI3SDdlc0JZ?oc=5",
+    "time": "2026-12-14T21:00:00+00:00",
     "sentiment": "neu",
     "event": false
    }
@@ -209,7 +209,6 @@
   }
  ],
  "series": [
-  3669.1,
   3679.2,
   3672.1,
   3731.9,
@@ -358,6 +357,7 @@
   3689.4,
   3684.7,
   3683.2,
-  3687.9
+  3686.5,
+  3685.2
  ]
 }
