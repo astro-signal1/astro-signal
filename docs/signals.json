@@ -67,10 +67,10 @@
   "edge": true,
   "optimized": "2026-12-13T01:44:20.771139+00:00"
  },
- "updated": "2026-12-15T16:39:26.393632+00:00",
+ "updated": "2026-12-15T18:21:14.770287+00:00",
  "demo": false,
  "symbol": "GC=F",
- "price": 3719.6,
+ "price": 3741.0,
  "status": "active",
  "session": {
   "filter": true,
@@ -96,7 +96,7 @@
   "net_pips": 724
  },
  "news": {
-  "score": -0.08,
+  "score": -0.17,
   "event_risk": false,
   "items": [
    {
@@ -114,13 +114,6 @@
     "event": false
    },
    {
-    "title": "Gold Price Today on December 15, 2026 - USA Today",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPa19VUVJQbmdQUW9nbFcyYVFqWjdrN0dqczBGQjdQOUgwczFrNnZvR2FFNlQySHdTQUtHb05DelBWQTJubWJVTVRRczN2YWFKREdBNjJHbzkxbGdsblBDOHRqYXRnN2MtSGlxVmx4Yi05Rjg4d0ZFN0tMTHJpZlFyNkRiLXJaMGRnc3ZjWjI2RG5EVDBMLWhfbWlWcVlxRy1CRUdr?oc=5",
-    "time": "2026-12-15T11:12:11+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
     "title": "Current price of gold as of December 15, 2026 - Fortune",
     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA3d3JJV3pwbWpTZlVxeGgwaXVyQkVQUUd4YUNrR3hQWmV0UUI5YkIyN2Z3QlA4OEdaUVN2eXJzVTBaOHNxTnZVN21mNjQ4WlhzNnZNTVN4MFBDWFdjb1RqbzRLSHMtZzFoSC02a2Fn?oc=5",
     "time": "2026-12-15T14:03:00+00:00",
@@ -128,9 +121,23 @@
     "event": false
    },
    {
+    "title": "Gold Price Today on December 15, 2026 - USA Today",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPa19VUVJQbmdQUW9nbFcyYVFqWjdrN0dqczBGQjdQOUgwczFrNnZvR2FFNlQySHdTQUtHb05DelBWQTJubWJVTVRRczN2YWFKREdBNjJHbzkxbGdsblBDOHRqYXRnN2MtSGlxVmx4Yi05Rjg4d0ZFN0tMTHJpZlFyNkRiLXJaMGRnc3ZjWjI2RG5EVDBMLWhfbWlWcVlxRy1CRUdr?oc=5",
+    "time": "2026-12-15T11:12:11+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
     "title": "Gold price trying to hold support around $3,700 as PPI highlights stubborn inflation - Kitco",
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQLWQ0amNfQ2UyZFI2N01TRVdpcUI5bERZWmFfSENWOEkwUEpRTG9zTUNxb0NmLWxyNGhXWDRiRUFPdU5wVkNUTWJYLWVOWk9nazdjaTZEREVmRkROZ29qNlVXM3VaeS1NaHpnN3JXTVpGSkF1c1UxSzI5d0I1V2JORDNtdS16R0pQY3BZbkU4Zm5LTUhBVWlZSGcxNnd4T2hESXFmY3BEWUNlczFKY0IteVJn?oc=5",
     "time": "2026-12-15T13:30:44+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Gold, Silver Price Among Top Google Searches in 2026 - nationaljeweler.com",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeFdOMGNBUGJFOGtTRjV2aUJOSzd1SGJGajlYdlp1ZUk2QXExa0kwdVdRcUdBVVVlWXhXQmhVMm5mZTF0bHpmendlcjlwWjl4U3c2Tnp4Z0VZWWhIaDA4S2pPcVRmQm4xOHpoT2RnN2lYWXpoRExsZjMyZjdqeTVodThMQzlMUU9zQzRSdUVjYnBIQ1U0czYwRktR?oc=5",
+    "time": "2026-12-15T16:02:39+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -156,10 +163,10 @@
     "event": false
    },
    {
-    "title": "Gold holds modest gains as US PPI data do little to alter Fed outlook - FXStreet",
+    "title": "Gold holds gains but hawkish Fed outlook remains a headwind - FXStreet",
     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMHJoaHJpUHU3M25DaWdTWGpPdjNtbF9TdVF5cS1YYUNjQW13eEZNMldScmVKLW5idjdwOTFHbVAyN0p2VFFhamNmOEQ5R1JMY0tZVHdwWFhaSnVfXzBSMXpjbWVKWVlEdWJ4ekVKVzZiVHRHc0gtdVl1TExwQkxjVG54UEVCWV9wQ0NyYkpoVmpGRnZD?oc=5",
-    "time": "2026-12-15T13:50:18+00:00",
-    "sentiment": "neu",
+    "time": "2026-12-15T15:37:12+00:00",
+    "sentiment": "bear",
     "event": false
    },
    {
@@ -174,13 +181,6 @@
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYk9OeFFObDZxMEt0a2hMSjMzbE1xOHlyRGo5WElZM3dZbng1SzhhOGhlRXpjSGVpMUpqMWdyYzNmeElVUXNsajNBaC1vbEtfTnFYVVdBSTQtOThTeDRRRFR5M0NENUFXTzQwa1lvVTlTRHFfUXFmVTFhWC1EZ3hpeWMwN3ZFZXc5QkdDNlNBUUsyYlBLMzJPWFo0VVFIbHI2NzVmM3hmaXNnUQ?oc=5",
     "time": "2026-12-15T05:48:45+00:00",
     "sentiment": "bear",
-    "event": false
-   },
-   {
-    "title": "Gold Rate Today in India, 15 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
-    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oS1doakpSUWg2blRCZGtNeWp5UXFadUo5cVZtTzd5bzBsdHNnUHlsTG9KVEN5UGVMaENmNVNDSGxrVmVLaHgtYWRPeEE?oc=5",
-    "time": "2026-12-15T14:42:58+00:00",
-    "sentiment": "neu",
     "event": false
    }
   ]
@@ -209,8 +209,6 @@
   }
  ],
  "series": [
-  3792.1,
-  3780.0,
   3789.4,
   3793.1,
   3819.7,
@@ -358,6 +356,8 @@
   3727.2,
   3696.1,
   3716.3,
-  3719.6
+  3719.6,
+  3721.7,
+  3741.0
  ]
 }
