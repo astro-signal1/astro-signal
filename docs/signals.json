@@ -67,14 +67,14 @@
   "edge": true,
   "optimized": "2026-12-13T01:44:20.771139+00:00"
  },
- "updated": "2026-12-16T00:16:19.750537+00:00",
+ "updated": "2026-12-16T02:00:04.572201+00:00",
  "demo": false,
  "symbol": "GC=F",
- "price": 3715.5,
+ "price": 3706.6,
  "status": "active",
  "session": {
   "filter": true,
-  "now": null,
+  "now": "Cambodia",
   "windows": {
    "Cambodia": [
     "Asia/Phnom_Penh",
@@ -96,7 +96,7 @@
   "net_pips": 724
  },
  "news": {
-  "score": 0.0,
+  "score": -0.08,
   "event_risk": false,
   "items": [
    {
@@ -121,13 +121,6 @@
     "event": false
    },
    {
-    "title": "Gold rises on bargain hunting; inflation fears keep Fed hike bets alive - CNBC",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWV9rTU1KOFV5Wk50SFZjb01DblJxT085OUZxZnN0dXItM1RBeExDZnp5MDUyd2NYMUxIQTlVNkZZYmFyLVJEUnNGTkpaLTZZdEZuQm5aOEJhR1lkZVB5UGhQOHc0Si0zM09tWkdRZGZmbXJScFhhWFhuel9MTEJpU1ZR0gGHAUFVX3lxTFA0M29xT1gtWkNzV1JDNjZ1V0dRZzhVdlRmZ0VOUDlxUXJFdXdhR0Itc3pwRlZUYXcxbGM2eGxPc2dTcnZJTHA4dzhzMEEwdE1yczNkcVBPMDYwWWlTNGV5dUMxYnE4WC1XMTc1aE9udER5ODcxX2VWdUF1ZkdjSDhncWpzM09OTQ?oc=5",
-    "time": "2026-12-15T03:06:00+00:00",
-    "sentiment": "bull",
-    "event": false
-   },
-   {
     "title": "Gold Price Forecast: PPI Test Looms as Dollar Caps Rebound - FXEmpire",
     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUkFZM1hURndfbEthN3RnUWZHLW94UW1TM29aRExtOGF1eHd1X2o3UUxaY3ZLMXk5d2Z0VlBHWmtydlV6U29uUlN3TGFQUU9uemZtT1ZEejBHaUo3c1RVdHZWZFBxWlV5STZoLWp0YjRja2U1QXlRaFVUeDlmUlAyXzE5czN1ZFJDalY5alNNa0doNVVaOTFlb2RyY3AxeWd2YldVTW5nSW91cG1j?oc=5",
     "time": "2026-12-15T13:56:26+00:00",
@@ -142,9 +135,23 @@
     "event": false
    },
    {
+    "title": "Gold rises on bargain hunting; inflation fears keep Fed hike bets alive - CNBC",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWV9rTU1KOFV5Wk50SFZjb01DblJxT085OUZxZnN0dXItM1RBeExDZnp5MDUyd2NYMUxIQTlVNkZZYmFyLVJEUnNGTkpaLTZZdEZuQm5aOEJhR1lkZVB5UGhQOHc0Si0zM09tWkdRZGZmbXJScFhhWFhuel9MTEJpU1ZR0gGHAUFVX3lxTFA0M29xT1gtWkNzV1JDNjZ1V0dRZzhVdlRmZ0VOUDlxUXJFdXdhR0Itc3pwRlZUYXcxbGM2eGxPc2dTcnZJTHA4dzhzMEEwdE1yczNkcVBPMDYwWWlTNGV5dUMxYnE4WC1XMTc1aE9udER5ODcxX2VWdUF1ZkdjSDhncWpzM09OTQ?oc=5",
+    "time": "2026-12-15T03:06:00+00:00",
+    "sentiment": "bull",
+    "event": false
+   },
+   {
     "title": "Gold, Silver Price Among Top Google Searches in 2026 - nationaljeweler.com",
     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeFdOMGNBUGJFOGtTRjV2aUJOSzd1SGJGajlYdlp1ZUk2QXExa0kwdVdRcUdBVVVlWXhXQmhVMm5mZTF0bHpmendlcjlwWjl4U3c2Tnp4Z0VZWWhIaDA4S2pPcVRmQm4xOHpoT2RnN2lYWXpoRExsZjMyZjdqeTVodThMQzlMUU9zQzRSdUVjYnBIQ1U0czYwRktR?oc=5",
     "time": "2026-12-15T18:31:06+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Gold Rate Today in India, 16 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oS1doakpSUWg2blRCZGtNeWp5UXFadUo5cVZtTzd5bzBsdHNnUHlsTG9KVEN5UGVMaENmNVNDSGxrVmVLaHgtYWRPeEE?oc=5",
+    "time": "2026-12-15T23:45:05+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -156,13 +163,6 @@
     "event": false
    },
    {
-    "title": "Gold Rate Today in India, 16 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
-    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oS1doakpSUWg2blRCZGtNeWp5UXFadUo5cVZtTzd5bzBsdHNnUHlsTG9KVEN5UGVMaENmNVNDSGxrVmVLaHgtYWRPeEE?oc=5",
-    "time": "2026-12-15T20:44:34+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
     "title": "Gold falls on dollar strength, higher energy prices stir hawkish Fed bets - Reuters",
     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSXRObjVLaVl3djVRaFFNb2tlNm1ZM0hCNF9QN05aRVo4dk9FRGJlSmw2c3JqVUpuQzNzRUJyLVBmb3hTZzA4WkxqWEhDS0pOZjJoZXhJRU9SbDNaTVRwYjU1dUFnTEpobWl1WGtsWnJITEx1d1kweDBoSlFyanJTa0NYdGcyRUdteWZtNW1WMTdKcTBOenc?oc=5",
     "time": "2026-12-14T19:19:33+00:00",
@@ -170,16 +170,16 @@
     "event": false
    },
    {
-    "title": "Current price of gold as of December 15, 2026 - Fortune",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA3d3JJV3pwbWpTZlVxeGgwaXVyQkVQUUd4YUNrR3hQWmV0UUI5YkIyN2Z3QlA4OEdaUVN2eXJzVTBaOHNxTnZVN21mNjQ4WlhzNnZNTVN4MFBDWFdjb1RqbzRLSHMtZzFoSC02a2Fn?oc=5",
-    "time": "2026-12-15T14:03:00+00:00",
-    "sentiment": "neu",
+    "title": "Gold Falls as Data Firms Fed Rate-Hike Case - WSJ",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWEU1V3pQcExHMDdXZ0tVYmYyXzA1R2xvejFDc0R0RmRwN0tWYkdRUHItSDJHMXdRNFUxMEhuOUo4WHNTLU5GQ0lMX19YQlFjOER6b3k4b2tKOWRaTnVsVlF6ZVE0amFiZHg3WVZFaEI0SUgzbTd1MkJYRTkxcEFhaHhMRlp0TVhpaW9sTzdvaVJUT2NpalNnT2paRi1sT01Qc0E?oc=5",
+    "time": "2026-12-16T00:37:00+00:00",
+    "sentiment": "bear",
     "event": false
    },
    {
-    "title": "China\u2019s gold ETFs snap four-month inflow streak, but jewelry sales and imports surge on price dip \u2013 World Gold Council - Kitco",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZFRRdFlobkdhVElIMUR2YzVNQnhZNWQ5ZFpBSmtjU1U4aUotbHJtVFRCQkhNWTh1eUVxejEtcmxxRF8tWDVlZHFpRVg1YzJxNmc5UXdBTXZaMWRFTFhxWFhzZnBua1dsWk9WUk1yMGFsT1JUVExOZ0x1VXR2Y29mZ0o1UTBoc29hLV84MkZ5SVZfQkszdlE3ZWQyeUVHMkxPcTBJR1pndTV6Y2xiOVoyZDRhOWVuX0ZDRFE?oc=5",
-    "time": "2026-12-15T18:39:16+00:00",
+    "title": "Current price of gold as of December 15, 2026 - Fortune",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA3d3JJV3pwbWpTZlVxeGgwaXVyQkVQUUd4YUNrR3hQWmV0UUI5YkIyN2Z3QlA4OEdaUVN2eXJzVTBaOHNxTnZVN21mNjQ4WlhzNnZNTVN4MFBDWFdjb1RqbzRLSHMtZzFoSC02a2Fn?oc=5",
+    "time": "2026-12-15T14:03:00+00:00",
     "sentiment": "neu",
     "event": false
    }
@@ -209,8 +209,6 @@
   }
  ],
  "series": [
-  3785.5,
-  3785.0,
   3781.8,
   3808.2,
   3781.7,
@@ -358,6 +356,8 @@
   3736.1,
   3724.1,
   3724.9,
-  3715.5
+  3715.5,
+  3721.9,
+  3706.6
  ]
 }
