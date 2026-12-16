@@ -67,10 +67,10 @@
   "edge": true,
   "optimized": "2026-12-13T01:44:20.771139+00:00"
  },
- "updated": "2026-12-16T02:00:04.572201+00:00",
+ "updated": "2026-12-16T02:45:13.882691+00:00",
  "demo": false,
  "symbol": "GC=F",
- "price": 3706.6,
+ "price": 3708.2,
  "status": "active",
  "session": {
   "filter": true,
@@ -96,7 +96,7 @@
   "net_pips": 724
  },
  "news": {
-  "score": -0.08,
+  "score": 0.0,
   "event_risk": false,
   "items": [
    {
@@ -111,6 +111,13 @@
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPa19VUVJQbmdQUW9nbFcyYVFqWjdrN0dqczBGQjdQOUgwczFrNnZvR2FFNlQySHdTQUtHb05DelBWQTJubWJVTVRRczN2YWFKREdBNjJHbzkxbGdsblBDOHRqYXRnN2MtSGlxVmx4Yi05Rjg4d0ZFN0tMTHJpZlFyNkRiLXJaMGRnc3ZjWjI2RG5EVDBMLWhfbWlWcVlxRy1CRUdr?oc=5",
     "time": "2026-12-15T21:04:00+00:00",
     "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Gold slips on Fed rate-hike bets - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNU2ppajdSUU5uUWVjcVFwNUp4M0p6XzEzQU9QRmFkSzlfajZxY3dNOWg4Rmxlbzl4YXNsZlZaT2RLTkRLLVFIaEt0OGR3LWRxVTRTS0U5TVdTenZPdF9oZ1d5VHhFS0pOWk15S08yMEdGd3NCMHo3NGhFUlFYak9veVdkSQ?oc=5",
+    "time": "2026-12-16T02:10:54+00:00",
+    "sentiment": "bear",
     "event": false
    },
    {
@@ -156,30 +163,23 @@
     "event": false
    },
    {
-    "title": "Lebanon\u2019s gold is worth more than its price - OMFIF",
-    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9QNWR2RmNpWjdvMzBYTjRqT05Wa2ZSSk9Xc1B4T1hrZWZFRlB0LXNBcUVYcVZ2NnJ5Z242dVpteFFVOERqczRPNVBRdk1ZZlh2X1BieTdRSEtUc1kycHpEdEZSYmNabVNpZmtvVU1mRnJBUTdzZDZyOVBBdXdLdw?oc=5",
-    "time": "2026-12-15T15:50:04+00:00",
+    "title": "Current price of gold as of December 15, 2026 - Fortune",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA3d3JJV3pwbWpTZlVxeGgwaXVyQkVQUUd4YUNrR3hQWmV0UUI5YkIyN2Z3QlA4OEdaUVN2eXJzVTBaOHNxTnZVN21mNjQ4WlhzNnZNTVN4MFBDWFdjb1RqbzRLSHMtZzFoSC02a2Fn?oc=5",
+    "time": "2026-12-15T14:03:00+00:00",
     "sentiment": "neu",
     "event": false
    },
    {
-    "title": "Gold falls on dollar strength, higher energy prices stir hawkish Fed bets - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSXRObjVLaVl3djVRaFFNb2tlNm1ZM0hCNF9QN05aRVo4dk9FRGJlSmw2c3JqVUpuQzNzRUJyLVBmb3hTZzA4WkxqWEhDS0pOZjJoZXhJRU9SbDNaTVRwYjU1dUFnTEpobWl1WGtsWnJITEx1d1kweDBoSlFyanJTa0NYdGcyRUdteWZtNW1WMTdKcTBOenc?oc=5",
-    "time": "2026-12-14T19:19:33+00:00",
-    "sentiment": "bear",
+    "title": "RBA sells nearly half of its gold reserves, maintains 10% position - Kitco",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSlJxbF9hcmRKYjAzekw2b19nNmpRcGZmNXZ5MXhqaGNfRmpCNkMzM0hSTjFsNF83QjRBTU5IYV9Mc1pZc0s4WWx4V1hhYnlHMUlOTG94blNfZWotb19PdC1OMEh3LTZEeWNTWUN1cl8yUUo1NE5Ea0lFSnBDMkxYUEZTeTAzMWt5WlJPUVo0d0tXc2NJYmczaUpfeTJwM2M4aFIyaWhjX2s4bGs?oc=5",
+    "time": "2026-12-15T21:41:02+00:00",
+    "sentiment": "neu",
     "event": false
    },
    {
-    "title": "Gold Falls as Data Firms Fed Rate-Hike Case - WSJ",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWEU1V3pQcExHMDdXZ0tVYmYyXzA1R2xvejFDc0R0RmRwN0tWYkdRUHItSDJHMXdRNFUxMEhuOUo4WHNTLU5GQ0lMX19YQlFjOER6b3k4b2tKOWRaTnVsVlF6ZVE0amFiZHg3WVZFaEI0SUgzbTd1MkJYRTkxcEFhaHhMRlp0TVhpaW9sTzdvaVJUT2NpalNnT2paRi1sT01Qc0E?oc=5",
-    "time": "2026-12-16T00:37:00+00:00",
-    "sentiment": "bear",
-    "event": false
-   },
-   {
-    "title": "Current price of gold as of December 15, 2026 - Fortune",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA3d3JJV3pwbWpTZlVxeGgwaXVyQkVQUUd4YUNrR3hQWmV0UUI5YkIyN2Z3QlA4OEdaUVN2eXJzVTBaOHNxTnZVN21mNjQ4WlhzNnZNTVN4MFBDWFdjb1RqbzRLSHMtZzFoSC02a2Fn?oc=5",
-    "time": "2026-12-15T14:03:00+00:00",
+    "title": "Gold (XAUUSD), Silver, Platinum Forecasts \u2013 Gold Rebounds As Dollar Retreats From Yearly Highs - FXEmpire",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQekVHel9FZnU3Y3JMUndvSDBMbFg1VUQwdDVrSEhFaWRLWXUxcjMyamRlTE15R3RHTVpIb1FyT2FjclAtbGZOa0stNGxCNWFxbmZZdGdzMUxlWm9INERFWVJjWklqTzZEZ0lKOVBOVUF2eVlYQmNxZndYRXNtQUYtZzYxaE9ESkZNT2loaHFMQmptbkZrX193Y3c4X1E5RHlEalZrRjY4elUwajhrNHU3MEtKVl9seDI2X0l2WDNobG9DT2RzSXdvTmVuSk5OUXlKS1ptWkhR?oc=5",
+    "time": "2026-12-16T00:30:03+00:00",
     "sentiment": "neu",
     "event": false
    }
@@ -358,6 +358,6 @@
   3724.9,
   3715.5,
   3721.9,
-  3706.6
+  3708.2
  ]
 }
