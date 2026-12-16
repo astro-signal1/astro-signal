@@ -67,10 +67,10 @@
   "edge": true,
   "optimized": "2026-12-13T01:44:20.771139+00:00"
  },
- "updated": "2026-12-16T17:36:47.321862+00:00",
+ "updated": "2026-12-16T18:45:26.228235+00:00",
  "demo": false,
  "symbol": "GC=F",
- "price": 3644.3,
+ "price": 3641.7,
  "status": "active",
  "session": {
   "filter": true,
@@ -96,14 +96,21 @@
   "net_pips": 724
  },
  "news": {
-  "score": -0.25,
+  "score": -0.08,
   "event_risk": false,
   "items": [
    {
     "title": "Gold dips to two-week low as dollar, yields rise; Fed hike concerns loom - Reuters",
     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNU2ppajdSUU5uUWVjcVFwNUp4M0p6XzEzQU9QRmFkSzlfajZxY3dNOWg4Rmxlbzl4YXNsZlZaT2RLTkRLLVFIaEt0OGR3LWRxVTRTS0U5TVdTenZPdF9oZ1d5VHhFS0pOWk15S08yMEdGd3NCMHo3NGhFUlFYak9veVdkSQ?oc=5",
-    "time": "2026-12-16T14:36:17+00:00",
+    "time": "2026-12-16T16:56:42+00:00",
     "sentiment": "bear",
+    "event": false
+   },
+   {
+    "title": "Gold price sees solid selling pressure follow flat retail sales numbers - Kitco",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOd3lJcTR5c19ObGZXOEY5eTltSklXa0o5ZWh5OEYwMUhQbmx5dDhsN0RRMUNqNU5HZ0FIZTNZd090UnJTS2lPSVY1ckpFWllCZkdQR2lXdWFuT09DYVE4RXdMSnlQMXJwM3hrRmgwY1NzZ3VsTzJtUXZmUzROa25aYTBpbnRuYUViSFVLQXZmV0VPNVp2MWRkNm1LeThTbTdydUNaaHFFaF9RaHRhYmJtTTV5QXF6d0tw?oc=5",
+    "time": "2026-12-16T13:33:37+00:00",
+    "sentiment": "neu",
     "event": false
    },
    {
@@ -128,13 +135,6 @@
     "event": false
    },
    {
-    "title": "Gold price sees solid selling pressure follow flat retail sales numbers - Kitco",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOd3lJcTR5c19ObGZXOEY5eTltSklXa0o5ZWh5OEYwMUhQbmx5dDhsN0RRMUNqNU5HZ0FIZTNZd090UnJTS2lPSVY1ckpFWllCZkdQR2lXdWFuT09DYVE4RXdMSnlQMXJwM3hrRmgwY1NzZ3VsTzJtUXZmUzROa25aYTBpbnRuYUViSFVLQXZmV0VPNVp2MWRkNm1LeThTbTdydUNaaHFFaF9RaHRhYmJtTTV5QXF6d0tw?oc=5",
-    "time": "2026-12-16T13:33:37+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
     "title": "Current price of gold as of December 16, 2026 - Fortune",
     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9JNG5SYk9SYjBPbG9zNkZNNm1CU3ctVTJOcmsya09McmtIZHcyYlMtTVkxaV9HVGJlc2w4T1k1ZjUwY1VBUW43dklzOURyNkFfQVd1VTNxVU9aNXpjZC1EWi1mMV9SNFBub0lwS2ZB?oc=5",
     "time": "2026-12-16T14:04:00+00:00",
@@ -142,16 +142,16 @@
     "event": false
    },
    {
-    "title": "Make It Make Sense: Gold Prices - CNN",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTGQ0WWs3aU1kRmtDX2QtRlN0UVZSNkNoOUVhWl9nWDQ4c3N1bEkyVXRFQWgtSVhPSXFaSzRNc0JQSGJiakF0Xzgtdlo1aGlSbndWQzZxaXRQbzZQUzl4aVAzc0x1UkV4X0tXdDg0UnJkQ3ZHZVhpZ2Nkd2Fubm5XQjNZLVVHelFpbGJoVk5fTlV2czc5R1JtRWpzYi00anZLTkRtUGNjYw?oc=5",
-    "time": "2026-12-16T16:28:00+00:00",
+    "title": "TSX opens lower as gold price drop offsets oil gains - Investing.com",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNV3hXM0tfN0RWNE1UaWhWX1dtZV9YMElicjJpdGlGTnp5NHQ1NkRvd1BLWG5KVVZWU2JQazU0bVVVLWJwb2lweVpVeDNDUVUxcHB3Y2stYURUd0VjSk05WmxyamlMaFE2X01DOGM4ZVVPaHJkU2N1R3ZvVWtRRV9fODF4bjE4eGdsTWJEWnpLLWxHYjkwelJoYzBGSTVLWlFxRXc?oc=5",
+    "time": "2026-12-16T18:20:34+00:00",
     "sentiment": "neu",
     "event": false
    },
    {
-    "title": "TSX futures inch lower amid gold price drop - Investing.com",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNV3hXM0tfN0RWNE1UaWhWX1dtZV9YMElicjJpdGlGTnp5NHQ1NkRvd1BLWG5KVVZWU2JQazU0bVVVLWJwb2lweVpVeDNDUVUxcHB3Y2stYURUd0VjSk05WmxyamlMaFE2X01DOGM4ZVVPaHJkU2N1R3ZvVWtRRV9fODF4bjE4eGdsTWJEWnpLLWxHYjkwelJoYzBGSTVLWlFxRXc?oc=5",
-    "time": "2026-12-16T12:24:39+00:00",
+    "title": "Make It Make Sense: Gold Prices - CNN",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTGQ0WWs3aU1kRmtDX2QtRlN0UVZSNkNoOUVhWl9nWDQ4c3N1bEkyVXRFQWgtSVhPSXFaSzRNc0JQSGJiakF0Xzgtdlo1aGlSbndWQzZxaXRQbzZQUzl4aVAzc0x1UkV4X0tXdDg0UnJkQ3ZHZVhpZ2Nkd2Fubm5XQjNZLVVHelFpbGJoVk5fTlV2czc5R1JtRWpzYi00anZLTkRtUGNjYw?oc=5",
+    "time": "2026-12-16T16:28:00+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -172,15 +172,15 @@
    {
     "title": "Why has Australia sold half of its gold reserves? - Al Jazeera",
     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPc1RoYVFYaVkxYV9fSmZhaWxDcmtSOHA3ckhFRnlkX2x5WEt6S3pHVjVsYVdqN053TkpMbXowdVFoUzVsaFYzR3lkQ29Bd3MxUkdfRVVZNjBFRS1UQ2VFUGxBc0Nia1NBazlUZWZpazRvT2hVNWtCRmVnWUdFcDR3Y2gxVEY1VVVycHdwY3hHUGRSRU010gGaAUFVX3lxTFBzc08wbDdkY3VKTEtFVUpzQV9pMy1qOFZCQjcyTmFDcHo3NkJrNEo5aGhuV2hIbjJucDJZWVA5UmdRYjRkWTNHekJOb1RSZFh3dWpTWWtITXlBT0ZlenRrUVc2aWdJN3o3M182YmhXeDMwX21WamR4NWFFUVZ5cVBzaTZXczl1X01PaVJqeFYwYm94M21PbjlwcHc?oc=5",
-    "time": "2026-12-16T15:12:52+00:00",
+    "time": "2026-12-16T15:57:01+00:00",
     "sentiment": "neu",
     "event": false
    },
    {
-    "title": "Gold falls on firm dollar as sticky inflation keeps interest rates in focus - CNBC",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOS2JRZ01NNWFxRXBwSEI2TU5Pc3E1UTJMQk9aSWs5UmJzOHp1U1lqMlN3Uk9walVBeHgybFg1MGdxYl9VczhxUWtaOFVqckc0YnpWbDhlZnZ6dUZTUzktZWNpMXZZRURFT0Y5Q0loMENRM1RMbnE1QkRmRjQ0U2d6SU9B0gGHAUFVX3lxTE9TTmt5dFFxaDd2SS0zWXBfVTJrRi1iMFU5azVkM1pRbnEwcjFuVzdwYVdOYmFVTjVtZmZoeXU5WThjNEJFb3VxY29WSHJsU25Kam1yRVB1YWo1WTlMZS13VFQ0N2hzNUdJNWVMWE1JaGZnMUJJcVBpWlJPQW9mcVpIT0RldGs4OA?oc=5",
-    "time": "2026-12-16T03:48:00+00:00",
-    "sentiment": "bear",
+    "title": "Gold rises on bargain hunting; inflation fears keep Fed hike bets alive - CNBC",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWV9rTU1KOFV5Wk50SFZjb01DblJxT085OUZxZnN0dXItM1RBeExDZnp5MDUyd2NYMUxIQTlVNkZZYmFyLVJEUnNGTkpaLTZZdEZuQm5aOEJhR1lkZVB5UGhQOHc0Si0zM09tWkdRZGZmbXJScFhhWFhuel9MTEJpU1ZR0gGHAUFVX3lxTFA0M29xT1gtWkNzV1JDNjZ1V0dRZzhVdlRmZ0VOUDlxUXJFdXdhR0Itc3pwRlZUYXcxbGM2eGxPc2dTcnZJTHA4dzhzMEEwdE1yczNkcVBPMDYwWWlTNGV5dUMxYnE4WC1XMTc1aE9udER5ODcxX2VWdUF1ZkdjSDhncWpzM09OTQ?oc=5",
+    "time": "2026-12-15T03:06:00+00:00",
+    "sentiment": "bull",
     "event": false
    }
   ]
@@ -209,7 +209,6 @@
   }
  ],
  "series": [
-  3803.0,
   3810.7,
   3806.5,
   3800.0,
@@ -358,6 +357,7 @@
   3660.9,
   3665.5,
   3637.6,
-  3644.3
+  3644.3,
+  3641.7
  ]
 }
