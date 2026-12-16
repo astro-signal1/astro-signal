@@ -67,10 +67,10 @@
   "edge": true,
   "optimized": "2026-12-13T01:44:20.771139+00:00"
  },
- "updated": "2026-12-16T07:58:11.051807+00:00",
+ "updated": "2026-12-16T08:57:09.673328+00:00",
  "demo": false,
  "symbol": "GC=F",
- "price": 3702.5,
+ "price": 3695.8,
  "status": "active",
  "session": {
   "filter": true,
@@ -96,7 +96,7 @@
   "net_pips": 724
  },
  "news": {
-  "score": 0.08,
+  "score": 0.0,
   "event_risk": false,
   "items": [
    {
@@ -104,6 +104,13 @@
     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBnU2dTNUduLWh4WmxVQy1ndS1jN01abVlCeTNTMnFMbFdmS1d6TnFCekxTZVlXNGtKdnNRN3plT00yZm5LQmh6Rg?oc=5",
     "time": "2026-12-16T03:34:13+00:00",
     "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Gold slips on Fed rate-hike bets - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNU2ppajdSUU5uUWVjcVFwNUp4M0p6XzEzQU9QRmFkSzlfajZxY3dNOWg4Rmxlbzl4YXNsZlZaT2RLTkRLLVFIaEt0OGR3LWRxVTRTS0U5TVdTenZPdF9oZ1d5VHhFS0pOWk15S08yMEdGd3NCMHo3NGhFUlFYak9veVdkSQ?oc=5",
+    "time": "2026-12-16T06:55:18+00:00",
+    "sentiment": "bear",
     "event": false
    },
    {
@@ -170,13 +177,6 @@
     "event": false
    },
    {
-    "title": "Gold Price Analysis Today | Forex Gold Analysis | XAU/USD Analysis - December 16, 2026 - Mitrade",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWFpuTWRNV3VneThfTnAwWmphX1I1WWktNlhEa0ttU1pNMDY2Q1hrcC1wVlczcTl0XzJwbUhlWklEQVV3ZE5oTnQ5bURVY3BERVRZWGM4TFZYVThvQXpERDlZNkE4OXNyS1lhT0J0UTRfcTJmQm43QS1RWWJoeTJ3dXlUZ3pCZkxUZTVMVXlB?oc=5",
-    "time": "2026-12-16T03:40:24+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
     "title": "Gold, Silver Price Among Top Google Searches in 2026 - nationaljeweler.com",
     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeFdOMGNBUGJFOGtTRjV2aUJOSzd1SGJGajlYdlp1ZUk2QXExa0kwdVdRcUdBVVVlWXhXQmhVMm5mZTF0bHpmendlcjlwWjl4U3c2Tnp4Z0VZWWhIaDA4S2pPcVRmQm4xOHpoT2RnN2lYWXpoRExsZjMyZjdqeTVodThMQzlMUU9zQzRSdUVjYnBIQ1U0czYwRktR?oc=5",
     "time": "2026-12-15T18:31:06+00:00",
@@ -209,7 +209,6 @@
   }
  ],
  "series": [
-  3782.7,
   3793.1,
   3805.8,
   3805.7,
@@ -358,6 +357,7 @@
   3710.9,
   3709.2,
   3704.7,
-  3702.5
+  3702.5,
+  3695.8
  ]
 }
