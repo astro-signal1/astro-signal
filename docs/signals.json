@@ -67,14 +67,14 @@
   "edge": true,
   "optimized": "2026-12-13T01:44:20.771139+00:00"
  },
- "updated": "2026-12-16T12:53:39.357567+00:00",
+ "updated": "2026-12-16T13:57:05.395644+00:00",
  "demo": false,
  "symbol": "GC=F",
- "price": 3676.5,
+ "price": 3678.9,
  "status": "active",
  "session": {
   "filter": true,
-  "now": null,
+  "now": "New York",
   "windows": {
    "Cambodia": [
     "Asia/Phnom_Penh",
@@ -96,7 +96,7 @@
   "net_pips": 724
  },
  "news": {
-  "score": 0.0,
+  "score": -0.17,
   "event_risk": false,
   "items": [
    {
@@ -121,6 +121,34 @@
     "event": false
    },
    {
+    "title": "Gold price sees solid selling pressure follow flat retail sales numbers - Kitco",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOd3lJcTR5c19ObGZXOEY5eTltSklXa0o5ZWh5OEYwMUhQbmx5dDhsN0RRMUNqNU5HZ0FIZTNZd090UnJTS2lPSVY1ckpFWllCZkdQR2lXdWFuT09DYVE4RXdMSnlQMXJwM3hrRmgwY1NzZ3VsTzJtUXZmUzROa25aYTBpbnRuYUViSFVLQXZmV0VPNVp2MWRkNm1LeThTbTdydUNaaHFFaF9RaHRhYmJtTTV5QXF6d0tw?oc=5",
+    "time": "2026-12-16T13:33:37+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Gold Price Outlook: Rallies Not Trusted as Real Yields Stay High - FXEmpire",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUkZSVXJQWUNFR0pFb1ZLQW1HMFBJa2ZtUWxhYzhOcGN0Wm94ejlrVXpKdWhGOWVmeTY2ZkpPbmF5dUEtWGpmRzViZmJvVHl3YmJDb1hnZ2hacGJNdWhQZVdsREc2Q3kyTnVXRkNXTlVVekplTlY4MThPZnBKWkc4dVhmRW83UENvVklpekthNmdobGc2bmJOcmJPS193ZUxIR2hRWVpldXI4UUlpTGRqMXNia2o?oc=5",
+    "time": "2026-12-16T13:19:20+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Gold slips on Fed rate-hike bets - CNBC",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOS2JRZ01NNWFxRXBwSEI2TU5Pc3E1UTJMQk9aSWs5UmJzOHp1U1lqMlN3Uk9walVBeHgybFg1MGdxYl9VczhxUWtaOFVqckc0YnpWbDhlZnZ6dUZTUzktZWNpMXZZRURFT0Y5Q0loMENRM1RMbnE1QkRmRjQ0U2d6SU9B0gGHAUFVX3lxTE9TTmt5dFFxaDd2SS0zWXBfVTJrRi1iMFU5azVkM1pRbnEwcjFuVzdwYVdOYmFVTjVtZmZoeXU5WThjNEJFb3VxY29WSHJsU25Kam1yRVB1YWo1WTlMZS13VFQ0N2hzNUdJNWVMWE1JaGZnMUJJcVBpWlJPQW9mcVpIT0RldGs4OA?oc=5",
+    "time": "2026-12-16T03:48:00+00:00",
+    "sentiment": "bear",
+    "event": false
+   },
+   {
+    "title": "Gold Rate Today in India, 16 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oS1doakpSUWg2blRCZGtNeWp5UXFadUo5cVZtTzd5bzBsdHNnUHlsTG9KVEN5UGVMaENmNVNDSGxrVmVLaHgtYWRPeEE?oc=5",
+    "time": "2026-12-16T11:48:12+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
     "title": "January 2027 Gold Price Outlook: Three Scenarios - GoldSilver",
     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5rU3JTNmJKdEFpS3BhVkZMV3VGdmo4Mm02UmRBQWREaVppNzNwR3pRd1BHNWpGNlg2cm8tT0QzZFRjcEhVanZDejBocHMtcnhNQVk2ZEp1WFVXTWhSNFlvZl9EMzhwTDlENGgzYjhlaXFTRGN6?oc=5",
     "time": "2026-12-16T01:41:33+00:00",
@@ -128,16 +156,9 @@
     "event": false
    },
    {
-    "title": "Gold Rate Today in India, 16 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
-    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oS1doakpSUWg2blRCZGtNeWp5UXFadUo5cVZtTzd5bzBsdHNnUHlsTG9KVEN5UGVMaENmNVNDSGxrVmVLaHgtYWRPeEE?oc=5",
-    "time": "2026-12-16T08:49:16+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Gold price in India: Rates on December 16 - FXStreet",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZDVMWWpocmpFVHRnZGJZTGsyMF82dmtleGI0RW11V19MTkdFSDBpdmk5V0xFanpkbUh0cmJ3MkxLSi1pcUJ6blc0ZnhlS0tXdS13aS1xNTV1amNkX1BRU1RuZ3RDQ1JjRGFNR0hWU1lMdDA5YUxjNDRQZVkxNF9oMmZvQ1kyVERoanlxYmtUb01SRDBoaWRWQUlVMS1FSXhUSTVMX1hn?oc=5",
-    "time": "2026-12-16T04:35:12+00:00",
+    "title": "Gold price today drops: Check what to expect ahead of Christmas-New Year holiday - The Economic Times",
+    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxObUQzdTJwYkJiNm9xUWZYUkROMmFnSVVoSG81Z3E0Yk9fSnBzZzJBLWhFTHlpbC1BUERwYk1GbV9rUHVha1dXMGdIaVJfVEF2UFBNNHY1bW1zMXNIZ1k1X0djUE9Nb3BRbU1uSmhhMUFfaHI2b3NZdGpDNWI1aUZhdHlVbGE5MEpJMnlTa0M4MmVjR2RjNjZtRFBhSGVpNjY0MVNSYUJtaG9rQ1lPcWVodFlEUng0OVo0QnM5UGxHbUNQVWRBemJNZGxtRXI0SE5EYVQ5MWx1TGdWTWxiNmtnZURB0gHnAUFVX3lxTE82Q3oyNkNiUC1aQ2puV1RGMGh3WkNGN2dkQ2tXUHVJeGZ0THZKMElNLU05b3pUaDdKeDZHR0EyTGdrTy1HbDVUNHV3QnNjZ2VQQW82ZS1iUjgwUkRkUVBmb1FfTHdxUjE1Nkt4QTh6ZExQTk1sTW0zbDBuSXRyTTIyOHZnd1B3MTllQmdBTlFPWW5lZlpOS2lDV3lScHc4dVhOUHlacHhpaTZzQnBBWHZKQlhTVHdoaDJXWmVtdW1XWW9RT0I1THRreHl0Q2NmTnFudkJVems1TGxRNDY2XzZIcmdyYlBqaw?oc=5",
+    "time": "2026-12-16T13:02:02+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -149,37 +170,16 @@
     "event": false
    },
    {
-    "title": "Gold rises on bargain hunting; inflation fears keep Fed hike bets alive - CNBC",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWV9rTU1KOFV5Wk50SFZjb01DblJxT085OUZxZnN0dXItM1RBeExDZnp5MDUyd2NYMUxIQTlVNkZZYmFyLVJEUnNGTkpaLTZZdEZuQm5aOEJhR1lkZVB5UGhQOHc0Si0zM09tWkdRZGZmbXJScFhhWFhuel9MTEJpU1ZR0gGHAUFVX3lxTFA0M29xT1gtWkNzV1JDNjZ1V0dRZzhVdlRmZ0VOUDlxUXJFdXdhR0Itc3pwRlZUYXcxbGM2eGxPc2dTcnZJTHA4dzhzMEEwdE1yczNkcVBPMDYwWWlTNGV5dUMxYnE4WC1XMTc1aE9udER5ODcxX2VWdUF1ZkdjSDhncWpzM09OTQ?oc=5",
-    "time": "2026-12-15T03:06:00+00:00",
-    "sentiment": "bull",
+    "title": "Gold price in India: Rates on December 16 - FXStreet",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZDVMWWpocmpFVHRnZGJZTGsyMF82dmtleGI0RW11V19MTkdFSDBpdmk5V0xFanpkbUh0cmJ3MkxLSi1pcUJ6blc0ZnhlS0tXdS13aS1xNTV1amNkX1BRU1RuZ3RDQ1JjRGFNR0hWU1lMdDA5YUxjNDRQZVkxNF9oMmZvQ1kyVERoanlxYmtUb01SRDBoaWRWQUlVMS1FSXhUSTVMX1hn?oc=5",
+    "time": "2026-12-16T04:35:12+00:00",
+    "sentiment": "neu",
     "event": false
    },
    {
     "title": "Gold Has Pulled Back From Its 2026 Highs. Is Now a Good Time to Add It to Your IRA? - Fortune",
     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1DUjJkNW5DWDdmcjZQeVFBUThkaXl5T1o1UWF3Z293RXZ2REU0WUltdzd6M0tXOXh2cTduc0tMUmc3dk4wbTRRQTN4aVM1WFpYQnRfVVVwelFranZrTkEtWDNXdGIwUk1xZ0hjdEIxMHdsREhwdHc?oc=5",
     "time": "2026-12-15T21:07:00+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Gold and Silver Price Forecast: Strong Dollar Keeps Sellers in Control - FXEmpire",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMDQwU0luR2ZsMFRMVWozeWNNWmEzY1VNOTdleUhrT0ZsbEl2VU1hU2FiU2NYT3NDWXI3d3l0S2lqalpRN1hUekwwN0oyOGh1VmJRVS1HdVNpMXJ0Q0FFNzRiSjl3YjNURGJrZlZnRzJkSVdFd19fRkJNWi0xbGZpQ3JmaDY1Tk5vV01QclBCSlhwcEVSN3l1bGV6MGE0SEczOGZXdm1GdlV4VUxfa0xhYzdELS1GZnB2Y01HQg?oc=5",
-    "time": "2026-12-16T04:48:04+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Gold price outlook: will another pullback come before the recovery? - Kitco",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPX3B3Wm9RSXZxU0dWMXRpWkFkUHd1VTd3NHpBMWE4MDNEWkhrRm9ReUZHX0hDa19KRzdMRWNuMDFhNTh6OFN3U3pQM2ItUmJfRWhuUkJQWTFnLU12c3h5aDJnWHJlejNWaW1DclJwdXdjeXF0dkMwX1lKT3pMa1hIQ2pXbGpKTVNsbEN2TW9YUU9ZUjZCWVNZTWlNMA?oc=5",
-    "time": "2026-12-14T15:12:45+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Gold Price Analysis Today | Forex Gold Analysis | XAU/USD Analysis - December 15, 2026 - Mitrade",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQLTZEeEttM0FWUTFRQ191TFIxTDB4WU9QdS1xR2MzQXM3NHdIQTU2OE90Mk1ud0dpMDJxa1U0MXFZRWdrUXdVLUhfX3AyRndpalFudjlNMlZNRGE1dzFnS3h5NHRfV1dmX0dWMTRBeUlseWZtSkVQZzdUcFdMckRXMUZTVVRoTzRSNkI0VEZrUTJhZ1U?oc=5",
-    "time": "2026-12-15T22:02:38+00:00",
     "sentiment": "neu",
     "event": false
    }
@@ -209,7 +209,6 @@
   }
  ],
  "series": [
-  3787.7,
   3810.6,
   3805.4,
   3814.2,
@@ -358,6 +357,7 @@
   3685.8,
   3683.3,
   3669.7,
-  3676.5
+  3676.5,
+  3678.9
  ]
 }
