@@ -67,14 +67,14 @@
   "edge": true,
   "optimized": "2026-12-13T01:44:20.771139+00:00"
  },
- "updated": "2026-12-17T12:51:23.230802+00:00",
+ "updated": "2026-12-17T13:57:50.406689+00:00",
  "demo": false,
  "symbol": "GC=F",
- "price": 3697.0,
+ "price": 3708.2,
  "status": "active",
  "session": {
   "filter": true,
-  "now": null,
+  "now": "New York",
   "windows": {
    "Cambodia": [
     "Asia/Phnom_Penh",
@@ -114,6 +114,13 @@
     "event": false
    },
    {
+    "title": "Gold price nears $3,700/oz after U.S. weekly jobless claims fall to 181k - Kitco",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdmdaTkxxVVhab3JfSWdZRWhHdU5QRFBfNDJLZDB3cUFJd1JuYWFpbXpFckpRbXh5dElTc3VsemlHYVlNVlNIR056bjVkTE5oVVl5b213S0xtMWYyWENUMmh4Y0xlQ29CY1gyQjZZSElxeHpVOThockdiNGlaVm5xYUlZdkVqNTVhdFRmRTR1ak0yQ1VCUE90SVJIWUUwRmFmYnh0bjFwRm55OVByZUdj?oc=5",
+    "time": "2026-12-17T13:30:30+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
     "title": "Gold price in India: Rates on December 17 - FXStreet",
     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaWw3ZVE5NkxhM3NoemNfTmRjV2FONkppc1FKd2RzbWg1aXpwdlVBZG1wRnZSUU4xWEgya3ktSDZrTDh5N3ZvREN0SW90d2REZmVLRGtxNDJ6RHBENlF2TUF2LUZQWlFXTnJFQWREQTR2aU4tQUdXOXI0czM3RnR5d2JKajBJSjZTTXhrRUd5cWt4dUdXLVBjNnJqemE4ZURwRHRxT2ZB?oc=5",
     "time": "2026-12-17T04:35:11+00:00",
@@ -135,16 +142,16 @@
     "event": false
    },
    {
-    "title": "Gold price sees solid selling pressure follow flat retail sales numbers - Kitco",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOd3lJcTR5c19ObGZXOEY5eTltSklXa0o5ZWh5OEYwMUhQbmx5dDhsN0RRMUNqNU5HZ0FIZTNZd090UnJTS2lPSVY1ckpFWllCZkdQR2lXdWFuT09DYVE4RXdMSnlQMXJwM3hrRmgwY1NzZ3VsTzJtUXZmUzROa25aYTBpbnRuYUViSFVLQXZmV0VPNVp2MWRkNm1LeThTbTdydUNaaHFFaF9RaHRhYmJtTTV5QXF6d0tw?oc=5",
-    "time": "2026-12-16T13:33:37+00:00",
+    "title": "Gold Price Outlook: Rallies Not Trusted as Real Yields Stay High - FXEmpire",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUkZSVXJQWUNFR0pFb1ZLQW1HMFBJa2ZtUWxhYzhOcGN0Wm94ejlrVXpKdWhGOWVmeTY2ZkpPbmF5dUEtWGpmRzViZmJvVHl3YmJDb1hnZ2hacGJNdWhQZVdsREc2Q3kyTnVXRkNXTlVVekplTlY4MThPZnBKWkc4dVhmRW83UENvVklpekthNmdobGc2bmJOcmJPS193ZUxIR2hRWVpldXI4UUlpTGRqMXNia2o?oc=5",
+    "time": "2026-12-16T13:19:20+00:00",
     "sentiment": "neu",
     "event": false
    },
    {
-    "title": "Gold Price Outlook: Rallies Not Trusted as Real Yields Stay High - FXEmpire",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUkZSVXJQWUNFR0pFb1ZLQW1HMFBJa2ZtUWxhYzhOcGN0Wm94ejlrVXpKdWhGOWVmeTY2ZkpPbmF5dUEtWGpmRzViZmJvVHl3YmJDb1hnZ2hacGJNdWhQZVdsREc2Q3kyTnVXRkNXTlVVekplTlY4MThPZnBKWkc4dVhmRW83UENvVklpekthNmdobGc2bmJOcmJPS193ZUxIR2hRWVpldXI4UUlpTGRqMXNia2o?oc=5",
-    "time": "2026-12-16T13:19:20+00:00",
+    "title": "Gold Price on 16 December 2026 - Gold Price",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4xXzRtZW1OMmdZVDZzdks2ZkxSZEtfVllNblRQck53TnM3V0NTcjdZajQwTkszN3VWeGhiRWlfVEFPU1hZMDE0WXlYa3daSXhkVlFZUjUxRnNLaDh1Qmc?oc=5",
+    "time": "2026-12-17T03:51:44+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -156,9 +163,9 @@
     "event": false
    },
    {
-    "title": "Gold Price on 16 December 2026 - Gold Price",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4xXzRtZW1OMmdZVDZzdks2ZkxSZEtfVllNblRQck53TnM3V0NTcjdZajQwTkszN3VWeGhiRWlfVEFPU1hZMDE0WXlYa3daSXhkVlFZUjUxRnNLaDh1Qmc?oc=5",
-    "time": "2026-12-17T03:51:44+00:00",
+    "title": "Gold Has Pulled Back From Its 2026 Highs. Is Now a Good Time to Add It to Your IRA? - Fortune",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1DUjJkNW5DWDdmcjZQeVFBUThkaXl5T1o1UWF3Z293RXZ2REU0WUltdzd6M0tXOXh2cTduc0tMUmc3dk4wbTRRQTN4aVM1WFpYQnRfVVVwelFranZrTkEtWDNXdGIwUk1xZ0hjdEIxMHdsREhwdHc?oc=5",
+    "time": "2026-12-15T21:07:00+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -174,13 +181,6 @@
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQazZaOWNJQzYzVFg2M3U1b1p1RkRIRXV5WWVwY1luR1BxbDV2SlpPNUN0Ujl1Z1R5WFFkd2NFaUljYWV0NExXeUJSd3dFSUlybjhjUXR5Z0Q1c083eGtMQnpXQ3I1UGNYYkcwX3NubllNMW5fOXV2YXpSeFktUGhhWTBydWNIaUVHRmpaS042dC1fdEpNaUlacEliTmIxZy1VaWFz?oc=5",
     "time": "2026-12-17T10:22:50+00:00",
     "sentiment": "bear",
-    "event": false
-   },
-   {
-    "title": "Gold Has Pulled Back From Its 2026 Highs. Is Now a Good Time to Add It to Your IRA? - Fortune",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1DUjJkNW5DWDdmcjZQeVFBUThkaXl5T1o1UWF3Z293RXZ2REU0WUltdzd6M0tXOXh2cTduc0tMUmc3dk4wbTRRQTN4aVM1WFpYQnRfVVVwelFranZrTkEtWDNXdGIwUk1xZ0hjdEIxMHdsREhwdHc?oc=5",
-    "time": "2026-12-15T21:07:00+00:00",
-    "sentiment": "neu",
     "event": false
    }
   ]
@@ -209,7 +209,6 @@
   }
  ],
  "series": [
-  3786.3,
   3770.0,
   3776.9,
   3801.9,
@@ -358,6 +357,7 @@
   3697.5,
   3697.2,
   3696.6,
-  3697.0
+  3697.0,
+  3708.2
  ]
 }
