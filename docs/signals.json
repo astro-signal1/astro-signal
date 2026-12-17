@@ -67,10 +67,10 @@
   "edge": true,
   "optimized": "2026-12-13T01:44:20.771139+00:00"
  },
- "updated": "2026-12-17T01:53:43.252566+00:00",
+ "updated": "2026-12-17T02:47:51.659570+00:00",
  "demo": false,
  "symbol": "GC=F",
- "price": 3675.2,
+ "price": 3691.4,
  "status": "active",
  "session": {
   "filter": true,
@@ -156,9 +156,9 @@
     "event": false
    },
    {
-    "title": "Gold Rate Today in India, 17 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
-    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oS1doakpSUWg2blRCZGtNeWp5UXFadUo5cVZtTzd5bzBsdHNnUHlsTG9KVEN5UGVMaENmNVNDSGxrVmVLaHgtYWRPeEE?oc=5",
-    "time": "2026-12-16T23:55:34+00:00",
+    "title": "Commodity Corner: Oil extends gains on supply concerns; gold price steadies - TradingView",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSk1jd1BEVzJSbFR4eVU0VUNMSzVieXJST2hmX3hzdHhBaTc4emUzUWY1cVp4eHJqeHBRNnNDR1dLTG9rTWJZSGhvZlRPZXJPWm9mSmdwcklWTnd3S2V6YW5BSTBqcXZOWDZvazdjQVE0TEFvc2lBeFVsbkRhMUlSTzEzQm5CSUhhdWg0akJDQTJNX1FhQk9jcHpZaGRab0ZIM2hScFZaRE9iRFRnX2Z0QThwdjNLclN3cjMyZzRyanotWFU1RTFkdzJ4Z3BwTnpERFE?oc=5",
+    "time": "2026-12-17T02:03:00+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -170,16 +170,16 @@
     "event": false
    },
    {
-    "title": "Real Gold Gains Attention as Bitcoin Wobbles - \uc870\uc120\uc77c\ubcf4",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMjIxOUFKVVhQWW9CSTA5eDE5WnU3YVVaRTFibjhGSUtrTkVWT1lWU1NvSi1BNm5iTUdWOVN6ZmV1dE5FLTlmTjFaa0NUNnhvWGNvX01jbnNDTlh3cWlhSzdfOVJZOE1tblJJN1V4ZHBIWk1ZcUFpQXpnMVEySTFlU3VadmtXWFFzOFlMQmNB?oc=5",
-    "time": "2026-12-17T00:46:05+00:00",
+    "title": "Gold Rate Today in India, 17 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oS1doakpSUWg2blRCZGtNeWp5UXFadUo5cVZtTzd5bzBsdHNnUHlsTG9KVEN5UGVMaENmNVNDSGxrVmVLaHgtYWRPeEE?oc=5",
+    "time": "2026-12-16T23:55:34+00:00",
     "sentiment": "neu",
     "event": false
    },
    {
-    "title": "Gold and Silver Fall as US Fed Risks 2027 'Policy Mistake' Raising Rates - BullionVault",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeElabGhvUldaaHR0TDhLOVlPel92dnhRX1JkSFowQ0JwdzJDRVNXbWN2ZnJURWNfTVM1aHlnbk1Fb3hqZWNwXzNnWW1nYmZ2Nm5QeTNWMF9JZGNPQ3ZnYXZhaE1udnZDUUZDN0haRTNKNEF6WDVyTEVFcWV0N0hxbUY1VXlpeFh0Wkg0clZDejNuVzBRbTNmMHNvdm4?oc=5",
-    "time": "2026-12-16T15:23:04+00:00",
+    "title": "Real Gold Regains Attention as Bitcoin Falters - \uc870\uc120\uc77c\ubcf4",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMjIxOUFKVVhQWW9CSTA5eDE5WnU3YVVaRTFibjhGSUtrTkVWT1lWU1NvSi1BNm5iTUdWOVN6ZmV1dE5FLTlmTjFaa0NUNnhvWGNvX01jbnNDTlh3cWlhSzdfOVJZOE1tblJJN1V4ZHBIWk1ZcUFpQXpnMVEySTFlU3VadmtXWFFzOFlMQmNB?oc=5",
+    "time": "2026-12-17T00:47:23+00:00",
     "sentiment": "neu",
     "event": false
    }
@@ -196,7 +196,7 @@
    "t": "50 average has sloped the same way for 20 candles"
   },
   {
-   "ok": true,
+   "ok": false,
    "t": "Momentum agrees without being stretched"
   },
   {
@@ -209,7 +209,6 @@
   }
  ],
  "series": [
-  3796.9,
   3793.6,
   3811.5,
   3799.7,
@@ -358,6 +357,7 @@
   3677.9,
   3676.5,
   3679.1,
-  3675.2
+  3675.2,
+  3691.4
  ]
 }
