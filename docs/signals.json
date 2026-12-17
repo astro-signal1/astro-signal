@@ -67,14 +67,14 @@
   "edge": true,
   "optimized": "2026-12-13T01:44:20.771139+00:00"
  },
- "updated": "2026-12-17T09:49:42.489790+00:00",
+ "updated": "2026-12-17T10:44:27.995384+00:00",
  "demo": false,
  "symbol": "GC=F",
- "price": 3697.5,
+ "price": 3697.2,
  "status": "active",
  "session": {
   "filter": true,
-  "now": "Cambodia",
+  "now": null,
   "windows": {
    "Cambodia": [
     "Asia/Phnom_Penh",
@@ -156,16 +156,16 @@
     "event": false
    },
    {
-    "title": "Gold Price Analysis Today | Forex Gold Analysis | XAU/USD Analysis - December 17, 2026 - Mitrade",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbVoydUhYZ1dWUlRUSEJEdlRVWl9zb0M5TldrRjQ4Sm1IWldRSGxtLVpNektldzRqd3JyV1pfM1N1QjVlZlVYaEE0Q1pHTHlMOWhMM05lUFkxdXBXR1B6a29oMkhBTlgwSk55cFdhUXZuQ2k3V1dhWDZERDFVVmdsZlJuWlBKNHhfMFFKalR5eXBkQ1E?oc=5",
-    "time": "2026-12-17T04:00:48+00:00",
+    "title": "Gold Rate Today in India, 17 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oS1doakpSUWg2blRCZGtNeWp5UXFadUo5cVZtTzd5bzBsdHNnUHlsTG9KVEN5UGVMaENmNVNDSGxrVmVLaHgtYWRPeEE?oc=5",
+    "time": "2026-12-17T08:57:02+00:00",
     "sentiment": "neu",
     "event": false
    },
    {
-    "title": "Gold Rate Today in India, 17 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
-    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oS1doakpSUWg2blRCZGtNeWp5UXFadUo5cVZtTzd5bzBsdHNnUHlsTG9KVEN5UGVMaENmNVNDSGxrVmVLaHgtYWRPeEE?oc=5",
-    "time": "2026-12-17T05:59:01+00:00",
+    "title": "Gold Price Analysis Today | Forex Gold Analysis | XAU/USD Analysis - December 17, 2026 - Mitrade",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbVoydUhYZ1dWUlRUSEJEdlRVWl9zb0M5TldrRjQ4Sm1IWldRSGxtLVpNektldzRqd3JyV1pfM1N1QjVlZlVYaEE0Q1pHTHlMOWhMM05lUFkxdXBXR1B6a29oMkhBTlgwSk55cFdhUXZuQ2k3V1dhWDZERDFVVmdsZlJuWlBKNHhfMFFKalR5eXBkQ1E?oc=5",
+    "time": "2026-12-17T04:00:48+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -209,7 +209,6 @@
   }
  ],
  "series": [
-  3786.4,
   3783.6,
   3775.4,
   3786.3,
@@ -358,6 +357,7 @@
   3695.8,
   3697.8,
   3699.5,
-  3697.5
+  3697.5,
+  3697.2
  ]
 }
