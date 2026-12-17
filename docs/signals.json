@@ -67,10 +67,10 @@
   "edge": true,
   "optimized": "2026-12-13T01:44:20.771139+00:00"
  },
- "updated": "2026-12-17T08:52:37.894960+00:00",
+ "updated": "2026-12-17T09:49:42.489790+00:00",
  "demo": false,
  "symbol": "GC=F",
- "price": 3699.5,
+ "price": 3697.5,
  "status": "active",
  "session": {
   "filter": true,
@@ -100,9 +100,16 @@
   "event_risk": false,
   "items": [
    {
-    "title": "Gold rebounds from two-week low as markets assess Fed rate outlook - Reuters",
+    "title": "Gold gains as dollar softens; Fed rate concerns linger - Reuters",
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbGVXb0VYbm9NejRFdkpmZ3BJN0pIU2JOcmtISS1xZVQtRkdMUmtBU2QzTWQtbjRHS3J3U25tNTc5Yk1yNXF4SVE3c1BzMjNVck9jTjBzTTE2LWJQYVA4RU9hbXZxMzE4YnlqYW9pS2FaUWJ5X3p6dUFQV1VFbkNEYmRMMGx3cjlUZ09xTUZzSUlfS3RKMmFNQWlvT080bmRBLWRzS1RZNVFuUQ?oc=5",
-    "time": "2026-12-17T06:40:50+00:00",
+    "time": "2026-12-17T09:20:16+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Gold price in India: Rates on December 17 - FXStreet",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaWw3ZVE5NkxhM3NoemNfTmRjV2FONkppc1FKd2RzbWg1aXpwdlVBZG1wRnZSUU4xWEgya3ktSDZrTDh5N3ZvREN0SW90d2REZmVLRGtxNDJ6RHBENlF2TUF2LUZQWlFXTnJFQWREQTR2aU4tQUdXOXI0czM3RnR5d2JKajBJSjZTTXhrRUd5cWt4dUdXLVBjNnJqemE4ZURwRHRxT2ZB?oc=5",
+    "time": "2026-12-17T04:35:11+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -121,9 +128,16 @@
     "event": false
    },
    {
-    "title": "Gold price in India: Rates on December 17 - FXStreet",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaWw3ZVE5NkxhM3NoemNfTmRjV2FONkppc1FKd2RzbWg1aXpwdlVBZG1wRnZSUU4xWEgya3ktSDZrTDh5N3ZvREN0SW90d2REZmVLRGtxNDJ6RHBENlF2TUF2LUZQWlFXTnJFQWREQTR2aU4tQUdXOXI0czM3RnR5d2JKajBJSjZTTXhrRUd5cWt4dUdXLVBjNnJqemE4ZURwRHRxT2ZB?oc=5",
-    "time": "2026-12-17T04:35:11+00:00",
+    "title": "India gold market update: Price dip draws buyers | Post by Kavita Chacko | Insights - World Gold Council",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObGNkMDM1Mm9sa005NU5mUS1MUDVWbXJvZzNRSXdYVWJlTnBPTzljZjJXQ2FuNUNoZWNyNkNEcTc2NnFjNWp6enN3Q1RaZEFUcDNlT2h4S18zd2pMai1uZGJDYlhZOFlzd2ZybDE1M3pQbkxmTm1Sd0hMbnB1ZzVRMmJBOUpkTVlSX0s0ZXg4WnFMZlE5Ump4dDJJVQ?oc=5",
+    "time": "2026-12-17T08:53:33+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Gold rebounds from two-week low as markets assess Fed rate outlook - CNBC",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeFJzN21lZzdiMzk5NExSWVRnMm11OS1vVUM2c2hXZUtjcDV3VER3c3pjWlYtZzE1d2FLWkhGRERlX2s2ejJieDZFcEtQTklsUDlVZGhYcmJORnlDc3lxVU16OHJqRHF0V0ZheVUtVXhYekh2RGozSWJLZ0lJcjFGY3Nn0gGHAUFVX3lxTFBYWUFXbUdJaXlyV3p6WWtvM0xvRkthR3c3a1JEMnVsZXVXN3plbnRqQjlLcmZkbDdIUi0tVzBkeDlqbFJVNTRJTWRFYkhfeE1NZVVYeFA3TVBDV0lCQnhSTVhhTDM5MnN5cGRJb0M5LUdIcDJjRUFZdDdscDIwTFpJUEMtcDVRRQ?oc=5",
+    "time": "2026-12-17T05:21:31+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -156,20 +170,6 @@
     "event": false
    },
    {
-    "title": "On Aug. 15, 1971, Gold's Official Price Was $35 an Ounce. A 22-Year-Old Ray Dalio Was on the Stock Exchange Floor the Next Morning. Gold Has Since Risen More Than 100 Times - 24/7 Wall St.",
-    "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPejRxX3J3Nzc5T1pOYWgxUmd2MzB6QVZsamVfU1ljZjZuUkF1NWh0b0JxNHFxZUtTVVVNeXdwSWZCZEpZOUpLQVZXeVFKTHBwa094eEFCUU1WdlBxWWZ1MWN2dnprVHd3b0tRYUoteXNsRFZsLTFkeV8zRDZxUFIxNkZkaHVfU19rajFZLWVUY3dUOG5CWkVaa0VBcFJDVnhhWmJMRFl4M1pLRnQtQzFBcS1IMS1rZEFaM3dsc3pQMUNXaExMQ0J0ejFWSjE0VVJ6OWQ2X2NadlR1TEFzOTRTbGFVbG9KTm1HUUZVRnBxalZzeHMtN2p3MHZWM082LWpLdncxRFlLVlJwNEhYWS13WHhmSzdqcmppWExnVE5EdG9SX1VXbkVyN2I1eDBPY1VvbDlUZWxZZHpwMHRC?oc=5",
-    "time": "2026-12-17T00:08:00+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Gold price today, Wednesday, December 16, 2026: Will gold prices have their worst year since 2013? - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQcjFZSnZ0cTBYTDl2aGVmbjJZNHpJVDd6SkdPYlBhODFxdnc2c1pyOThWMnMzWjNGWEIzNHkxV0VrR1VLVXJ4T1IzcFBnX25PNTRTTkpMM3dzVzZBaUF2Y3V3TmZ6T0d0QmtKRXJvcWUxcGlhXzdjd210X3F4Qkxkd2NYYjl5bGVyNUJPbmxuRU90MDAxbTlmNXprZjdJUkhTWEZ0NGtNS1JZLVh0LTF2RzhhSVYtSDE4OU9kUmFSYjV1cXVfMG15UjF2RllwRzlzVVFGekJBbk1OdEZ3QzlUUzBnQndDZmZrZENtYjZjX3dpNDZRNjZGeUdoN2VvZw?oc=5",
-    "time": "2026-12-16T12:22:31+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
     "title": "Gold Has Pulled Back From Its 2026 Highs. Is Now a Good Time to Add It to Your IRA? - Fortune",
     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1DUjJkNW5DWDdmcjZQeVFBUThkaXl5T1o1UWF3Z293RXZ2REU0WUltdzd6M0tXOXh2cTduc0tMUmc3dk4wbTRRQTN4aVM1WFpYQnRfVVVwelFranZrTkEtWDNXdGIwUk1xZ0hjdEIxMHdsREhwdHc?oc=5",
     "time": "2026-12-15T21:07:00+00:00",
@@ -177,9 +177,9 @@
     "event": false
    },
    {
-    "title": "Make It Make Sense: Gold Prices - CNN",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTGQ0WWs3aU1kRmtDX2QtRlN0UVZSNkNoOUVhWl9nWDQ4c3N1bEkyVXRFQWgtSVhPSXFaSzRNc0JQSGJiakF0Xzgtdlo1aGlSbndWQzZxaXRQbzZQUzl4aVAzc0x1UkV4X0tXdDg0UnJkQ3ZHZVhpZ2Nkd2Fubm5XQjNZLVVHelFpbGJoVk5fTlV2czc5R1JtRWpzYi00anZLTkRtUGNjYw?oc=5",
-    "time": "2026-12-16T16:28:00+00:00",
+    "title": "On Aug. 15, 1971, Gold's Official Price Was $35 an Ounce. A 22-Year-Old Ray Dalio Was on the Stock Exchange Floor the Next Morning. Gold Has Since Risen More Than 100 Times - 24/7 Wall St.",
+    "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPejRxX3J3Nzc5T1pOYWgxUmd2MzB6QVZsamVfU1ljZjZuUkF1NWh0b0JxNHFxZUtTVVVNeXdwSWZCZEpZOUpLQVZXeVFKTHBwa094eEFCUU1WdlBxWWZ1MWN2dnprVHd3b0tRYUoteXNsRFZsLTFkeV8zRDZxUFIxNkZkaHVfU19rajFZLWVUY3dUOG5CWkVaa0VBcFJDVnhhWmJMRFl4M1pLRnQtQzFBcS1IMS1rZEFaM3dsc3pQMUNXaExMQ0J0ejFWSjE0VVJ6OWQ2X2NadlR1TEFzOTRTbGFVbG9KTm1HUUZVRnBxalZzeHMtN2p3MHZWM082LWpLdncxRFlLVlJwNEhYWS13WHhmSzdqcmppWExnVE5EdG9SX1VXbkVyN2I1eDBPY1VvbDlUZWxZZHpwMHRC?oc=5",
+    "time": "2026-12-17T00:08:00+00:00",
     "sentiment": "neu",
     "event": false
    }
@@ -209,7 +209,6 @@
   }
  ],
  "series": [
-  3787.9,
   3786.4,
   3783.6,
   3775.4,
@@ -358,6 +357,7 @@
   3695.3,
   3695.8,
   3697.8,
-  3699.5
+  3699.5,
+  3697.5
  ]
 }
