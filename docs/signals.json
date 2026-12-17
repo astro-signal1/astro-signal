@@ -67,10 +67,10 @@
   "edge": true,
   "optimized": "2026-12-13T01:44:20.771139+00:00"
  },
- "updated": "2026-12-17T20:41:07.055241+00:00",
+ "updated": "2026-12-17T21:40:06.696472+00:00",
  "demo": false,
  "symbol": "GC=F",
- "price": 3733.7,
+ "price": 3724.7,
  "status": "active",
  "session": {
   "filter": true,
@@ -96,7 +96,7 @@
   "net_pips": 724
  },
  "news": {
-  "score": 0.0,
+  "score": 0.08,
   "event_risk": false,
   "items": [
    {
@@ -130,7 +130,14 @@
    {
     "title": "Gold price rises from two-week low as dollar eases, Fed outlook caps gains - Mining.com",
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSnVqU0l0ZWV5YzNhZ3FIQTVVT0ZnTk1EVW9mX1pGSTdMX0prMldqNXAyWGVhRjFEdWZjbGxhLXpaNU9DMUo5SFl6VXU1Wi1JMUVobEJkbFllblZIV3B4UUFmVEUwV2QyOGJhTzd6UndpZmYxOVU3WXpraEZ1VW5PVXVSMmxyZXQwTXJzUXdsNWw5NmduTVhHRXNxdUlWVkcwb2pj?oc=5",
-    "time": "2026-12-17T17:41:16+00:00",
+    "time": "2026-12-17T17:44:45+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Gold gains as dollar softens; Fed rate concerns linger - CNBC",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeFJzN21lZzdiMzk5NExSWVRnMm11OS1vVUM2c2hXZUtjcDV3VER3c3pjWlYtZzE1d2FLWkhGRERlX2s2ejJieDZFcEtQTklsUDlVZGhYcmJORnlDc3lxVU16OHJqRHF0V0ZheVUtVXhYekh2RGozSWJLZ0lJcjFGY3Nn0gGHAUFVX3lxTFBYWUFXbUdJaXlyV3p6WWtvM0xvRkthR3c3a1JEMnVsZXVXN3plbnRqQjlLcmZkbDdIUi0tVzBkeDlqbFJVNTRJTWRFYkhfeE1NZVVYeFA3TVBDV0lCQnhSTVhhTDM5MnN5cGRJb0M5LUdIcDJjRUFZdDdscDIwTFpJUEMtcDVRRQ?oc=5",
+    "time": "2026-12-17T05:21:31+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -156,16 +163,16 @@
     "event": false
    },
    {
-    "title": "GLD Charges 0.40%. IAU Holds Gold Bullion for 0.25% - 24/7 Wall St.",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNckRhOHZxMTFMNVVMTkFnQlNGN0M3SVJmc0JjV05Wb09VSUIxRFB5X3JUcXVEdks3NW9MRnpaREFHcUJxWWFzWERKZ09fRHl4NUpOaVY3YXJoRF9SVC12NF9Ld1p4cF9LLXFyNzROQ1hueEk2QnJhbi1BZGtCOEx6REJfMXhlQ1IxSDYxaFRjZnpkc0dYaF8yd0xINlU?oc=5",
-    "time": "2026-12-17T17:33:00+00:00",
+    "title": "iFOREX Launches Gold Market Experience as \"Gold Price\" Searches Almost Double Since 2024 - FinSMEs",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcnBubXdHWHRZdUdNMGVJS19hZWl0TnBXLUJzNUN2MzJ0bjVBZG5xX2hPUjBKUzctQTNVTzJYRi1EdTVPQ1Qyc3pYTWkwZmx6ZUs4WmJiTlRJQWNPNXZKaWxqVGtwMHFVcWxiWUpZVmdJZ2dfWUhOQy1waEpwRmdhcW5LS25QWnd5NGlOM01nNmxTdDUyYTZ1ODljNHNaMWZwQ2lMTHJuMERFREdZdzdUeUtuRTl4SFVPTF90OV91cnU?oc=5",
+    "time": "2026-12-17T21:32:28+00:00",
     "sentiment": "neu",
     "event": false
    },
    {
-    "title": "Gold gains as dollar softens; Fed rate concerns linger - CNBC",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeFJzN21lZzdiMzk5NExSWVRnMm11OS1vVUM2c2hXZUtjcDV3VER3c3pjWlYtZzE1d2FLWkhGRERlX2s2ejJieDZFcEtQTklsUDlVZGhYcmJORnlDc3lxVU16OHJqRHF0V0ZheVUtVXhYekh2RGozSWJLZ0lJcjFGY3Nn0gGHAUFVX3lxTFBYWUFXbUdJaXlyV3p6WWtvM0xvRkthR3c3a1JEMnVsZXVXN3plbnRqQjlLcmZkbDdIUi0tVzBkeDlqbFJVNTRJTWRFYkhfeE1NZVVYeFA3TVBDV0lCQnhSTVhhTDM5MnN5cGRJb0M5LUdIcDJjRUFZdDdscDIwTFpJUEMtcDVRRQ?oc=5",
-    "time": "2026-12-17T05:21:31+00:00",
+    "title": "GLD Charges 0.40%. IAU Holds Gold Bullion for 0.25% - 24/7 Wall St.",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNckRhOHZxMTFMNVVMTkFnQlNGN0M3SVJmc0JjV05Wb09VSUIxRFB5X3JUcXVEdks3NW9MRnpaREFHcUJxWWFzWERKZ09fRHl4NUpOaVY3YXJoRF9SVC12NF9Ld1p4cF9LLXFyNzROQ1hueEk2QnJhbi1BZGtCOEx6REJfMXhlQ1IxSDYxaFRjZnpkc0dYaF8yd0xINlU?oc=5",
+    "time": "2026-12-17T17:33:00+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -174,13 +181,6 @@
     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUkZSVXJQWUNFR0pFb1ZLQW1HMFBJa2ZtUWxhYzhOcGN0Wm94ejlrVXpKdWhGOWVmeTY2ZkpPbmF5dUEtWGpmRzViZmJvVHl3YmJDb1hnZ2hacGJNdWhQZVdsREc2Q3kyTnVXRkNXTlVVekplTlY4MThPZnBKWkc4dVhmRW83UENvVklpekthNmdobGc2bmJOcmJPS193ZUxIR2hRWVpldXI4UUlpTGRqMXNia2o?oc=5",
     "time": "2026-12-16T13:19:20+00:00",
     "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Gold dips to two-week low as dollar, yields rise; Fed hike concerns loom - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNU2ppajdSUU5uUWVjcVFwNUp4M0p6XzEzQU9QRmFkSzlfajZxY3dNOWg4Rmxlbzl4YXNsZlZaT2RLTkRLLVFIaEt0OGR3LWRxVTRTS0U5TVdTenZPdF9oZ1d5VHhFS0pOWk15S08yMEdGd3NCMHo3NGhFUlFYak9veVdkSQ?oc=5",
-    "time": "2026-12-16T19:54:35+00:00",
-    "sentiment": "bear",
     "event": false
    }
   ]
@@ -196,7 +196,7 @@
    "t": "50 average has sloped the same way for 20 candles"
   },
   {
-   "ok": false,
+   "ok": true,
    "t": "Momentum agrees without being stretched"
   },
   {
@@ -209,7 +209,6 @@
   }
  ],
  "series": [
-  3800.3,
   3806.7,
   3805.5,
   3802.1,
@@ -358,6 +357,7 @@
   3699.5,
   3727.8,
   3728.7,
-  3733.7
+  3733.7,
+  3724.7
  ]
 }
