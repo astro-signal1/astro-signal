@@ -67,10 +67,10 @@
   "edge": true,
   "optimized": "2026-12-13T01:44:20.771139+00:00"
  },
- "updated": "2026-12-17T05:45:08.011876+00:00",
+ "updated": "2026-12-17T06:57:06.186490+00:00",
  "demo": false,
  "symbol": "GC=F",
- "price": 3690.5,
+ "price": 3695.8,
  "status": "active",
  "session": {
   "filter": true,
@@ -96,21 +96,14 @@
   "net_pips": 724
  },
  "news": {
-  "score": -0.17,
+  "score": -0.08,
   "event_risk": false,
   "items": [
    {
-    "title": "Gold dips to two-week low as dollar, yields rise; Fed hike concerns loom - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNU2ppajdSUU5uUWVjcVFwNUp4M0p6XzEzQU9QRmFkSzlfajZxY3dNOWg4Rmxlbzl4YXNsZlZaT2RLTkRLLVFIaEt0OGR3LWRxVTRTS0U5TVdTenZPdF9oZ1d5VHhFS0pOWk15S08yMEdGd3NCMHo3NGhFUlFYak9veVdkSQ?oc=5",
-    "time": "2026-12-16T19:54:35+00:00",
-    "sentiment": "bear",
-    "event": false
-   },
-   {
-    "title": "Gold Price Today: Gold Falls 1.94% on December 16, 2026 - USA Today",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORzU2QTdqY1VfaVpGWjlhVk5ZSHFFRnNTZUhsTVF5LXZpaHNCbkk0QzhVc2dUa0kyc0xrTVdYWUFlZW93bWJIX0xSY3d2cmFvVnQwcVBBcVlNSmVobVNkRHRwd3ItS0hzRUJIaEFaRjhDX01kTkk3RVJoNVUtQjFldHExNmotbGNZUE5rOXFvUkpCZHNSZi05clJPdHNXdG9mdVY4?oc=5",
-    "time": "2026-12-16T17:10:00+00:00",
-    "sentiment": "bear",
+    "title": "Gold rebounds from two-week low as markets assess Fed rate outlook - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbGVXb0VYbm9NejRFdkpmZ3BJN0pIU2JOcmtISS1xZVQtRkdMUmtBU2QzTWQtbjRHS3J3U25tNTc5Yk1yNXF4SVE3c1BzMjNVck9jTjBzTTE2LWJQYVA4RU9hbXZxMzE4YnlqYW9pS2FaUWJ5X3p6dUFQV1VFbkNEYmRMMGx3cjlUZ09xTUZzSUlfS3RKMmFNQWlvT080bmRBLWRzS1RZNVFuUQ?oc=5",
+    "time": "2026-12-17T06:40:50+00:00",
+    "sentiment": "neu",
     "event": false
    },
    {
@@ -118,6 +111,13 @@
     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOd3lJcTR5c19ObGZXOEY5eTltSklXa0o5ZWh5OEYwMUhQbmx5dDhsN0RRMUNqNU5HZ0FIZTNZd090UnJTS2lPSVY1ckpFWllCZkdQR2lXdWFuT09DYVE4RXdMSnlQMXJwM3hrRmgwY1NzZ3VsTzJtUXZmUzROa25aYTBpbnRuYUViSFVLQXZmV0VPNVp2MWRkNm1LeThTbTdydUNaaHFFaF9RaHRhYmJtTTV5QXF6d0tw?oc=5",
     "time": "2026-12-16T13:33:37+00:00",
     "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Gold Price Today: Gold Falls 1.94% on December 16, 2026 - USA Today",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORzU2QTdqY1VfaVpGWjlhVk5ZSHFFRnNTZUhsTVF5LXZpaHNCbkk0QzhVc2dUa0kyc0xrTVdYWUFlZW93bWJIX0xSY3d2cmFvVnQwcVBBcVlNSmVobVNkRHRwd3ItS0hzRUJIaEFaRjhDX01kTkk3RVJoNVUtQjFldHExNmotbGNZUE5rOXFvUkpCZHNSZi05clJPdHNXdG9mdVY4?oc=5",
+    "time": "2026-12-16T17:10:00+00:00",
+    "sentiment": "bear",
     "event": false
    },
    {
@@ -142,6 +142,13 @@
     "event": false
    },
    {
+    "title": "The euro is built on hot air \u2014 here's the proof - GoldBroker",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBtb25JSll3WGFtR1JkWEdSNEwzSnBxdjZ1T3VhMGpJR1kwZWdrUnF0cTZUYk1KRHBtVS1MaEt1b2NSbWZsak1ZX1FPcE9xMDF6VnFMTnkyR2lZQjVhMkE3UmNOMA?oc=5",
+    "time": "2026-12-17T06:00:58+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
     "title": "Gold Price Analysis Today | Forex Gold Analysis | XAU/USD Analysis - December 17, 2026 - Mitrade",
     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbVoydUhYZ1dWUlRUSEJEdlRVWl9zb0M5TldrRjQ4Sm1IWldRSGxtLVpNektldzRqd3JyV1pfM1N1QjVlZlVYaEE0Q1pHTHlMOWhMM05lUFkxdXBXR1B6a29oMkhBTlgwSk55cFdhUXZuQ2k3V1dhWDZERDFVVmdsZlJuWlBKNHhfMFFKalR5eXBkQ1E?oc=5",
     "time": "2026-12-17T04:00:48+00:00",
@@ -156,13 +163,6 @@
     "event": false
    },
    {
-    "title": "Make It Make Sense: Gold Prices - CNN",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTGQ0WWs3aU1kRmtDX2QtRlN0UVZSNkNoOUVhWl9nWDQ4c3N1bEkyVXRFQWgtSVhPSXFaSzRNc0JQSGJiakF0Xzgtdlo1aGlSbndWQzZxaXRQbzZQUzl4aVAzc0x1UkV4X0tXdDg0UnJkQ3ZHZVhpZ2Nkd2Fubm5XQjNZLVVHelFpbGJoVk5fTlV2czc5R1JtRWpzYi00anZLTkRtUGNjYw?oc=5",
-    "time": "2026-12-16T16:28:00+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
     "title": "On Aug. 15, 1971, Gold's Official Price Was $35 an Ounce. A 22-Year-Old Ray Dalio Was on the Stock Exchange Floor the Next Morning. Gold Has Since Risen More Than 100 Times - 24/7 Wall St.",
     "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPejRxX3J3Nzc5T1pOYWgxUmd2MzB6QVZsamVfU1ljZjZuUkF1NWh0b0JxNHFxZUtTVVVNeXdwSWZCZEpZOUpLQVZXeVFKTHBwa094eEFCUU1WdlBxWWZ1MWN2dnprVHd3b0tRYUoteXNsRFZsLTFkeV8zRDZxUFIxNkZkaHVfU19rajFZLWVUY3dUOG5CWkVaa0VBcFJDVnhhWmJMRFl4M1pLRnQtQzFBcS1IMS1rZEFaM3dsc3pQMUNXaExMQ0J0ejFWSjE0VVJ6OWQ2X2NadlR1TEFzOTRTbGFVbG9KTm1HUUZVRnBxalZzeHMtN2p3MHZWM082LWpLdncxRFlLVlJwNEhYWS13WHhmSzdqcmppWExnVE5EdG9SX1VXbkVyN2I1eDBPY1VvbDlUZWxZZHpwMHRC?oc=5",
     "time": "2026-12-17T00:08:00+00:00",
@@ -170,16 +170,16 @@
     "event": false
    },
    {
-    "title": "Gold Edges Higher on Dip-Buying After Falling on Dollar Strength - Bloomberg.com",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdzZzR0tpS0JSSkk0cmpDR3Qwc0lFS09IWENhS2FNLUxvVzhiRXo2WDhvdU9sRVZQbjNXZ2lTYTlXRnNsenBxWTIxTm5rMFNYcFRVbjA2eFVjdmsxRzdrdDVnb3VUX0ZaMUQ4SGtYQ0lsNThZT3JDeS13bWxOZElSbFIwNnBhRmRJdUowbzkzcV8xS0hod2hiS0NHWmVwdklUMk9IQ21yVy1JR29ZYkZza3JSNUlBUQ?oc=5",
-    "time": "2026-12-17T00:27:00+00:00",
+    "title": "Make It Make Sense: Gold Prices - CNN",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTGQ0WWs3aU1kRmtDX2QtRlN0UVZSNkNoOUVhWl9nWDQ4c3N1bEkyVXRFQWgtSVhPSXFaSzRNc0JQSGJiakF0Xzgtdlo1aGlSbndWQzZxaXRQbzZQUzl4aVAzc0x1UkV4X0tXdDg0UnJkQ3ZHZVhpZ2Nkd2Fubm5XQjNZLVVHelFpbGJoVk5fTlV2czc5R1JtRWpzYi00anZLTkRtUGNjYw?oc=5",
+    "time": "2026-12-16T16:28:00+00:00",
     "sentiment": "neu",
     "event": false
    },
    {
-    "title": "Current price of gold as of December 16, 2026 - Fortune",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9JNG5SYk9SYjBPbG9zNkZNNm1CU3ctVTJOcmsya09McmtIZHcyYlMtTVkxaV9HVGJlc2w4T1k1ZjUwY1VBUW43dklzOURyNkFfQVd1VTNxVU9aNXpjZC1EWi1mMV9SNFBub0lwS2ZB?oc=5",
-    "time": "2026-12-16T14:04:00+00:00",
+    "title": "Gold Has Pulled Back From Its 2026 Highs. Is Now a Good Time to Add It to Your IRA? - Fortune",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1DUjJkNW5DWDdmcjZQeVFBUThkaXl5T1o1UWF3Z293RXZ2REU0WUltdzd6M0tXOXh2cTduc0tMUmc3dk4wbTRRQTN4aVM1WFpYQnRfVVVwelFranZrTkEtWDNXdGIwUk1xZ0hjdEIxMHdsREhwdHc?oc=5",
+    "time": "2026-12-15T21:07:00+00:00",
     "sentiment": "neu",
     "event": false
    }
@@ -209,18 +209,15 @@
   }
  ],
  "series": [
-  3793.6,
-  3811.5,
-  3799.7,
   3794.0,
   3793.0,
   3792.2,
   3787.9,
-  3786.4,
+  3786.8,
   3783.6,
   3775.4,
   3786.3,
-  3770.0,
+  3769.6,
   3776.9,
   3801.9,
   3806.1,
@@ -232,17 +229,17 @@
   3805.5,
   3802.1,
   3801.4,
-  3804.0,
-  3817.7,
+  3803.9,
+  3817.6,
   3823.1,
   3811.3,
   3805.6,
-  3810.2,
+  3810.7,
   3815.4,
-  3876.2,
+  3876.7,
   3858.8,
   3847.3,
-  3840.2,
+  3840.0,
   3784.5,
   3804.5,
   3801.1,
@@ -255,12 +252,12 @@
   3801.3,
   3804.4,
   3799.8,
-  3806.1,
+  3806.2,
   3788.8,
   3758.2,
-  3758.7,
+  3758.2,
   3744.8,
-  3736.1,
+  3736.2,
   3721.3,
   3714.9,
   3705.4,
@@ -282,9 +279,9 @@
   3710.6,
   3715.7,
   3743.0,
-  3742.2,
+  3741.8,
   3749.0,
-  3743.7,
+  3743.9,
   3742.9,
   3743.7,
   3760.0,
@@ -296,14 +293,14 @@
   3729.4,
   3731.4,
   3722.5,
-  3714.4,
+  3714.6,
   3711.1,
   3701.7,
   3712.5,
   3732.1,
   3730.0,
   3705.1,
-  3692.9,
+  3692.4,
   3684.3,
   3685.0,
   3689.4,
@@ -318,7 +315,7 @@
   3724.9,
   3717.6,
   3717.8,
-  3729.0,
+  3729.2,
   3721.0,
   3725.8,
   3722.4,
@@ -335,7 +332,7 @@
   3724.9,
   3715.5,
   3721.9,
-  3708.0,
+  3708.2,
   3708.6,
   3710.9,
   3709.2,
@@ -347,17 +344,20 @@
   3669.7,
   3676.5,
   3678.9,
-  3661.3,
+  3660.9,
   3665.5,
   3637.6,
   3644.3,
   3641.7,
   3654.0,
   3666.2,
-  3677.8,
+  3677.9,
   3676.5,
   3679.1,
   3675.2,
-  3690.5
+  3691.4,
+  3693.9,
+  3694.7,
+  3695.8
  ]
 }
