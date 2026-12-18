@@ -102,14 +102,14 @@
   "edge": true,
   "optimized": "2026-12-13T01:44:20.771139+00:00"
  },
- "updated": "2026-12-18T09:48:15.974304+00:00",
+ "updated": "2026-12-18T10:44:43.039643+00:00",
  "demo": false,
  "symbol": "GC=F",
- "price": 3683.4,
+ "price": 3670.3,
  "status": "active",
  "session": {
   "filter": true,
-  "now": "Cambodia",
+  "now": null,
   "windows": {
    "Cambodia": [
     "Asia/Phnom_Penh",
@@ -131,14 +131,14 @@
   "net_pips": 724
  },
  "news": {
-  "score": 0.0,
+  "score": -0.08,
   "event_risk": false,
   "items": [
    {
-    "title": "Gold set for second weekly fall as Fed rate concerns loom - Reuters",
+    "title": "Gold heads for second weekly fall on hawkish Fed signals, dollar strength - Reuters",
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeUh4SGdqRjJuanZJczF1eUVYcllTbmRRdk9qREZDeTJOSWoxNWM2QlV1aHFpMHY4S2FaYmtnR2l3MEFxNWFiSnFPWElDdFJob29YWFlyQmZOZnhiOG9BOVRjVGNnX2g2ZktybnVZZ0NqaFpEaE1OcUUtWVdZeWhHaDc4R1JPTmdGeXlRNzlPYi1odzh6UlQwZ3k0cEpUazUwTTRR?oc=5",
-    "time": "2026-12-18T06:43:07+00:00",
-    "sentiment": "neu",
+    "time": "2026-12-18T09:52:31+00:00",
+    "sentiment": "bear",
     "event": false
    },
    {
@@ -205,16 +205,16 @@
     "event": false
    },
    {
-    "title": "Current price of gold as of December 17, 2026 - Fortune",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1hWDFPQnJNN1lEM2E3OFpyZ0U3akZ1eVJYMUhYREVKb3JWeFRZWnU2WW01Nk1wUFlvTHJLRHJqQzIyZ2xtU0FjOE53aUhiTnBOT2dyQ0VodC1pR2EyWDl6cXFDUHNZX0s2V0ZFMlJB?oc=5",
-    "time": "2026-12-17T13:58:00+00:00",
+    "title": "Gold Heads for Second Weekly Decline as Inflation and Fed Signals Weigh - PrimeXBT",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZGFVVjYydC1kYkRwVi03UEJFX2R5Y2N1d09tSElXSW4zXzRPTExwZHM0NXJrWGRyU0Y2cVJDTW0ydzhIdTZ3eHpvTFBuVnliN0ZLT3dsOHBjbWYzb0MycjJOLUR3ZjlNYlV1aGNWV25xSWZCZ1BnVUZfb3YxdXRTRnl4andZWU5NbndoQkl4LTVSRE9UVWJUUVpzUWEzNDg?oc=5",
+    "time": "2026-12-18T08:02:00+00:00",
     "sentiment": "neu",
     "event": false
    },
    {
-    "title": "Gold Heads for Second Weekly Decline as Inflation and Fed Signals Weigh - PrimeXBT",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZGFVVjYydC1kYkRwVi03UEJFX2R5Y2N1d09tSElXSW4zXzRPTExwZHM0NXJrWGRyU0Y2cVJDTW0ydzhIdTZ3eHpvTFBuVnliN0ZLT3dsOHBjbWYzb0MycjJOLUR3ZjlNYlV1aGNWV25xSWZCZ1BnVUZfb3YxdXRTRnl4andZWU5NbndoQkl4LTVSRE9UVWJUUVpzUWEzNDg?oc=5",
-    "time": "2026-12-18T08:02:00+00:00",
+    "title": "Current price of gold as of December 17, 2026 - Fortune",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1hWDFPQnJNN1lEM2E3OFpyZ0U3akZ1eVJYMUhYREVKb3JWeFRZWnU2WW01Nk1wUFlvTHJLRHJqQzIyZ2xtU0FjOE53aUhiTnBOT2dyQ0VodC1pR2EyWDl6cXFDUHNZX0s2V0ZFMlJB?oc=5",
+    "time": "2026-12-17T13:58:00+00:00",
     "sentiment": "neu",
     "event": false
    }
@@ -235,7 +235,7 @@
    "t": "Momentum agrees without being stretched"
   },
   {
-   "ok": true,
+   "ok": false,
    "t": "Price is near the 50 average, not chasing"
   },
   {
@@ -244,7 +244,6 @@
   }
  ],
  "series": [
-  3876.7,
   3858.8,
   3847.3,
   3840.0,
@@ -393,6 +392,7 @@
   3689.8,
   3690.1,
   3687.7,
-  3683.4
+  3683.4,
+  3670.3
  ]
 }
