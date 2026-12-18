@@ -102,10 +102,10 @@
   "edge": true,
   "optimized": "2026-12-13T01:44:20.771139+00:00"
  },
- "updated": "2026-12-18T14:47:51.447959+00:00",
+ "updated": "2026-12-18T15:39:47.395193+00:00",
  "demo": false,
  "symbol": "GC=F",
- "price": 3655.0,
+ "price": 3650.8,
  "status": "active",
  "session": {
   "filter": true,
@@ -131,7 +131,7 @@
   "net_pips": 724
  },
  "news": {
-  "score": -0.17,
+  "score": -0.25,
   "event_risk": false,
   "items": [
    {
@@ -146,6 +146,13 @@
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeUh4SGdqRjJuanZJczF1eUVYcllTbmRRdk9qREZDeTJOSWoxNWM2QlV1aHFpMHY4S2FaYmtnR2l3MEFxNWFiSnFPWElDdFJob29YWFlyQmZOZnhiOG9BOVRjVGNnX2g2ZktybnVZZ0NqaFpEaE1OcUUtWVdZeWhHaDc4R1JPTmdGeXlRNzlPYi1odzh6UlQwZ3k0cEpUazUwTTRR?oc=5",
     "time": "2026-12-18T12:45:25+00:00",
     "sentiment": "bear",
+    "event": false
+   },
+   {
+    "title": "Exclusive | Gold Is Headed for Its Weakest Year Since 2013. Here\u2019s What Could Turn It Around - WSJ",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQc2UzZzM2cWZPelB6WWlpZVlMOGhQMUZMZ0xfMmQ3Rks5cEhZSWRjanhaQ0VQY0VMYmR1WFhKd3ZYRTZEVndjd282dTc1Uk1QSjJEWUZCSVdCbnBWQ29rd0hvZVJOWDRISHpqRlR0Y09JNnFWVHU5NXJhZ1VYLWk3NHFncWtab01NNGJYakFvdFUwcGVSQnJWSUprbmFHOWUxalNXMEd4Z3FRUGdYZy1tMzhLcWMweEh5Vnd0bHNRXzlFQXVONGVKZExHX2NFUXJl?oc=5",
+    "time": "2026-12-18T14:31:12+00:00",
+    "sentiment": "neu",
     "event": false
    },
    {
@@ -170,6 +177,20 @@
     "event": false
    },
    {
+    "title": "Rate Rises, RBA Sales and 'Struggling' China See Gold Fall into Christmas Week - BullionVault",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdlo5NWkxR2pfTnNQbmdJNUNmd0ZfeWExVHVKTDRTdlJjeTdUdmVNdVdrYnl6ZDdvaVpSTEhZQTVhV2g0c2lwV0ZnaHJNU09lQXJId0RRQXlacnhTUk8ybFU4eEJCaVBmMVJ3TmVleHowS0xvN3g2el8zZDRsZW1kem9BY1Q4NHVMbksyWEc1UWJTS2xZMVE?oc=5",
+    "time": "2026-12-18T15:14:58+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Gold Price Today $3,656: Second Weekly Loss on Fed Hike Bets - FinanceFeeds",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZ0tpck5qUkktV1FhQnBjRFA5V1pRdEVnbUszSnlZZ19ZX0dDSExIdzNHZmpiRWpCQ0ROcTRfR0Q1LUdhallsV21oN000RGpfaHNLZ2JUaXRpckI1Q0pHaFhhaFdFLUVLVzlJb2VDNUZBdWdZV3I3TDJGUGE5MHd2ZEtFWGVDSWNTZFVYaHVqM2NtOERMV1JLeWV6Y0tqVlFza3RzQWJpaFBKTHc?oc=5",
+    "time": "2026-12-18T12:59:00+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
     "title": "Gold (XAUUSD) & Silver Price Forecast: Heraeus Sees a Floor, Can Gold Hold $3,651.63? - FXEmpire",
     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOT1N2OWdwekpDTlZXNERyUHRyNkRVSXFnZHpjeV9fMWlDMU1nN1FON1NCT1liTWIyc2RjWERzU3ViOU1CXzY3TklVTkJmQy1BbnBqS045X0pzeFZlenhwaTZaTDNoTGdvVEhUWVYyT05XNTU3S2RCaVd5WUd3OHhHWEFRXzQtMUluVUJOTDREOU5LLWF0dmlMb2ZIZUZsSjRzYnE0eks3a3RidmwwNlFLZTc4NkxlcDlFeHVWMXI1T1ptNnJ5THc?oc=5",
     "time": "2026-12-18T04:30:00+00:00",
@@ -184,37 +205,16 @@
     "event": false
    },
    {
-    "title": "Gold Price Today $3,656: Second Weekly Loss on Fed Hike Bets - FinanceFeeds",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZ0tpck5qUkktV1FhQnBjRFA5V1pRdEVnbUszSnlZZ19ZX0dDSExIdzNHZmpiRWpCQ0ROcTRfR0Q1LUdhallsV21oN000RGpfaHNLZ2JUaXRpckI1Q0pHaFhhaFdFLUVLVzlJb2VDNUZBdWdZV3I3TDJGUGE5MHd2ZEtFWGVDSWNTZFVYaHVqM2NtOERMV1JLeWV6Y0tqVlFza3RzQWJpaFBKTHc?oc=5",
-    "time": "2026-12-18T13:20:21+00:00",
-    "sentiment": "neu",
+    "title": "Gold price today: Will precious metal prices fall further as US dollar strengthens and Fed rate hike fears - The Economic Times",
+    "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOeWMwMXFRWldWSWROc1N1WVY1a2lCQ1BNX0plVEtSMTd4TVpYSEJCSkdtaTNzR0hKdFBRN042WlVPcDhBMkFxalQ2ay1EUjNPZDd5MzROR2N1YjR4Y2gtNG04dXpVbmVvbXdMOFRCenhNc0ktWnVQT0tkWmNjb1BqelRQUVVPdlhwUFNOaFdEME9Ncm1tYU96YTVBcm9hb2xLRlFHMEhJNXpMWWRacllVWGR0OXIwV1lWWVR2WnVKbFZqOHFJYXhiZkZfamxPZU0yZ1phYjMtblZ0MlEwMmlRWl93ZktvX2dfeUp6UUkwZU1URHV2OWdRendnWXN4M2xHLXdyYy0zYjFPdUhK0gGSAkFVX3lxTE1Ud3Q1OTNIR3NtY0JRYnlBdldXLU9DOXpMc2k2SThiT0xxMGREeUlrLW54Y3E0Q0dwcWZrTm5ubm1kZ202UUFXeVc2OVBqNVNRejlnQzFOOGlVT2JhZHcyVzBlZFlDQUNNRF9oUkFNQkVzYno0RFFySmd1ZUFjU19SVDdzTEU2aDdBNGxoMkh6bTdpalIwTld5bC1RR01fcTVndGRFd0xDWlZONjJaaE1uTzNKNlphQTYxT210OGF4Y194NEhnN2RYaDBiZnJ6dG5tX28xUUo3NVo1NEY4ZF9kNnFqZndqMi1NYXl2c3RLdHFOT2ZrSmliTUd5Q2x3Z2QxSEZPck9xMXpZVXY3UHhpUVE?oc=5",
+    "time": "2026-12-18T14:52:12+00:00",
+    "sentiment": "bear",
     "event": false
    },
    {
     "title": "Gold price rises from two-week low as dollar eases, Fed outlook caps gains - Mining.com",
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSnVqU0l0ZWV5YzNhZ3FIQTVVT0ZnTk1EVW9mX1pGSTdMX0prMldqNXAyWGVhRjFEdWZjbGxhLXpaNU9DMUo5SFl6VXU1Wi1JMUVobEJkbFllblZIV3B4UUFmVEUwV2QyOGJhTzd6UndpZmYxOVU3WXpraEZ1VW5PVXVSMmxyZXQwTXJzUXdsNWw5NmduTVhHRXNxdUlWVkcwb2pj?oc=5",
     "time": "2026-12-18T02:30:38+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Gold price in India: Rates on December 18 - FXStreet",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeks4cFRhaXZLRXVVeUhUaHR0MFdFdmFqWkpvdEJaeUZ6Mnh4ZVgzMWxrUjdHZmtZb1AzR3VmSmx2UDM5LUZpQ01FV3AxWUdyaG1YQmRqS0l1cHpaOG1ldFZ1VlYzM0FabU5jN0l4bi00ZXdaczcwRk1ZaXZhYUY3YVBwT05DdlBFN19wS0w1bGJ3RkVCWWU4YXg3bkhid09NRDRxc2F3?oc=5",
-    "time": "2026-12-18T04:39:22+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Gold Rate Today in India, 18 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
-    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oS1doakpSUWg2blRCZGtNeWp5UXFadUo5cVZtTzd5bzBsdHNnUHlsTG9KVEN5UGVMaENmNVNDSGxrVmVLaHgtYWRPeEE?oc=5",
-    "time": "2026-12-18T12:13:20+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Gold Price Today on December 17, 2026 - USA Today",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdEk2UktTYVJKU1pBMzh4RnM1SlA4NkhmcFJSUFBJc3hkNzN1NmFvMlpOQWE4cGNiOFREQkJ5UHNma3FIb2Zpcmh4VUdoMUkyNFdEcXZVbmdSaDdPdUtabEpxZXp4VXhSdEVfU3p2UV9IZFp4U0QtV0N1aWZhcFg0SW1MWlJoSGNicDZWSVU0VXU5aVhLQ19HSzhFMlNlakZDUGJR?oc=5",
-    "time": "2026-12-17T19:09:00+00:00",
     "sentiment": "neu",
     "event": false
    }
@@ -244,7 +244,6 @@
   }
  ],
  "series": [
-  3804.5,
   3801.1,
   3818.8,
   3804.1,
@@ -393,6 +392,7 @@
   3671.5,
   3666.1,
   3673.6,
-  3655.0
+  3655.0,
+  3650.8
  ]
 }
