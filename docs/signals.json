@@ -67,10 +67,10 @@
   "edge": true,
   "optimized": "2026-12-13T01:44:20.771139+00:00"
  },
- "updated": "2026-12-18T04:49:31.160797+00:00",
+ "updated": "2026-12-18T05:43:15.347943+00:00",
  "demo": false,
  "symbol": "GC=F",
- "price": 3695.8,
+ "price": 3692.0,
  "status": "active",
  "session": {
   "filter": true,
@@ -100,6 +100,13 @@
   "event_risk": false,
   "items": [
    {
+    "title": "Gold rises from two-week low as dollar eases, Fed outlook caps gains - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbGVXb0VYbm9NejRFdkpmZ3BJN0pIU2JOcmtISS1xZVQtRkdMUmtBU2QzTWQtbjRHS3J3U25tNTc5Yk1yNXF4SVE3c1BzMjNVck9jTjBzTTE2LWJQYVA4RU9hbXZxMzE4YnlqYW9pS2FaUWJ5X3p6dUFQV1VFbkNEYmRMMGx3cjlUZ09xTUZzSUlfS3RKMmFNQWlvT080bmRBLWRzS1RZNVFuUQ?oc=5",
+    "time": "2026-12-17T19:08:37+00:00",
+    "sentiment": "bull",
+    "event": false
+   },
+   {
     "title": "Gold Price Today on December 17, 2026 - USA Today",
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdEk2UktTYVJKU1pBMzh4RnM1SlA4NkhmcFJSUFBJc3hkNzN1NmFvMlpOQWE4cGNiOFREQkJ5UHNma3FIb2Zpcmh4VUdoMUkyNFdEcXZVbmdSaDdPdUtabEpxZXp4VXhSdEVfU3p2UV9IZFp4U0QtV0N1aWZhcFg0SW1MWlJoSGNicDZWSVU0VXU5aVhLQ19HSzhFMlNlakZDUGJR?oc=5",
     "time": "2026-12-17T19:09:00+00:00",
@@ -107,9 +114,16 @@
     "event": false
    },
    {
-    "title": "Gold set for second weekly fall as Fed rate concerns loom - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeUh4SGdqRjJuanZJczF1eUVYcllTbmRRdk9qREZDeTJOSWoxNWM2QlV1aHFpMHY4S2FaYmtnR2l3MEFxNWFiSnFPWElDdFJob29YWFlyQmZOZnhiOG9BOVRjVGNnX2g2ZktybnVZZ0NqaFpEaE1OcUUtWVdZeWhHaDc4R1JPTmdGeXlRNzlPYi1odzh6UlQwZ3k0cEpUazUwTTRR?oc=5",
-    "time": "2026-12-18T03:06:00+00:00",
+    "title": "Gold set for second weekly fall as Fed rate concerns loom - CNBC",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcmQ4TndaVWd1YWVmdDR4M0RpNWhuUmlxQ2ZlZG1iNGc0YkgySmViWXNGbVdxT0hHRmhkWGZNaFVLMnZvd3JaU3dKT1ZFWGdxS2tEakd2Nm9kX2VrUzBlbFRBelBTdlUtdlRibF8xaURNeDFOa04xcEtiUE5tTnpVUE5R0gGHAUFVX3lxTFBzWHR0X3lJcHFQTmI5MUZrRFJHQm51MVJKcF9kN3hvbWJSSjBXNHJkYVl5U3I1aEJ0Rno3a2IxSmFoQ2xieU8zOTBKcTZENUE2RWhRLXZQSjNHUjNHMk1oMzcyVEc2eUhndkV0TllrX1hsaGQxSU53NU10Nl9KcDdxVWM0aHFiSQ?oc=5",
+    "time": "2026-12-18T03:26:00+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Gold price in India: Rates on December 18 - FXStreet",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeks4cFRhaXZLRXVVeUhUaHR0MFdFdmFqWkpvdEJaeUZ6Mnh4ZVgzMWxrUjdHZmtZb1AzR3VmSmx2UDM5LUZpQ01FV3AxWUdyaG1YQmRqS0l1cHpaOG1ldFZ1VlYzM0FabU5jN0l4bi00ZXdaczcwRk1ZaXZhYUY3YVBwT05DdlBFN19wS0w1bGJ3RkVCWWU4YXg3bkhid09NRDRxc2F3?oc=5",
+    "time": "2026-12-18T04:39:22+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -124,6 +138,13 @@
     "title": "Current price of gold as of December 17, 2026 - Fortune",
     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1hWDFPQnJNN1lEM2E3OFpyZ0U3akZ1eVJYMUhYREVKb3JWeFRZWnU2WW01Nk1wUFlvTHJLRHJqQzIyZ2xtU0FjOE53aUhiTnBOT2dyQ0VodC1pR2EyWDl6cXFDUHNZX0s2V0ZFMlJB?oc=5",
     "time": "2026-12-17T13:58:00+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Gold and Silver Price Forecast: Rebound Fades as Fed Hike Bets Persist - FXEmpire",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOOWFldzBmMnRlZ2lRVVp4WkJ4cmhqWWRCXzZ1SzAwZlpqNU1DNUlHclNrcGpKbTVrSTVwVTY3NFRSZWV2dERDcG51WXMxSGNMS0RiUER1WGQtUW90Mk9tSElqY19vTUtFcGRIOWF4MXR2UTNMQUFGUWJUMlZWVWYyTmpCWHQ4NU1VV2pvVHpvUjZmaC1USnFPTTR5VWt2aXBJcjF6ZWdTUE5hY2VWZndfMmkzQlU2NTAtSXFaMg?oc=5",
+    "time": "2026-12-18T04:56:52+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -149,37 +170,16 @@
     "event": false
    },
    {
+    "title": "Gold Rate Today in India, 18 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oS1doakpSUWg2blRCZGtNeWp5UXFadUo5cVZtTzd5bzBsdHNnUHlsTG9KVEN5UGVMaENmNVNDSGxrVmVLaHgtYWRPeEE?oc=5",
+    "time": "2026-12-18T03:10:48+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
     "title": "Gold Price Forecast: Can Gold Reclaim $4,000 Before the End of 2026? - CryptoRank",
     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeXA4Mm5YR3lsX2dkX0Z3SkRhWmNjOFNQUE80aWZCTUFIZVRfdkQyVnJiNGR1SkVqcVNVZlgyeHhVNE85MWttczNxMThWVDJWbktvLWFlSURySFBfZkJvNnF6Z29DbDdZLXBjRG52dThVVVhaWXFvVm5FekxxZzJGMFdJZGhaLUR0WDFyaEpYUnA1TW0zeFMyTGVRVkRPalVLM0E4WHl3?oc=5",
     "time": "2026-12-18T00:57:42+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Dollar's Big DXY Rebound Cuts Gold's 15% Annual Loss in Half for UK, Euro Investors - BullionVault",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZDJmZWwxY191ZUhKanJ0T204S3FHMmYzaXdWYW1RZ1AxS2J2UWxuZVlCdTJCbnJic0NoVV8tTVFUMDVJTlQxRTMzTXFiWGthWmFpeE5ZdkJPdDdfTWZOMVdMV1hOTlVnUDBTNDJOQ0pFMDZvZ25ERWtZQkFtVHJKYWpQelNZcGg3V084OEUyUV9ZWF9MZkQ5Sm5Ldw?oc=5",
-    "time": "2026-12-17T16:26:41+00:00",
-    "sentiment": "bull",
-    "event": false
-   },
-   {
-    "title": "Gold Rate Today in India, 18 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
-    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oS1doakpSUWg2blRCZGtNeWp5UXFadUo5cVZtTzd5bzBsdHNnUHlsTG9KVEN5UGVMaENmNVNDSGxrVmVLaHgtYWRPeEE?oc=5",
-    "time": "2026-12-18T00:08:53+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Gold (XAUUSD) & Silver Price Forecast: Heraeus Sees a Floor, Can Gold Hold $3,651.63? - FXEmpire",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOT1N2OWdwekpDTlZXNERyUHRyNkRVSXFnZHpjeV9fMWlDMU1nN1FON1NCT1liTWIyc2RjWERzU3ViOU1CXzY3TklVTkJmQy1BbnBqS045X0pzeFZlenhwaTZaTDNoTGdvVEhUWVYyT05XNTU3S2RCaVd5WUd3OHhHWEFRXzQtMUluVUJOTDREOU5LLWF0dmlMb2ZIZUZsSjRzYnE0eks3a3RidmwwNlFLZTc4NkxlcDlFeHVWMXI1T1ptNnJ5THc?oc=5",
-    "time": "2026-12-18T04:30:00+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Old jewelry may hold cash value with gold near $4,000 an ounce - Cleveland 19 News",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQjdrMzJTZTJUdy1vOGJQMFAxaDhIbV9kSnY1TDVvUzFnNkp3UENSUWd1Y1V0NVdnVHQ3Sk9YRm5SSzNINEtpcXdzMGxSUF9nZ3hhSGt5eWl1dTJfdkxjTmJzcHZUS2tncW1yUi1VQ01WTnotZDBjWVJCQ09Xa0NPYWdCY3Bsd25pZUhvT1BwNFpzakdOUGdWX0JjUXU0bGRubHfSAbYBQVVfeXFMTUw1aVptVlgzSjJvaUxrdndqZktYTnRSM0VsUU5jTkZlU0dWU0stMFpQUWJCMV9VTUNjUnNtdUVmNDdTZldmNWhoOVFRdE5oYkxNQUJNdFBNYjBUcENWVEh3bDNoQWdOTlZfTHFuUVIxenM5OTVxbmRNazdXYzl6TUV5WlFHaEF5UTFRc3Bib0l2dnRwZzFzd2IxRXpMS2JEeWs4UjZhcm4zU3RBbEM4Qk40SHRmUnc?oc=5",
-    "time": "2026-12-17T23:21:40+00:00",
     "sentiment": "neu",
     "event": false
    }
@@ -209,15 +209,14 @@
   }
  ],
  "series": [
-  3823.1,
   3811.3,
   3805.6,
-  3810.2,
+  3810.7,
   3815.4,
-  3876.2,
+  3876.7,
   3858.8,
   3847.3,
-  3840.2,
+  3840.0,
   3784.5,
   3804.5,
   3801.1,
@@ -230,12 +229,12 @@
   3801.3,
   3804.4,
   3799.8,
-  3806.1,
+  3806.2,
   3788.8,
   3758.2,
-  3758.7,
+  3758.2,
   3744.8,
-  3736.1,
+  3736.2,
   3721.3,
   3714.9,
   3705.4,
@@ -257,9 +256,9 @@
   3710.6,
   3715.7,
   3743.0,
-  3742.2,
+  3741.8,
   3749.0,
-  3743.7,
+  3743.9,
   3742.9,
   3743.7,
   3760.0,
@@ -271,14 +270,14 @@
   3729.4,
   3731.4,
   3722.5,
-  3714.4,
+  3714.6,
   3711.1,
   3701.7,
   3712.5,
   3732.1,
   3730.0,
   3705.1,
-  3692.9,
+  3692.4,
   3684.3,
   3685.0,
   3689.4,
@@ -293,7 +292,7 @@
   3724.9,
   3717.6,
   3717.8,
-  3729.0,
+  3729.2,
   3721.0,
   3725.8,
   3722.4,
@@ -310,7 +309,7 @@
   3724.9,
   3715.5,
   3721.9,
-  3708.0,
+  3708.2,
   3708.6,
   3710.9,
   3709.2,
@@ -322,14 +321,14 @@
   3669.7,
   3676.5,
   3678.9,
-  3661.3,
+  3660.9,
   3665.5,
   3637.6,
   3644.3,
   3641.7,
   3654.0,
   3666.2,
-  3677.8,
+  3677.9,
   3676.5,
   3679.1,
   3675.2,
@@ -338,8 +337,8 @@
   3698.1,
   3695.3,
   3695.8,
-  3697.8,
-  3699.5,
+  3697.9,
+  3699.6,
   3697.5,
   3697.2,
   3696.6,
@@ -348,7 +347,7 @@
   3695.2,
   3686.9,
   3690.5,
-  3699.5,
+  3699.4,
   3727.8,
   3728.7,
   3733.7,
@@ -358,6 +357,7 @@
   3719.4,
   3723.3,
   3698.0,
-  3695.8
+  3696.0,
+  3692.0
  ]
 }
