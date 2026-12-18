@@ -102,10 +102,10 @@
   "edge": true,
   "optimized": "2026-12-13T01:44:20.771139+00:00"
  },
- "updated": "2026-12-18T19:45:02.824110+00:00",
+ "updated": "2026-12-18T20:37:29.158302+00:00",
  "demo": false,
  "symbol": "GC=F",
- "price": 3672.9,
+ "price": 3671.9,
  "status": "active",
  "session": {
   "filter": true,
@@ -131,9 +131,94 @@
   "net_pips": 724
  },
  "news": {
-  "score": 0.0,
+  "score": -0.08,
   "event_risk": false,
-  "items": []
+  "items": [
+   {
+    "title": "Current price of gold as of December 18, 2026 - Fortune",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ndDh5VlRlZjR5SEM4OVB3NnlJcXRNNC1OT3laZHZoTy1MWThDVjNncmVhTEliTWpZTnRMVFRZblNKenBpV3dYRzR4LTg1N05YNUtVVHl5RmZ0QUJTMFNnTG5xWjBvSmNTU1dRTjdB?oc=5",
+    "time": "2026-12-18T14:19:00+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Gold set for second weekly fall as hawkish Fed keeps investors wary - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeUh4SGdqRjJuanZJczF1eUVYcllTbmRRdk9qREZDeTJOSWoxNWM2QlV1aHFpMHY4S2FaYmtnR2l3MEFxNWFiSnFPWElDdFJob29YWFlyQmZOZnhiOG9BOVRjVGNnX2g2ZktybnVZZ0NqaFpEaE1OcUUtWVdZeWhHaDc4R1JPTmdGeXlRNzlPYi1odzh6UlQwZ3k0cEpUazUwTTRR?oc=5",
+    "time": "2026-12-18T19:21:40+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Gold Price Today on December 18, 2026 - USA Today",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYm5sbi15Y1VhT3ppZmlXaVFaMkx1WnhRS1lmWEoycV9sZGdtQVE2bWRnZkFzNUcyLWF2N19DWTJrQjliWXJFTkJmRHU0dGNhQ3NyQndBRkVFSHNRcXJTREZwZm5TNWJyRHliN3R0ZTVscWczTUNhT2ZVZXhydnBHOGUxLVpNeE5JVHQxVHMzQnp2T3NKcVlFWWM2dF9yVmFobm1v?oc=5",
+    "time": "2026-12-18T17:09:00+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Gold price slides to session low $3,630/oz after final Consumer Sentiment rises to 56.4, inflation expectations drop - Kitco",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNd0NLZTlrSFNkWWd0TS1CaFpIQmR5NkpZekVCekNfQnBSTkRKdXpNOGdqY0Z1T2ZKUkMxVnZDNHVVT0JPVHgyenBDMWNpaGx1dmtVOGFzNzktYXdTWUVuLUlmQ0Mwc3NpMFNpQjctYjZIRzlaQ0w3UXRLRzRidHFheHhQcHdka1RSOHA4OUhhZUM3NlIxMmJjT2dFYm8td0YzNTJJUUlka3AtS3BxZHhhbUNIbHVPZkhYNnhn?oc=5",
+    "time": "2026-12-18T15:00:44+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Gold price today, Friday, December 18, 2026: Gold prices fall in early trading after Fed's Hammack believes more rate hikes are needed in '27 - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQckx1SExuckdNSnUwOE1qdXRjZ0hUdVdvRk5YVG55dlJqT2ljbFoxcnEwN3VvTlBMUHVkU0tQTzRTd1lCbXJVd0hUSmtGR3RWbXk5MDV0WFBMakh4bkxCbE44ZnBMSlBMXzBRMDVHd0JXVGhqakdBbDh6enF3X0UyQ0VEaHlNTDM1T3d6bEdHMVlzQURVZlZNS0lDa2xTamxqSmVmbGFyWkh5UGZOSFJBQzJqUzlzT0NabmE1bUpucmVzT09yNDNkazlGclRNY09ONzFTX3NyQ1RpYmcwLTU0UlZXLVZTVkxrQnZ6WkRZbjlUcTJldTBGOWstYzBESHI5eDQ0NHJPYlBtV2I1dFlUdTNQaXVabGxLU2xSbEtvdXZlUGNBSjNzUlZybmtxek00UEQ5NnJn?oc=5",
+    "time": "2026-12-18T12:15:24+00:00",
+    "sentiment": "bear",
+    "event": false
+   },
+   {
+    "title": "Gold Price Forecast \u2013 Prices Must Turn Higher Next Week - FXEmpire",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMHV4ZEFlT0pyeUxfWG9ERmVvRVY5SjVpalNTLWNTRG5DODFwYVdfS3RiMTVqOGtMWDFRb1EwVUxvSUdTcnVPTUxWOFpFN0txWFd6V1A0UXpLbW5YeWdtWlJmVTdLa242elRZNnV3V1I5a2RtWC1uc3E0cG42VGkxZEdXVmo3bjBSQzU5cmNNU0NtS3VsaVh0RkJnbDd0ZGt6QV9QRHVZUQ?oc=5",
+    "time": "2026-12-18T15:59:57+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Rate Rises, RBA Sales and 'Struggling' China See Gold Fall into Christmas Week - BullionVault",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdlo5NWkxR2pfTnNQbmdJNUNmd0ZfeWExVHVKTDRTdlJjeTdUdmVNdVdrYnl6ZDdvaVpSTEhZQTVhV2g0c2lwV0ZnaHJNU09lQXJId0RRQXlacnhTUk8ybFU4eEJCaVBmMVJ3TmVleHowS0xvN3g2el8zZDRsZW1kem9BY1Q4NHVMbksyWEc1UWJTS2xZMVE?oc=5",
+    "time": "2026-12-18T15:14:58+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Gold Price Today $3,656: Second Weekly Loss on Fed Hike Bets - FinanceFeeds",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZ0tpck5qUkktV1FhQnBjRFA5V1pRdEVnbUszSnlZZ19ZX0dDSExIdzNHZmpiRWpCQ0ROcTRfR0Q1LUdhallsV21oN000RGpfaHNLZ2JUaXRpckI1Q0pHaFhhaFdFLUVLVzlJb2VDNUZBdWdZV3I3TDJGUGE5MHd2ZEtFWGVDSWNTZFVYaHVqM2NtOERMV1JLeWV6Y0tqVlFza3RzQWJpaFBKTHc?oc=5",
+    "time": "2026-12-18T12:59:00+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "The price of gold today, Dec. 18, 2026 \u2014 and the best places to buy - CNBC",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBtUWlPS0NmbW9XTW44Z1oyZ3RoWGVZeU4yRTZmblVha1pfNDZQRUE0QmtOQWh5Z2RLcVhVMGRLcXhhSEZCZXNWNGdjTkZzVENxeTNzMlVkV3F5WkN1a1pnZVhqcEhPa3JMMkdSajItdnV3QdIBd0FVX3lxTFA5RVk5VE8teGtLa19ybzNuZjVkLWh1c204V0szX29BWDVrWDZwQ1laMUNkMXg0S2JuVFU0UjdxNVpaY2piZFliVnhqeGwyVXgtSUZUZGxHSTBpSkRyUjlCVjlZamdkTjBiS293YlF3QkhGbC0wSEM4?oc=5",
+    "time": "2026-12-18T16:46:55+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Asia gold demand muted as price volatility, seasonal lull weigh on buying - Mining.com",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQ2lUWXd2bzZKeG0tVXdzT05oU3gzY3JlZldBNkxPNlpEV0g4NlZhN083NVk3T3RKSDFRMDJpV05JMFZDazB5X3M0TTliU1BMX3R5NmJTQ0s3RXY0WHFMbEtQenF2N3JCRHBtQ2JPcE9fOXBldVNWRU85RmRUc2dvWGtDNkQ5YWR5ZC1hSUZ1bzF0dmpmMU5PSHFkZUhyb0cxVUE?oc=5",
+    "time": "2026-12-18T16:05:19+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Gold Rate Today in India, 18 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oS1doakpSUWg2blRCZGtNeWp5UXFadUo5cVZtTzd5bzBsdHNnUHlsTG9KVEN5UGVMaENmNVNDSGxrVmVLaHgtYWRPeEE?oc=5",
+    "time": "2026-12-18T15:12:12+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Gold (XAUUSD) & Silver Price Forecast: Heraeus Sees a Floor, Can Gold Hold $3,651.63? - FXEmpire",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOT1N2OWdwekpDTlZXNERyUHRyNkRVSXFnZHpjeV9fMWlDMU1nN1FON1NCT1liTWIyc2RjWERzU3ViOU1CXzY3TklVTkJmQy1BbnBqS045X0pzeFZlenhwaTZaTDNoTGdvVEhUWVYyT05XNTU3S2RCaVd5WUd3OHhHWEFRXzQtMUluVUJOTDREOU5LLWF0dmlMb2ZIZUZsSjRzYnE0eks3a3RidmwwNlFLZTc4NkxlcDlFeHVWMXI1T1ptNnJ5THc?oc=5",
+    "time": "2026-12-18T04:30:00+00:00",
+    "sentiment": "neu",
+    "event": false
+   }
+  ]
  },
  "lean": "SELL",
  "checks_now": [
@@ -159,7 +244,6 @@
   }
  ],
  "series": [
-  3788.5,
   3793.1,
   3783.4,
   3801.3,
@@ -308,6 +392,7 @@
   3655.6,
   3665.4,
   3672.9,
-  3672.9
+  3672.9,
+  3671.9
  ]
 }
