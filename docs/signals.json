@@ -102,10 +102,10 @@
   "edge": true,
   "optimized": "2026-12-13T01:44:20.771139+00:00"
  },
- "updated": "2026-12-18T11:40:42.027287+00:00",
+ "updated": "2026-12-18T12:52:51.365528+00:00",
  "demo": false,
  "symbol": "GC=F",
- "price": 3671.5,
+ "price": 3666.1,
  "status": "active",
  "session": {
   "filter": true,
@@ -131,13 +131,27 @@
   "net_pips": 724
  },
  "news": {
-  "score": 0.0,
+  "score": -0.08,
   "event_risk": false,
   "items": [
+   {
+    "title": "Gold Price Today | Price of Gold Per Ounce | 24 Hour Spot Chart - Kitco",
+    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBnU2dTNUduLWh4WmxVQy1ndS1jN01abVlCeTNTMnFMbFdmS1d6TnFCekxTZVlXNGtKdnNRN3plT00yZm5LQmh6Rg?oc=5",
+    "time": "2026-12-18T09:45:26+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
    {
     "title": "Gold heads for second straight weekly fall on hawkish Fed signals, dollar strength - Reuters",
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeUh4SGdqRjJuanZJczF1eUVYcllTbmRRdk9qREZDeTJOSWoxNWM2QlV1aHFpMHY4S2FaYmtnR2l3MEFxNWFiSnFPWElDdFJob29YWFlyQmZOZnhiOG9BOVRjVGNnX2g2ZktybnVZZ0NqaFpEaE1OcUUtWVdZeWhHaDc4R1JPTmdGeXlRNzlPYi1odzh6UlQwZ3k0cEpUazUwTTRR?oc=5",
     "time": "2026-12-18T11:20:58+00:00",
+    "sentiment": "bear",
+    "event": false
+   },
+   {
+    "title": "Gold price today, Friday, December 18, 2026: Gold prices fall in early trading after Fed's Hammack believes more rate hikes are needed in '27 - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQckx1SExuckdNSnUwOE1qdXRjZ0hUdVdvRk5YVG55dlJqT2ljbFoxcnEwN3VvTlBMUHVkU0tQTzRTd1lCbXJVd0hUSmtGR3RWbXk5MDV0WFBMakh4bkxCbE44ZnBMSlBMXzBRMDVHd0JXVGhqakdBbDh6enF3X0UyQ0VEaHlNTDM1T3d6bEdHMVlzQURVZlZNS0lDa2xTamxqSmVmbGFyWkh5UGZOSFJBQzJqUzlzT0NabmE1bUpucmVzT09yNDNkazlGclRNY09ONzFTX3NyQ1RpYmcwLTU0UlZXLVZTVkxrQnZ6WkRZbjlUcTJldTBGOWstYzBESHI5eDQ0NHJPYlBtV2I1dFlUdTNQaXVabGxLU2xSbEtvdXZlUGNBSjNzUlZybmtxek00UEQ5NnJn?oc=5",
+    "time": "2026-12-18T12:15:24+00:00",
     "sentiment": "bear",
     "event": false
    },
@@ -170,23 +184,9 @@
     "event": false
    },
    {
-    "title": "Gold could reach $5,000/oz in 2027, silver could reclaim $75/oz, but PGMs will remain under pressure \u2013 Heraeus - Kitco",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYkVJMjF1YTVoeUN0VkRRdUlMYkhjWXlEYXpndEd6NHgyZFQtNzUxSVJsRTdfem1qV1laSTZZTGJxc19xdEowdFY5VjJENVdMdTZkSU9BbEFTMUk4Qm1oNFh5bmRNUzl3dEZ5S1RzenY2UUhYSl9SRG5oSlBtdmJSZTFCRGZTMVRWNm02d21DaUFvS19HUUNaTFBBNFU4NU1tbTM0MHVsY0k0V0d0ekFqbWM3WnVvamQz?oc=5",
-    "time": "2026-12-17T19:32:14+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
     "title": "Gold price in India: Rates on December 18 - FXStreet",
     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeks4cFRhaXZLRXVVeUhUaHR0MFdFdmFqWkpvdEJaeUZ6Mnh4ZVgzMWxrUjdHZmtZb1AzR3VmSmx2UDM5LUZpQ01FV3AxWUdyaG1YQmRqS0l1cHpaOG1ldFZ1VlYzM0FabU5jN0l4bi00ZXdaczcwRk1ZaXZhYUY3YVBwT05DdlBFN19wS0w1bGJ3RkVCWWU4YXg3bkhid09NRDRxc2F3?oc=5",
     "time": "2026-12-18T04:39:22+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Gold Prices Head for Second Weekly Decline as Expectations of Further Federal Reserve Rate Increases Strengthen - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdXdPVWFSS0NqUkZPWm9lLTJEZENnTXU0SlNzcU91OE42NVZwRmxuZ0NYVUdBeXhlWUF4UVNsZkdDOS1vVUp4aFdPWG5Nd0Q5YnpNb3lKLUo3d0pFb0Z4RndIQmVDUElZNlRudjVkblY1LU5UUkQwM1RyRFZPOTU4czFNQ2V2QklvWHJmaUNDblNMbjRLbmI4Y0RMMEV3T3QzWHc?oc=5",
-    "time": "2026-12-18T10:03:10+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -205,17 +205,17 @@
     "event": false
    },
    {
-    "title": "Gold Heads for Second Weekly Decline as Inflation and Fed Signals Weigh - PrimeXBT",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZGFVVjYydC1kYkRwVi03UEJFX2R5Y2N1d09tSElXSW4zXzRPTExwZHM0NXJrWGRyU0Y2cVJDTW0ydzhIdTZ3eHpvTFBuVnliN0ZLT3dsOHBjbWYzb0MycjJOLUR3ZjlNYlV1aGNWV25xSWZCZ1BnVUZfb3YxdXRTRnl4andZWU5NbndoQkl4LTVSRE9UVWJUUVpzUWEzNDg?oc=5",
-    "time": "2026-12-18T08:02:00+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
     "title": "Gold rises from two-week low as dollar eases, Fed outlook caps gains - Reuters",
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbGVXb0VYbm9NejRFdkpmZ3BJN0pIU2JOcmtISS1xZVQtRkdMUmtBU2QzTWQtbjRHS3J3U25tNTc5Yk1yNXF4SVE3c1BzMjNVck9jTjBzTTE2LWJQYVA4RU9hbXZxMzE4YnlqYW9pS2FaUWJ5X3p6dUFQV1VFbkNEYmRMMGx3cjlUZ09xTUZzSUlfS3RKMmFNQWlvT080bmRBLWRzS1RZNVFuUQ?oc=5",
     "time": "2026-12-17T19:08:37+00:00",
     "sentiment": "bull",
+    "event": false
+   },
+   {
+    "title": "Gold Price Today on December 17, 2026 - USA Today",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdEk2UktTYVJKU1pBMzh4RnM1SlA4NkhmcFJSUFBJc3hkNzN1NmFvMlpOQWE4cGNiOFREQkJ5UHNma3FIb2Zpcmh4VUdoMUkyNFdEcXZVbmdSaDdPdUtabEpxZXp4VXhSdEVfU3p2UV9IZFp4U0QtV0N1aWZhcFg0SW1MWlJoSGNicDZWSVU0VXU5aVhLQ19HSzhFMlNlakZDUGJR?oc=5",
+    "time": "2026-12-17T19:09:00+00:00",
+    "sentiment": "neu",
     "event": false
    }
   ]
@@ -244,7 +244,6 @@
   }
  ],
  "series": [
-  3847.3,
   3840.0,
   3784.5,
   3804.5,
@@ -393,6 +392,7 @@
   3687.7,
   3683.4,
   3670.3,
-  3671.5
+  3671.5,
+  3666.1
  ]
 }
