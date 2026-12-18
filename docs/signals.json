@@ -39,7 +39,42 @@
    "result_pips": 724
   }
  ],
- "open": null,
+ "open": {
+  "id": "2026121808",
+  "side": "SELL",
+  "entry": 3683.4,
+  "sl": 3697.24,
+  "tp": 3641.89,
+  "sl_pips": 138,
+  "tp_pips": 415,
+  "score": 80,
+  "session": "Cambodia",
+  "news_score": 0.0,
+  "bar_time": "2026-12-18T08:00:00+00:00",
+  "why": [
+   {
+    "ok": true,
+    "t": "Trend agrees (50 average vs 100 average)"
+   },
+   {
+    "ok": false,
+    "t": "50 average has sloped the same way for 20 candles"
+   },
+   {
+    "ok": true,
+    "t": "Momentum agrees without being stretched"
+   },
+   {
+    "ok": true,
+    "t": "Price is near the 50 average, not chasing"
+   },
+   {
+    "ok": true,
+    "t": "Gold has moved enough lately to reach the target"
+   }
+  ],
+  "status": "open"
+ },
  "params": {
   "sl_atr": 1.0,
   "tp_atr": 3.0,
@@ -67,10 +102,10 @@
   "edge": true,
   "optimized": "2026-12-13T01:44:20.771139+00:00"
  },
- "updated": "2026-12-18T08:52:51.514114+00:00",
+ "updated": "2026-12-18T09:48:15.974304+00:00",
  "demo": false,
  "symbol": "GC=F",
- "price": 3687.7,
+ "price": 3683.4,
  "status": "active",
  "session": {
   "filter": true,
@@ -114,16 +149,16 @@
     "event": false
    },
    {
-    "title": "Gold Price Today on December 17, 2026 - USA Today",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdEk2UktTYVJKU1pBMzh4RnM1SlA4NkhmcFJSUFBJc3hkNzN1NmFvMlpOQWE4cGNiOFREQkJ5UHNma3FIb2Zpcmh4VUdoMUkyNFdEcXZVbmdSaDdPdUtabEpxZXp4VXhSdEVfU3p2UV9IZFp4U0QtV0N1aWZhcFg0SW1MWlJoSGNicDZWSVU0VXU5aVhLQ19HSzhFMlNlakZDUGJR?oc=5",
-    "time": "2026-12-17T19:09:00+00:00",
+    "title": "Gold (XAUUSD) & Silver Price Forecast: Heraeus Sees a Floor, Can Gold Hold $3,651.63? - FXEmpire",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOT1N2OWdwekpDTlZXNERyUHRyNkRVSXFnZHpjeV9fMWlDMU1nN1FON1NCT1liTWIyc2RjWERzU3ViOU1CXzY3TklVTkJmQy1BbnBqS045X0pzeFZlenhwaTZaTDNoTGdvVEhUWVYyT05XNTU3S2RCaVd5WUd3OHhHWEFRXzQtMUluVUJOTDREOU5LLWF0dmlMb2ZIZUZsSjRzYnE0eks3a3RidmwwNlFLZTc4NkxlcDlFeHVWMXI1T1ptNnJ5THc?oc=5",
+    "time": "2026-12-18T04:30:00+00:00",
     "sentiment": "neu",
     "event": false
    },
    {
-    "title": "Gold (XAUUSD) & Silver Price Forecast: Heraeus Sees a Floor, Can Gold Hold $3,651.63? - FXEmpire",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOT1N2OWdwekpDTlZXNERyUHRyNkRVSXFnZHpjeV9fMWlDMU1nN1FON1NCT1liTWIyc2RjWERzU3ViOU1CXzY3TklVTkJmQy1BbnBqS045X0pzeFZlenhwaTZaTDNoTGdvVEhUWVYyT05XNTU3S2RCaVd5WUd3OHhHWEFRXzQtMUluVUJOTDREOU5LLWF0dmlMb2ZIZUZsSjRzYnE0eks3a3RidmwwNlFLZTc4NkxlcDlFeHVWMXI1T1ptNnJ5THc?oc=5",
-    "time": "2026-12-18T04:30:00+00:00",
+    "title": "Gold Price Today on December 17, 2026 - USA Today",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdEk2UktTYVJKU1pBMzh4RnM1SlA4NkhmcFJSUFBJc3hkNzN1NmFvMlpOQWE4cGNiOFREQkJ5UHNma3FIb2Zpcmh4VUdoMUkyNFdEcXZVbmdSaDdPdUtabEpxZXp4VXhSdEVfU3p2UV9IZFp4U0QtV0N1aWZhcFg0SW1MWlJoSGNicDZWSVU0VXU5aVhLQ19HSzhFMlNlakZDUGJR?oc=5",
+    "time": "2026-12-17T19:09:00+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -177,26 +212,26 @@
     "event": false
    },
    {
-    "title": "What Would It Take for Gold to Retest Its Previous High? - GoldSilver",
-    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA4M1h3dmd1ZjZLanZsZGhvNUlwRFpoNUw0WkVlb3YtbkxyNmZ4aUVrbTJDMFdKVk5NU1JwQjRidTI1WGdZNFVUOTBJTmlNd2Q3U1JkS3VUU25GR0M2UGV5NnRYeFB4QzZMaW83VE42ZVgzZE9ZUlhjTVRHMA?oc=5",
-    "time": "2026-12-17T21:45:35+00:00",
+    "title": "Gold Heads for Second Weekly Decline as Inflation and Fed Signals Weigh - PrimeXBT",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZGFVVjYydC1kYkRwVi03UEJFX2R5Y2N1d09tSElXSW4zXzRPTExwZHM0NXJrWGRyU0Y2cVJDTW0ydzhIdTZ3eHpvTFBuVnliN0ZLT3dsOHBjbWYzb0MycjJOLUR3ZjlNYlV1aGNWV25xSWZCZ1BnVUZfb3YxdXRTRnl4andZWU5NbndoQkl4LTVSRE9UVWJUUVpzUWEzNDg?oc=5",
+    "time": "2026-12-18T08:02:00+00:00",
     "sentiment": "neu",
     "event": false
    }
   ]
  },
- "lean": "BUY",
+ "lean": "SELL",
  "checks_now": [
   {
-   "ok": false,
+   "ok": true,
    "t": "Trend agrees (50 average vs 100 average)"
   },
   {
-   "ok": true,
+   "ok": false,
    "t": "50 average has sloped the same way for 20 candles"
   },
   {
-   "ok": false,
+   "ok": true,
    "t": "Momentum agrees without being stretched"
   },
   {
@@ -209,7 +244,6 @@
   }
  ],
  "series": [
-  3815.4,
   3876.7,
   3858.8,
   3847.3,
@@ -355,9 +389,10 @@
   3723.3,
   3698.0,
   3696.0,
-  3692.0,
+  3690.8,
   3689.8,
   3690.1,
-  3687.7
+  3687.7,
+  3683.4
  ]
 }
