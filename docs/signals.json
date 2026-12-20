@@ -102,7 +102,7 @@
   "edge": true,
   "optimized": "2026-12-20T01:47:25.326919+00:00"
  },
- "updated": "2026-12-20T04:41:06.050330+00:00",
+ "updated": "2026-12-20T05:37:40.827394+00:00",
  "demo": false,
  "symbol": "GC=F",
  "price": 3677.9,
@@ -142,9 +142,23 @@
     "event": false
    },
    {
+    "title": "Gold Price on 19 December 2026 - Gold Price",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBVSkpsMk1CTlFxTnk3YXpIcWU1VVhlOVBrOG1MV0hxaVRVUjBaX0Z6XzVSYTlNSnR6UkVfR3dPd1dOREk4Uko1dVZTR3ppUVlzZUwzNE1vWFlEN1g3UlE?oc=5",
+    "time": "2026-12-20T03:43:42+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
     "title": "Current price of gold as of December 18, 2026 - Fortune",
     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ndDh5VlRlZjR5SEM4OVB3NnlJcXRNNC1OT3laZHZoTy1MWThDVjNncmVhTEliTWpZTnRMVFRZblNKenBpV3dYRzR4LTg1N05YNUtVVHl5RmZ0QUJTMFNnTG5xWjBvSmNTU1dRTjdB?oc=5",
     "time": "2026-12-18T14:19:00+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Gold Rate Today in India, 20 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oS1doakpSUWg2blRCZGtNeWp5UXFadUo5cVZtTzd5bzBsdHNnUHlsTG9KVEN5UGVMaENmNVNDSGxrVmVLaHgtYWRPeEE?oc=5",
+    "time": "2026-12-20T03:21:41+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -156,16 +170,9 @@
     "event": false
    },
    {
-    "title": "Gold Rate Today in India, 20 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
-    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oS1doakpSUWg2blRCZGtNeWp5UXFadUo5cVZtTzd5bzBsdHNnUHlsTG9KVEN5UGVMaENmNVNDSGxrVmVLaHgtYWRPeEE?oc=5",
-    "time": "2026-12-20T00:22:31+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
     "title": "Wall Street tips gold price comeback towards record highs - Mining.com.au",
     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBOQXBkVllJQmp3cTAwQTJXOUZ0aTFKYklFOU5veDlfeThkRGNvb0xlS2FFb28wamFwQWk5aVlPSk9nckhqUktJQjBWbXZ3VGh4cmJXVWxmUjRmZlpaT2xWVFVDTHozZkc0bllucHd2dWNIdUVBTWQ5LXZn?oc=5",
-    "time": "2026-12-20T01:18:45+00:00",
+    "time": "2026-12-20T01:22:08+00:00",
     "sentiment": "bull",
     "event": false
    },
@@ -198,13 +205,6 @@
     "event": false
    },
    {
-    "title": "Gold (XAU/USD) Price Forecast: Support Holds as Bullish Reversal Signals Emerge - FXEmpire",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNTJWNGZTWld1ZlZBZnY5X1h0dkktUV9aU1BRZTVtR0hJWFh0QmYzdXlwNDUzOGx5aGp6bG1JSUZBY1ItazdSQ2dGQ3JzQmlzY3BXRnhBQThsSlpOb0JfakVQb0ZDVHZkeDY3XzV2LVZJaldYa25tWDBReU04VjFRR195Nmg0cE5YUHptMmZoNDQwSjd1cFpfT3JsQm82Wng3d2dZWUUwOVRQbTNYYkRvX3JpZk9JcGNlUllxZXMwV0VWUUlHQ2c?oc=5",
-    "time": "2026-12-19T06:04:00+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
     "title": "My Outlook for Gold in 2027 - Robin J Brooks | Substack",
     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE45Wm1JQWFpR3BCdHR2cU83M0lvTE1LeWNzQ3BGelJOem1PZHNPMDMybXJIVVR2cEFxbU8wTl9haWxFUWZSV3NOYml2NEdkcEZGejN4UlNjZHJkdW5QNWtjZE42NklXdjRyVEFUNENGMzA?oc=5",
     "time": "2026-12-18T10:02:06+00:00",
@@ -212,9 +212,9 @@
     "event": false
    },
    {
-    "title": "U.S. Mint\u2019s $600 Gold Buffalo Holds Near $1,000 on eBay - CoinNews",
-    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMEFlNEdtbVhJRWp2cDdLZUhqdTJOdFg4YzRtV1ZKdmZiQzRXOEdJeGNPWWFtWS1CQXRFMmR1WG9UMkdnVWpfcXhMRURlTWFnMlcwRWprbEZmWU1sblpPUDlCYWowUjFhVkZNZl9EdUZ0cHRZY0VxdUJUNWRHYXV2TG40NzBDUQ?oc=5",
-    "time": "2026-12-19T19:03:10+00:00",
+    "title": "Gold (XAU/USD) Price Forecast: Support Holds as Bullish Reversal Signals Emerge - FXEmpire",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNTJWNGZTWld1ZlZBZnY5X1h0dkktUV9aU1BRZTVtR0hJWFh0QmYzdXlwNDUzOGx5aGp6bG1JSUZBY1ItazdSQ2dGQ3JzQmlzY3BXRnhBQThsSlpOb0JfakVQb0ZDVHZkeDY3XzV2LVZJaldYa25tWDBReU04VjFRR195Nmg0cE5YUHptMmZoNDQwSjd1cFpfT3JsQm82Wng3d2dZWUUwOVRQbTNYYkRvX3JpZk9JcGNlUllxZXMwV0VWUUlHQ2c?oc=5",
+    "time": "2026-12-19T06:04:00+00:00",
     "sentiment": "neu",
     "event": false
    }
