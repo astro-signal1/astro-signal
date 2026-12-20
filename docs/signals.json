@@ -102,7 +102,7 @@
   "edge": true,
   "optimized": "2026-12-20T01:47:25.326919+00:00"
  },
- "updated": "2026-12-20T07:51:04.017526+00:00",
+ "updated": "2026-12-20T08:44:07.135662+00:00",
  "demo": false,
  "symbol": "GC=F",
  "price": 3677.9,
@@ -131,9 +131,94 @@
   "net_pips": 724
  },
  "news": {
-  "score": 0.0,
+  "score": 0.08,
   "event_risk": false,
-  "items": []
+  "items": [
+   {
+    "title": "Gold Price Today $3,657: Only 3 of 13 Analysts See Gains - FinanceFeeds",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVXY3M3lYdjNYS1E4SFRXZHppd3hmR2JBZ251VzNnSlB2aUh3bDQyRmtTOXBvV1BuLXFISnBHajl0QU1aSjFIeGpWM3B2YzZnR2ZrbE1kVXBRX2NZZ3JZYkNlazRBTEE1Vi1mYkttTXp1Tl9Xemp2bjVFMUNoMEpCbm10azlCUmtiWDRfeldfZXFydXFqSmtkSGQzRVQ5b0lURWFBcmNCUktGblctV2YyR3FRM0x1Y1U?oc=5",
+    "time": "2026-12-20T06:56:44+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Gold price drops, silver price makes uptick | The Annapurna Express - Howl.link",
+    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9FQjBSRTBBU1o1ejMxWUR5MXYxUm15NVc2WVlfNDdNYVl3cWZEVTRWM1VIR1pxUXMtTm1J?oc=5",
+    "time": "2026-12-20T07:11:27+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Gold Price Forecast: XAU/USD Two-Week Selloff Puts Recovery at Risk - www.stonex.com",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOE1TR3RrakpFNzF0Zlc5NU1MT0hrc3cwOVpwdHN1Tk1QYXNzcEtnd0xrdF9qTi1hLXpEWEVPQURsbmpOaEljQnRJSWNtVnM4WFBfZGRIR2t5VzNjaHJzaDFzM3JFQXVrQkhvVV9YeW5oREc1dVoxcjNpRzNZcmh0bmVRSURlM0E1TWpxcmhCcERpY2dJalpBQjZGeFIzc0NjNDc0MjFZQU5iNkE3T0hvSmJqRE4?oc=5",
+    "time": "2026-12-19T17:23:16+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Current price of gold as of December 18, 2026 - Fortune",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ndDh5VlRlZjR5SEM4OVB3NnlJcXRNNC1OT3laZHZoTy1MWThDVjNncmVhTEliTWpZTnRMVFRZblNKenBpV3dYRzR4LTg1N05YNUtVVHl5RmZ0QUJTMFNnTG5xWjBvSmNTU1dRTjdB?oc=5",
+    "time": "2026-12-18T14:19:00+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Gold Rate Today in India, 20 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oS1doakpSUWg2blRCZGtNeWp5UXFadUo5cVZtTzd5bzBsdHNnUHlsTG9KVEN5UGVMaENmNVNDSGxrVmVLaHgtYWRPeEE?oc=5",
+    "time": "2026-12-20T06:22:36+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Gold price forecast: Yellow metal rates log 2nd weekly fall | What investors can expect in New Year 2027? Experts views - Livemint",
+    "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOR3NJbnVBVGUtSk1YMXo3QWJISjdwRlJYOExLOGRIQUtSMnduWnc1RV92WmVHdWV1X056Mjl3TTFyeTVmYTZHZGNYdUE0UXNJRTBDZWIweXhSbWIwTE9hb09hWHJQYXlzQUVyLV9sbkx6NEFJbmdYN25EaGJGY0pzUkNIY21wUVNlQUdlbXRwUHNHLTRkXy1od3B2OGk4SC1IRWszUWFzeDJiWnpIVl92X0xZR2JyVkJHSXRBeE1Pc2JBaXp2SDBuQk81MzhmdFdWUURkSkFNRDhGWkdDSG8wU05wVlBqQ3FKWE5xR3BnLVIyY1RmS3VZclVqSUR5U0JDWHRCMFFnd1Z6ZUXSAZACQVVfeXFMUENtQ1I5Q1plaWpLU3dIcVcwaU00aExyT0Q2YVdBYWJnMGc3MVQ5Qzdtb2t0SXZYWlNMRnJNa3hqcVdPckp1OUtlM0ZFT1VrcHhXUFpLTDc1VGU0M18zcGNDZ2tDRDV2SWJBZE52MlE5ODB3X3cyTngxYkNJbElSZzNrS1F4NkJiZ1hKSVJYa19INmRiVzVMbHc5MFFVUXlYNFJiN1VJWnMxSnpTMGFWU3VrcFZPUkU0WnhiekQ4c1hTb0dmYUlqUXFHSWp5dlc1MzJBWUZuYW5SVFZnWks2dDl3cTFQMm9CLTMteDQ2VjJEeHZPaGVRa2o0cU8zaEw1LVc5MkwzSUtjS3dtUlpick8?oc=5",
+    "time": "2026-12-20T08:25:47+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Gold Price Today on December 18, 2026 - USA Today",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYm5sbi15Y1VhT3ppZmlXaVFaMkx1WnhRS1lmWEoycV9sZGdtQVE2bWRnZkFzNUcyLWF2N19DWTJrQjliWXJFTkJmRHU0dGNhQ3NyQndBRkVFSHNRcXJTREZwZm5TNWJyRHliN3R0ZTVscWczTUNhT2ZVZXhydnBHOGUxLVpNeE5JVHQxVHMzQnp2T3NKcVlFWWM2dF9yVmFobm1v?oc=5",
+    "time": "2026-12-18T21:04:00+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Wall Street tips gold price comeback towards record highs - Mining.com.au",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBOQXBkVllJQmp3cTAwQTJXOUZ0aTFKYklFOU5veDlfeThkRGNvb0xlS2FFb28wamFwQWk5aVlPSk9nckhqUktJQjBWbXZ3VGh4cmJXVWxmUjRmZlpaT2xWVFVDTHozZkc0bllucHd2dWNIdUVBTWQ5LXZn?oc=5",
+    "time": "2026-12-20T01:22:21+00:00",
+    "sentiment": "bull",
+    "event": false
+   },
+   {
+    "title": "Gold set for second weekly fall as hawkish Fed keeps investors wary - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeUh4SGdqRjJuanZJczF1eUVYcllTbmRRdk9qREZDeTJOSWoxNWM2QlV1aHFpMHY4S2FaYmtnR2l3MEFxNWFiSnFPWElDdFJob29YWFlyQmZOZnhiOG9BOVRjVGNnX2g2ZktybnVZZ0NqaFpEaE1OcUUtWVdZeWhHaDc4R1JPTmdGeXlRNzlPYi1odzh6UlQwZ3k0cEpUazUwTTRR?oc=5",
+    "time": "2026-12-18T16:37:37+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Gold Price Forecast: XAU/USD Two-Week Selloff Puts Recovery at Risk - Forex.com",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTlNxZkt6TGhtbUQ3WElNUzBVX3NhRTZtbGVHQWxzb3p0YWdmcTd2elItMnRzVlZuc3ZFX05GMzJXOWJjSVZvbkoxZ3lhamZLTVdPeXFzLTFaTkJCSnNGLXNFaUNtcVVtVWNVdHN6NURqU1M0MWtPS2YwM3ZabTREQUpMRFktdWRpSEtHRXNFc19nSTlsTVZvbUkzdnBLUDJlRVcyaUlBc1VZRzVCTE1Wc1RaSmpVaFNQeWFyNWpmUmdLUQ?oc=5",
+    "time": "2026-12-19T22:56:06+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Gold Prices Hold Steady at JD 75 per Gram... - www.jordannews.jo",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNS1pkSzlBeno2b20xbUE5TTVreUpxQmJTQzliY2FqSV9vODU5ZTU1SzAtVE9DLUZLS1otX29qV25pSzYyN3RtSlMyeHdPQjNpTkpkTU4xcDV3dV9XMXczSU5XUEJOd3FfOWxqMWltTno5SmFMUDVyemFHVndMX0tvWkFZMzloUTAwZ2pTWEh6aTVkQWUtOXJtNw?oc=5",
+    "time": "2026-12-20T08:17:12+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Rhodium Price Canada Today | Live Rhodium Price in CAD - Kitco",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAtaV8zMHNaSEZJbEhBeWtNVHNnOFBDeGFiNEx2N2MxS2F1UHFWdUEwQU5PdjdQazNvY1Bsd1kzYTFzc2ZzWm43VEJ5bVFCYWNxOTkwS1Q2aVk?oc=5",
+    "time": "2026-12-20T00:00:00+00:00",
+    "sentiment": "neu",
+    "event": false
+   }
+  ]
  },
  "lean": "SELL",
  "checks_now": [
@@ -162,12 +247,12 @@
   3801.3,
   3804.4,
   3799.8,
-  3806.1,
+  3806.2,
   3788.8,
   3758.2,
-  3758.7,
+  3758.2,
   3744.8,
-  3736.1,
+  3736.2,
   3721.3,
   3714.9,
   3705.4,
@@ -189,9 +274,9 @@
   3710.6,
   3715.7,
   3743.0,
-  3742.2,
+  3741.8,
   3749.0,
-  3743.7,
+  3743.9,
   3742.9,
   3743.7,
   3760.0,
@@ -203,14 +288,14 @@
   3729.4,
   3731.4,
   3722.5,
-  3714.4,
+  3714.6,
   3711.1,
   3701.7,
   3712.5,
   3732.1,
   3730.0,
   3705.1,
-  3692.9,
+  3692.4,
   3684.3,
   3685.0,
   3689.4,
@@ -225,7 +310,7 @@
   3724.9,
   3717.6,
   3717.8,
-  3729.0,
+  3729.2,
   3721.0,
   3725.8,
   3722.4,
@@ -242,7 +327,7 @@
   3724.9,
   3715.5,
   3721.9,
-  3708.0,
+  3708.2,
   3708.6,
   3710.9,
   3709.2,
@@ -254,14 +339,14 @@
   3669.7,
   3676.5,
   3678.9,
-  3661.3,
+  3660.9,
   3665.5,
   3637.6,
   3644.3,
   3641.7,
   3654.0,
   3666.2,
-  3677.8,
+  3677.9,
   3676.5,
   3679.1,
   3675.2,
@@ -270,8 +355,8 @@
   3698.1,
   3695.3,
   3695.8,
-  3697.8,
-  3699.5,
+  3697.9,
+  3699.6,
   3697.5,
   3697.2,
   3696.6,
@@ -280,7 +365,7 @@
   3695.2,
   3686.9,
   3690.5,
-  3699.5,
+  3699.4,
   3727.8,
   3728.7,
   3733.7,
@@ -290,7 +375,7 @@
   3719.4,
   3723.3,
   3698.0,
-  3695.8,
+  3696.0,
   3690.8,
   3689.8,
   3690.1,
@@ -303,11 +388,11 @@
   3655.0,
   3650.8,
   3655.6,
-  3665.7,
+  3665.4,
   3672.9,
   3672.9,
   3671.9,
-  3664.9,
+  3665.0,
   3677.9
  ]
 }
