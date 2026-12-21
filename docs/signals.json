@@ -105,10 +105,10 @@
   "edge": true,
   "optimized": "2026-12-20T01:47:25.326919+00:00"
  },
- "updated": "2026-12-21T18:50:26.482723+00:00",
+ "updated": "2026-12-21T19:45:34.226435+00:00",
  "demo": false,
  "symbol": "GC=F",
- "price": 3639.0,
+ "price": 3635.5,
  "status": "active",
  "session": {
   "filter": true,
@@ -134,7 +134,7 @@
   "net_pips": 586
  },
  "news": {
-  "score": 0.17,
+  "score": -0.08,
   "event_risk": false,
   "items": [
    {
@@ -166,6 +166,13 @@
     "event": false
    },
    {
+    "title": "EUR/USD, USD/CAD, Gold Weekly Technical Outlook - www.stonex.com",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaVRraG9FQkJOSENyZlFuX2kwZ2FVWGFRWFlIWW1KbGtyM1Y4TWdJYlJtOGx3bGJZcFlMQVJJVHc5dmZUcW9MT0FxNG00SUpBemxJVU1PYzhNMklUY256MEdFTjBveTBfQW9wOTB3QlJHQzNUcU0zcG1FSGxUa29FanRuMjBaQ2RzMlZ5SFNlVHVJcjRacGQzcg?oc=5",
+    "time": "2026-12-21T18:28:46+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
     "title": "Gold Price Outlook December 2026 After the Fed Hike - GoldSilver",
     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaW84c2RKN3RGd1JBRDU2akhNRWxWVGkwaXEzcHFSV252XzVjN3BDY2ZqVDlwdWE1X19SNTFldzdCT19fdzdOM3djZkV0T1pRVmhCOHdMMDNzTUpTaVJFbFJtcDZULW9STXhoOTFDaFBuN1AxemhIM2EzbVhlN3VSUUhtRQ?oc=5",
     "time": "2026-12-21T15:18:56+00:00",
@@ -187,6 +194,20 @@
     "event": false
    },
    {
+    "title": "Gold price rises Tk 1,43,292 per bhari in 7 years - New Age BD",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNWcxSV9iMVItVUd3X2ZwN001UGZBWk4wTmtiNzRneU45d1pEdjlCYkRtcThGa0tDazJMYWFRVUUxSklNZkk1OXByQmtNaEphalZDbExhaWZ6RVRwZURqSnVMdG1rdzhfQjFaS3o5RTVUYTJRR2hsYXJELVEtbUVBT0E4aEU2UDM5X094SXRuTUlXRTZhMFJ3?oc=5",
+    "time": "2026-12-21T17:03:13+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Gold slips on hawkish Fed rate outlook ahead of U.S. inflation data - CNBC",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxON0U1M2tLblctOU9HdXhNVHVFRy1TazNBdll6MWJBTTd4Z2c0dWRldmJFQWJmU25UbjBoNWw3b2t4UzZ5RnJnOUNjaEVDSGc2VHA1TUlpb0x3Q1NFeS1rQ2RhaHFvM0lOeWViRFFUQXZBSjhRbkgzay15ci1JclFyS1JR0gGHAUFVX3lxTE1Ga1NJNFVHYVNvcXlEMkxrVFNHTWpUanNMS21KQTBVM3ltX1ZuNDEwOHhNVUVxeDVkalhHaDNFTERZcGdScXpBSHVxYkRCYThWTEpfRW9QdTc0QnlJMGtlaS1DeG1CaWQ5dVFiUVpUREZlRUV0RS1oTEFBUW1rX1N5MUZXU3JwQQ?oc=5",
+    "time": "2026-12-21T03:06:00+00:00",
+    "sentiment": "bear",
+    "event": false
+   },
+   {
     "title": "Gold and silver prices ease as Treasury yields breach 5%, investors await PCE data \u2013 Kitco AM Report - Kitco",
     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNc3NJallGVFRBQUp4cmoxMGpHbE4yV3A2U0lMQ2V6WWIzVkJ0UEhRY0sxaXNSN1dvcWdCcGx2Mm9LMHM5UkZkZjkxVE5qd3A2RlNHX0RXTExUTVQ5RzZpTDRRR2pqQjBvQ2QxZFpvOTAzUlRlVHE0TGxBajRtWjZGVXlZbC1JOGN5Y2tDSWEteTlnRk9mdEIwcFdSbnM0dWtYX3B6cGpBX1BWMmY1d3ZpUEtVVEIzb3ctRlE?oc=5",
     "time": "2026-12-21T13:49:27+00:00",
@@ -198,27 +219,6 @@
     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oS1doakpSUWg2blRCZGtNeWp5UXFadUo5cVZtTzd5bzBsdHNnUHlsTG9KVEN5UGVMaENmNVNDSGxrVmVLaHgtYWRPeEE?oc=5",
     "time": "2026-12-21T15:32:44+00:00",
     "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Gold price today crashes, bullion experts make projections for 2027 - The Economic Times",
-    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaE52ZWxJLVotdlA4eG9ua2ZJV3dNQkhab1R0c3lsamJCcXF2bmhRSUtOY1h2QzE1VGVJcE1jd1ZIRzNhSlpOa0hPZVl5VDVVNC1CaVVRdUtVY3RyUGJ5eDNsMXBMcl9fMDM1SEdPVzRRaWl5TTVhM3NDcFNoVlhHUGlmR2NsQjBaemkwNDFIekZkelZPUGVYc3QtZG1SSHRxSUttWFd1bUdjM25IVk91QVNza3JEYkRvZ2VtN19yNTJxZVhwanZuUF9ZX1pZUFRE0gHWAUFVX3lxTE55VnlZa00yc1hqMnRHSU9CSEdwTWJCYUVXYUtiVXNBRy1lTkJsU1ZmQklvMF9yOF9vcTNfTFZ1b2M3aHI1YU94OEFiY2RTU09BVjMwcGx2amlZWVllX0xoaEhDcEJnUHlNbWU5c1cwVllLWWdzZ3BOTHk2Ql9yaWtJZGpDbDBnbEZtWWNyd29iVVZUZ0tZN1hZd3JlS3dnR0VTVUFvRDlSZTVySTJldlkwMVFvZ3FTS3pYUnpacE9Fa0FMQ1FrU0xxcnk4R3V2LUFvWTBDVVE?oc=5",
-    "time": "2026-12-21T14:32:47+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Gold Price Slides Toward $3,600 as Bullion Heads for Worst Year Since 2013 - CoinCodex",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNd2xhSGViT3l6WFlfX3Y3SS1ZbFZVcmR0R2Z2aXJOMjVoR0dMb1ViQ3B0X3BlN3VzSlpJX2VzYkc4dG9mcjJuLVJEVndaMEtJYWpPVTY5QzNEN1hzbG42VnZmYlNRVlhhYWZUM1RyTWhLLXdyZlNFTTdSdjd0MldzZVFFYjUyb2wzbGVLd0VpT3JiUTlaWWJXUHNOd2tGVm5mdzJHay1VbzA0UWtmOEE?oc=5",
-    "time": "2026-12-21T15:50:00+00:00",
-    "sentiment": "bull",
-    "event": false
-   },
-   {
-    "title": "Own B2Gold? Its Gold Lever Cuts Both Ways - Trefis",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUHRXUTh0Y2NMelIzZ2pBSlhzSVY3SUhXcURzVldHVUpoUExyVzFoSmVjU0JQUHE3aFd2YTNudlYwaEt3VmNRQXlZc1FlYUluRnNENVIyTkswNnp2ZXFyZjdna1k4SU1rVFJSRGp0R3JXSDZDOHRqMkM5YWFmQV9FeVViUDJpRjMtQXBUcmo0WUZFdUVEVWlLZ29ZcUlLbXdRNVE4WTZkcnJ5djRad2ozZjRwNTRWbjA?oc=5",
-    "time": "2026-12-21T17:15:17+00:00",
-    "sentiment": "bull",
     "event": false
    }
   ]
@@ -247,7 +247,6 @@
   }
  ],
  "series": [
-  3685.1,
   3721.2,
   3734.2,
   3752.4,
@@ -396,6 +395,7 @@
   3642.0,
   3646.8,
   3644.6,
-  3639.0
+  3639.0,
+  3635.5
  ]
 }
