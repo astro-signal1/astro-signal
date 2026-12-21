@@ -105,14 +105,14 @@
   "edge": true,
   "optimized": "2026-12-20T01:47:25.326919+00:00"
  },
- "updated": "2026-12-21T12:58:06.664814+00:00",
+ "updated": "2026-12-21T14:01:48.456414+00:00",
  "demo": false,
  "symbol": "GC=F",
- "price": 3660.3,
+ "price": 3643.7,
  "status": "active",
  "session": {
   "filter": true,
-  "now": null,
+  "now": "New York",
   "windows": {
    "Cambodia": [
     "Asia/Phnom_Penh",
@@ -145,6 +145,13 @@
     "event": false
    },
    {
+    "title": "Gold Price Struggles as AI Rebound Risks 'Sudden Stop' - BullionVault",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPODJvbHhCemdfMTdGal9LQ0ZXN0VoYXMxdzY5ZlpMR21IV0V4OHVIMi12aVFpSmZGVWtOLUZTcUtxZkFhR0c3MWxFODhWamtWajFKMjZNRUw2T1BZd0oxWm9oOV9ZRnIwVnhfVXlaMkdkd3hBTFVSV2VVSWRoT056THYycmFsZG5EcnRyRg?oc=5",
+    "time": "2026-12-21T13:33:42+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
     "title": "Gold Price Forecast: Strong Dollar Raises Risk of Another Selloff - FXEmpire",
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNR3dUY3l2NDh1M0ZUOEppaDkzdUVfZjJKN0k2TXhjaXdKY09JMlI1c0daMnpGdUIyWElfdjdmN1MyWFJac0dlYzVLbFVWX1dxWUMyUThFTTFIZWNoOW1vbktMaDNUVzAxWWtna2owT1dLSi16X1p1VDFTQVRFZ2lEekRZU1ZHOEQ4WW10bThqc2thRG1CSTJLdlJoUERDU3V3QmMwVV9tWjk4Ym5DaXF4a0dORlJydw?oc=5",
     "time": "2026-12-21T02:00:00+00:00",
@@ -152,16 +159,16 @@
     "event": false
    },
    {
-    "title": "Gold Price Today on December 21, 2026 - USA Today",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZzNWd0RIZF8taFFwNmt1eDZBRFRxLTlnMFJ0X1pjeTBYVmdrWEFjaENPaGloM2JSY1llRTNZbnVVUzJnSG5ydXN6ajlxd0xVTHp6MVM5ZDA1eUlXVkltZlZfcF81YmNGcXFsd2JWUWVZZXdTdzRLTk1yN0JvUWRjYVpZY1ZWT1RnaE5VY1haZ2k1NE1xbVV4Tk9BaGNWWEVSaWFj?oc=5",
-    "time": "2026-12-21T11:20:17+00:00",
+    "title": "Gold prices today, Monday, December 21, 2026: Gold prices down nearly 16% year over year this morning - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNeTBUQ2Q2a1ZjT3B0RzVJSDRieTV0TXg3M3ZvUDlIdTZnRlNPREhtVXFKSUpocHpuV2FhZVJNNldzNEVndUNpVlVWVVFoS0lReU4xZUc0bmlCMmJSSUp6aG9qSFFQRU5WMjAyRnNQSEc4akRyVW5WV3FVb1YxbmROUUVFeE9EQnNzSFFCLWRvV0JJQ0RqWHFleHN4WWw1TTFzS3NGOHI4Y2hSdFN0Vk80d21MbmRubmJreWx1ZkJLcTZCQmw1bkNKdmhtQVRZSzkwalczV1BWLXpCYXRuSlAxemYxZHNENXdROE5GNG5xMlUyRFdkY09ZdTVkMFBZaXBHaXc?oc=5",
+    "time": "2026-12-21T12:29:19+00:00",
     "sentiment": "neu",
     "event": false
    },
    {
-    "title": "Gold prices today, Monday, December 21, 2026: Gold prices down nearly 16% year over year this morning - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNeTBUQ2Q2a1ZjT3B0RzVJSDRieTV0TXg3M3ZvUDlIdTZnRlNPREhtVXFKSUpocHpuV2FhZVJNNldzNEVndUNpVlVWVVFoS0lReU4xZUc0bmlCMmJSSUp6aG9qSFFQRU5WMjAyRnNQSEc4akRyVW5WV3FVb1YxbmROUUVFeE9EQnNzSFFCLWRvV0JJQ0RqWHFleHN4WWw1TTFzS3NGOHI4Y2hSdFN0Vk80d21MbmRubmJreWx1ZkJLcTZCQmw1bkNKdmhtQVRZSzkwalczV1BWLXpCYXRuSlAxemYxZHNENXdROE5GNG5xMlUyRFdkY09ZdTVkMFBZaXBHaXc?oc=5",
-    "time": "2026-12-21T12:29:19+00:00",
+    "title": "Gold Price Today on December 21, 2026 - USA Today",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZzNWd0RIZF8taFFwNmt1eDZBRFRxLTlnMFJ0X1pjeTBYVmdrWEFjaENPaGloM2JSY1llRTNZbnVVUzJnSG5ydXN6ajlxd0xVTHp6MVM5ZDA1eUlXVkltZlZfcF81YmNGcXFsd2JWUWVZZXdTdzRLTk1yN0JvUWRjYVpZY1ZWT1RnaE5VY1haZ2k1NE1xbVV4Tk9BaGNWWEVSaWFj?oc=5",
+    "time": "2026-12-21T11:20:17+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -187,6 +194,13 @@
     "event": false
    },
    {
+    "title": "Gold outlook: XAU/USD stays under pressure as the dollar extends its winning streak - Forex.com",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcHlDamVzT2xYNmM2NEdFWF9GdUhNTUxXX3BTWlgxd3E4X0tFTm1aakVBWVpWdGNScEdLY0EycXRSRThFcV9uQzZ6Ui1hN0JOT3hhZDlUdVFMSWF2Qm5Sdkk5VDVBRUhsRGZ6SzJfQjRVRzIxZnowUnNJWVJUZ1NJeG9HdV9VX18zbmtYQkpxNFN2U3lXNEZPSWVGczlOdXlSZGtpS0dqaWRTWW1Hb0tZbzk0a2lZS056NGdKeEtFUktZWnE2?oc=5",
+    "time": "2026-12-21T13:34:42+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
     "title": "Andean Precious Metals Reports Updated Technical Studies for the Golden Queen Mine - Morningstar",
     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOT1hnQUJHa2dzajNlRTJCTFIzOXlDSWFiMExubmhDaDNLQUQzbjBwQjYxRXVfb1NSdjZybGpqU0xlNF9uQWdfYVQwc0RsNUhrY1ZrSjJtejl1T1NUQlIwZEh0UjlIakFxdlo2VEJpZFNrSEpLelJFVzRNZm5OSFUxdTJtNEI1UVBlQmU1bG03Nk5jN1JvSzlKSi1tN0poNVlDRjVqNzA4eFZRcFQ3MHJ2eldaaFZESWtIblllcXN0WXA1cWRMWTRheHBnSXJ2MjFlR1dJR3RGTTJtelUt?oc=5",
     "time": "2026-12-21T12:30:00+00:00",
@@ -201,23 +215,9 @@
     "event": false
    },
    {
-    "title": "Gold Price: Index Funds Set to Buy $3.8B in January - FinanceFeeds",
-    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5RdzRQXzB4blBISkhxeWZncXltMHZ4U19pb19SZVJFVlhsUm5PcW1xNk82ckdYMm5Na0sxMW1EQ3FqN3BFcldXYXNaVlNaVTU1Y2t1UDVmaDdqZWc0ZmdyeWFkM19YNHFpQkZvS1hUY0ZiXzhZa2VpbXN2UFhaQQ?oc=5",
-    "time": "2026-12-21T10:41:32+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
     "title": "Integra Resources: $1.4 Billion Of Gold Projects For A $300 Million Value - Seeking Alpha",
     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPb3VBQUNwNWk3VFpYLTdxSUoxOFAxazlSY1ZYMzZyeUtvYnc2RGpfU0RWMURNR2xselhzS0VKbnpfa0lQWWpsOTh4NWV6bV9mOHVRSG0yOVk5RU5Zcks1RTFoRmlfMC1HZUtKd1I5MTN3WW1xM0JTbXAtWjAzZ2UxZWxPdEFBdjFRZURaTW1STnVXaGQwV1dobTVTNHhJbEhYOTNjZEZIVkhfdmZfNmhQWA?oc=5",
     "time": "2026-12-21T04:46:07+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Gold, silver price outlook: US inflation data and Fed signals to drive bullion prices next week; key factors to watch - Livemint",
-    "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPUW85d0dscEpENnFXdG5wNFVDYVV0Q21fc2UxOFVsUm9QWjBya0k5NzNPYlp0WHNsNUtaZkIwWVdPQlRocVZIa0JPdjZhekNIaklFZ2JmUUFOd1h1YTRmZERxZDFCU1g1MXVseWE0UVhaUkpvWG1rVzZabVk5d1NaWFA5V0s0T3JKSk9XSjZuVndSZ2VlR2EwdERsNk5DV3BrUVVYWklFdWhhUGhPb2c3MlR3YUJOWVFzcWVBSXNGRUxKa3VldmpkYVlWckpCV2VVUTFINl8zYzlTZjA0ekRjQ0ZIS0pQb1VVRUpEbVo2cWVYT0xrcWpJU3N6YjFNNUgzUk8wekZNbEFSam5McjBz0gGUAkFVX3lxTFA4Y1BmMmdrNi12REs3Ql9GN2tUemVHZmRfSFYwSlh4d0VxMmJBSFBlZDhGWU5UMTA4anp6cEY1MXRpRjA0cDcxbFBKVENkNk5COTFxZEdoQmZrZUNHRHhUUk5Ha1RndHowalhucWdEdjRDRHVjZGVnSWl2eU1iRkpDMXVCakpBNFFLVHNXQlNsazFNOFQ3MWhiNC0xaDE4RXNIdWc2NE5nRnVobEpyYmQ1NlRfMnJ5Y29SRTJSRnhHS0Z1VXNGNUdhZWpGUWZ2RFMzNk5memIwbWs4dUFXR1AycXJUMW95V1VOLUdjQmtvSjRVSDg3V0dxYzhUQzFyV1ZFUmJETlFOZUNLRkloUUZiUl82Yg?oc=5",
-    "time": "2026-12-21T11:36:50+00:00",
     "sentiment": "neu",
     "event": false
    }
@@ -247,8 +247,6 @@
   }
  ],
  "series": [
-  3695.9,
-  3685.5,
   3667.5,
   3666.9,
   3672.5,
@@ -396,6 +394,8 @@
   3663.1,
   3666.6,
   3661.2,
-  3660.3
+  3660.3,
+  3655.0,
+  3643.7
  ]
 }
