@@ -105,10 +105,10 @@
   "edge": true,
   "optimized": "2026-12-20T01:47:25.326919+00:00"
  },
- "updated": "2026-12-21T11:47:55.400008+00:00",
+ "updated": "2026-12-21T12:58:06.664814+00:00",
  "demo": false,
  "symbol": "GC=F",
- "price": 3661.2,
+ "price": 3660.3,
  "status": "active",
  "session": {
   "filter": true,
@@ -134,13 +134,13 @@
   "net_pips": 586
  },
  "news": {
-  "score": -0.17,
+  "score": -0.08,
   "event_risk": false,
   "items": [
    {
     "title": "Gold slips on hawkish Fed rate outlook ahead of US inflation data - Reuters",
     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzMxdUZabDhHRUlxMG4wWTI1d1Q2UzRyZlRPSnozakFyRjZ0cHI2Zm5Bakc4dFdwU0JnNGFEYjlvVmVUM3c5THlWdUhiTDh3NjFkYWJuU0R5WVR4U0I4SFJlQTN4dFVFQTNRVEEzMDRWcE9USW1FdnEyT09kZ2tmQy1pMlBnZmJXNXo5QmxsWnFtX21td0V4NE4tMkFUTnpqMFE?oc=5",
-    "time": "2026-12-21T10:14:03+00:00",
+    "time": "2026-12-21T12:04:34+00:00",
     "sentiment": "bear",
     "event": false
    },
@@ -159,6 +159,13 @@
     "event": false
    },
    {
+    "title": "Gold prices today, Monday, December 21, 2026: Gold prices down nearly 16% year over year this morning - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNeTBUQ2Q2a1ZjT3B0RzVJSDRieTV0TXg3M3ZvUDlIdTZnRlNPREhtVXFKSUpocHpuV2FhZVJNNldzNEVndUNpVlVWVVFoS0lReU4xZUc0bmlCMmJSSUp6aG9qSFFQRU5WMjAyRnNQSEc4akRyVW5WV3FVb1YxbmROUUVFeE9EQnNzSFFCLWRvV0JJQ0RqWHFleHN4WWw1TTFzS3NGOHI4Y2hSdFN0Vk80d21MbmRubmJreWx1ZkJLcTZCQmw1bkNKdmhtQVRZSzkwalczV1BWLXpCYXRuSlAxemYxZHNENXdROE5GNG5xMlUyRFdkY09ZdTVkMFBZaXBHaXc?oc=5",
+    "time": "2026-12-21T12:29:19+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
     "title": "Gold price in India: Rates on December 21 - FXStreet",
     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNX0RSMjBzMkJqRWRvWGllWjM4UXR4YzJpZnp5Qy1pUjVGRk1HMWNLejBaN2VoTTVJLWoxRS03blNkSDNWTmFYNUFiZHU4N3E1QmZTS3VWWEE5a0lPZS1UY1FzNC1YQ3lTQ2dBeVB5enVPZGJKN1JNSGVxUnRzRGt1YnlVb0VKRG1NalY1RUp0ajNsT1NGa0tuRnlOeGoxUmNQaUVwSXlR?oc=5",
     "time": "2026-12-21T04:37:05+00:00",
@@ -166,16 +173,9 @@
     "event": false
    },
    {
-    "title": "Experts are Not Optimistic About Gold Price in 2027. Here\u2019s Why - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQLXN6dmhBMXhiTVNIdmpaMVZORUhGd2plTmt4M0NrSFh5T3M5OW53S0NZcXdpQWxjSHdSQnBfYk5FV1NEVDdGMjNEdmJVUjBjSV9uYl9JQklzdWMwNldqT3NPTkJnX0wzRXlMcnlmWGVEU2Fnc1RjOUFjYzItcWIxNUlXTHJKRmt0Xzh3aHl5TE9jbkV3b1B3NUQySkRQSzB5WHRpb2ln?oc=5",
-    "time": "2026-12-20T12:42:44+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
     "title": "Gold Rate Today in India, 21 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oS1doakpSUWg2blRCZGtNeWp5UXFadUo5cVZtTzd5bzBsdHNnUHlsTG9KVEN5UGVMaENmNVNDSGxrVmVLaHgtYWRPeEE?oc=5",
-    "time": "2026-12-21T09:17:45+00:00",
+    "time": "2026-12-21T09:31:00+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -187,16 +187,9 @@
     "event": false
    },
    {
-    "title": "Gold, silver prices today, 21 December: Check retail rates of 24K, 22K, 18K gold, 999 fine silver\u2014Chennai, Mumbai, Delhi - Livemint",
-    "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQeXV2YzN4M3l1b2g2ejNFSjI1QUpCVnZ4RTNkazJRZEc3QnpIbzBoVGI2MHFzSnY1a1NXOTNQZzBBekVoSEI5eWFPZzNRZl9OWXpGMDkyMmNfcmhxaklOd1hYak5GcFl3Ym4tZndCU2hoN011dXNJRklxWHppb0tJNU9ONGJpS0lRc1k3V0Y2enNvREpOdjgwTHpwZDdZc0F6b2k3ZWhaZWttVElhU2txN2N5Y2JLZ1dtYlNLOTNlZlFBRFZHWVc5anZxN1ZXWXphRGJLcHR4RE53YUNNVV9UcUhUcDU5bUJObmdRTFZ3Y0hxeUZYU1VkVUNKSjhNV0XSAYQCQVVfeXFMUGhldndfYmdNaU9ZdVdtN1ZSUWo2Nm9RUHd3LVpTdWY5anFuZVYtRld4S2dEUVhRTDJZMUJUU1RXaU9LSFNYQmxFTGVJLTNQVXVLVkotcWlBTnhubGJBazBiSmlpcW16M3hZQzQtQVhqUmRYWDlVbXpMX3kwd18tM3ZjRVN5eER6dFRxWk5ubTJoVDgxNnpPVzVwRWd4bmloUkR6cGRvZ1R2T0RZR01MMTB0eHVLdjhvX3ZDa3h1UTR3aUxDUXZxamJBZl9BQ2Z0UnFXNkhRYlpvbm1XZnJ5cFdlZjlqbWxmSTJ1YXFET1IybWllNkFSYnAwem1nVGpoWGVPZUg?oc=5",
-    "time": "2026-12-21T05:20:35+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Integra Resources: $1.4 Billion Of Gold Projects For A $300 Million Value - Seeking Alpha",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPb3VBQUNwNWk3VFpYLTdxSUoxOFAxazlSY1ZYMzZyeUtvYnc2RGpfU0RWMURNR2xselhzS0VKbnpfa0lQWWpsOTh4NWV6bV9mOHVRSG0yOVk5RU5Zcks1RTFoRmlfMC1HZUtKd1I5MTN3WW1xM0JTbXAtWjAzZ2UxZWxPdEFBdjFRZURaTW1STnVXaGQwV1dobTVTNHhJbEhYOTNjZEZIVkhfdmZfNmhQWA?oc=5",
-    "time": "2026-12-21T04:46:07+00:00",
+    "title": "Andean Precious Metals Reports Updated Technical Studies for the Golden Queen Mine - Morningstar",
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOT1hnQUJHa2dzajNlRTJCTFIzOXlDSWFiMExubmhDaDNLQUQzbjBwQjYxRXVfb1NSdjZybGpqU0xlNF9uQWdfYVQwc0RsNUhrY1ZrSjJtejl1T1NUQlIwZEh0UjlIakFxdlo2VEJpZFNrSEpLelJFVzRNZm5OSFUxdTJtNEI1UVBlQmU1bG03Nk5jN1JvSzlKSi1tN0poNVlDRjVqNzA4eFZRcFQ3MHJ2eldaaFZESWtIblllcXN0WXA1cWRMWTRheHBnSXJ2MjFlR1dJR3RGTTJtelUt?oc=5",
+    "time": "2026-12-21T12:30:00+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -215,10 +208,17 @@
     "event": false
    },
    {
-    "title": "Gold slips on hawkish Fed rate outlook ahead of US inflation data - Crypto Briefing",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQX0FVeWwzUEt4TUNFYmZtbjd3S2dTZHljOFpOY01KSDZUQXRNZzJWN0JQNUpvZDN2Ui0yeU5nNXhaY1podWN3ejlkNUNtOFhRcHNCY3F6QkxCR0FiSVNrZmNFbFZXbjJWQVFuVlFaN1BPQVVBbllTVVBCUlFqRkZTZzBKTkRpLWFGQ0tYcWVTVlNnRUNVbjNPWA?oc=5",
-    "time": "2026-12-21T10:49:33+00:00",
-    "sentiment": "bear",
+    "title": "Integra Resources: $1.4 Billion Of Gold Projects For A $300 Million Value - Seeking Alpha",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPb3VBQUNwNWk3VFpYLTdxSUoxOFAxazlSY1ZYMzZyeUtvYnc2RGpfU0RWMURNR2xselhzS0VKbnpfa0lQWWpsOTh4NWV6bV9mOHVRSG0yOVk5RU5Zcks1RTFoRmlfMC1HZUtKd1I5MTN3WW1xM0JTbXAtWjAzZ2UxZWxPdEFBdjFRZURaTW1STnVXaGQwV1dobTVTNHhJbEhYOTNjZEZIVkhfdmZfNmhQWA?oc=5",
+    "time": "2026-12-21T04:46:07+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Gold, silver price outlook: US inflation data and Fed signals to drive bullion prices next week; key factors to watch - Livemint",
+    "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPUW85d0dscEpENnFXdG5wNFVDYVV0Q21fc2UxOFVsUm9QWjBya0k5NzNPYlp0WHNsNUtaZkIwWVdPQlRocVZIa0JPdjZhekNIaklFZ2JmUUFOd1h1YTRmZERxZDFCU1g1MXVseWE0UVhaUkpvWG1rVzZabVk5d1NaWFA5V0s0T3JKSk9XSjZuVndSZ2VlR2EwdERsNk5DV3BrUVVYWklFdWhhUGhPb2c3MlR3YUJOWVFzcWVBSXNGRUxKa3VldmpkYVlWckpCV2VVUTFINl8zYzlTZjA0ekRjQ0ZIS0pQb1VVRUpEbVo2cWVYT0xrcWpJU3N6YjFNNUgzUk8wekZNbEFSam5McjBz0gGUAkFVX3lxTFA4Y1BmMmdrNi12REs3Ql9GN2tUemVHZmRfSFYwSlh4d0VxMmJBSFBlZDhGWU5UMTA4anp6cEY1MXRpRjA0cDcxbFBKVENkNk5COTFxZEdoQmZrZUNHRHhUUk5Ha1RndHowalhucWdEdjRDRHVjZGVnSWl2eU1iRkpDMXVCakpBNFFLVHNXQlNsazFNOFQ3MWhiNC0xaDE4RXNIdWc2NE5nRnVobEpyYmQ1NlRfMnJ5Y29SRTJSRnhHS0Z1VXNGNUdhZWpGUWZ2RFMzNk5memIwbWs4dUFXR1AycXJUMW95V1VOLUdjQmtvSjRVSDg3V0dxYzhUQzFyV1ZFUmJETlFOZUNLRkloUUZiUl82Yg?oc=5",
+    "time": "2026-12-21T11:36:50+00:00",
+    "sentiment": "neu",
     "event": false
    }
   ]
@@ -247,7 +247,6 @@
   }
  ],
  "series": [
-  3687.1,
   3695.9,
   3685.5,
   3667.5,
@@ -265,9 +264,9 @@
   3710.6,
   3715.7,
   3743.0,
-  3741.8,
+  3742.2,
   3749.0,
-  3743.9,
+  3743.7,
   3742.9,
   3743.7,
   3760.0,
@@ -279,14 +278,14 @@
   3729.4,
   3731.4,
   3722.5,
-  3714.6,
+  3714.4,
   3711.1,
   3701.7,
   3712.5,
   3732.1,
   3730.0,
   3705.1,
-  3692.4,
+  3692.9,
   3684.3,
   3685.0,
   3689.4,
@@ -301,7 +300,7 @@
   3724.9,
   3717.6,
   3717.8,
-  3729.2,
+  3729.0,
   3721.0,
   3725.8,
   3722.4,
@@ -318,7 +317,7 @@
   3724.9,
   3715.5,
   3721.9,
-  3708.2,
+  3708.0,
   3708.6,
   3710.9,
   3709.2,
@@ -330,14 +329,14 @@
   3669.7,
   3676.5,
   3678.9,
-  3660.9,
+  3661.3,
   3665.5,
   3637.6,
   3644.3,
   3641.7,
   3654.0,
   3666.2,
-  3677.9,
+  3677.8,
   3676.5,
   3679.1,
   3675.2,
@@ -346,8 +345,8 @@
   3698.1,
   3695.3,
   3695.8,
-  3697.9,
-  3699.6,
+  3697.8,
+  3699.5,
   3697.5,
   3697.2,
   3696.6,
@@ -356,7 +355,7 @@
   3695.2,
   3686.9,
   3690.5,
-  3699.4,
+  3699.5,
   3727.8,
   3728.7,
   3733.7,
@@ -366,7 +365,7 @@
   3719.4,
   3723.3,
   3698.0,
-  3696.0,
+  3695.8,
   3690.8,
   3689.8,
   3690.1,
@@ -379,14 +378,14 @@
   3655.0,
   3650.8,
   3655.6,
-  3665.4,
+  3665.7,
   3672.9,
   3672.9,
   3671.9,
-  3665.0,
+  3664.9,
   3677.9,
   3691.8,
-  3703.2,
+  3703.1,
   3688.5,
   3668.5,
   3675.1,
@@ -396,6 +395,7 @@
   3668.4,
   3663.1,
   3666.6,
-  3661.2
+  3661.2,
+  3660.3
  ]
 }
