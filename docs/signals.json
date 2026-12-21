@@ -105,10 +105,10 @@
   "edge": true,
   "optimized": "2026-12-20T01:47:25.326919+00:00"
  },
- "updated": "2026-12-21T07:21:47.577013+00:00",
+ "updated": "2026-12-21T08:59:30.355926+00:00",
  "demo": false,
  "symbol": "GC=F",
- "price": 3670.6,
+ "price": 3668.4,
  "status": "active",
  "session": {
   "filter": true,
@@ -138,16 +138,16 @@
   "event_risk": false,
   "items": [
    {
-    "title": "Gold Price Forecast: Strong Dollar Raises Risk of Another Selloff - FXEmpire",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNR3dUY3l2NDh1M0ZUOEppaDkzdUVfZjJKN0k2TXhjaXdKY09JMlI1c0daMnpGdUIyWElfdjdmN1MyWFJac0dlYzVLbFVWX1dxWUMyUThFTTFIZWNoOW1vbktMaDNUVzAxWWtna2owT1dLSi16X1p1VDFTQVRFZ2lEekRZU1ZHOEQ4WW10bThqc2thRG1CSTJLdlJoUERDU3V3QmMwVV9tWjk4Ym5DaXF4a0dORlJydw?oc=5",
-    "time": "2026-12-21T02:00:00+00:00",
+    "title": "Gold holds steady as markets await inflation data for Fed rate clues - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzMxdUZabDhHRUlxMG4wWTI1d1Q2UzRyZlRPSnozakFyRjZ0cHI2Zm5Bakc4dFdwU0JnNGFEYjlvVmVUM3c5THlWdUhiTDh3NjFkYWJuU0R5WVR4U0I4SFJlQTN4dFVFQTNRVEEzMDRWcE9USW1FdnEyT09kZ2tmQy1pMlBnZmJXNXo5QmxsWnFtX21td0V4NE4tMkFUTnpqMFE?oc=5",
+    "time": "2026-12-21T06:17:49+00:00",
     "sentiment": "neu",
     "event": false
    },
    {
-    "title": "Gold holds steady as markets await inflation data for Fed rate clues - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzMxdUZabDhHRUlxMG4wWTI1d1Q2UzRyZlRPSnozakFyRjZ0cHI2Zm5Bakc4dFdwU0JnNGFEYjlvVmVUM3c5THlWdUhiTDh3NjFkYWJuU0R5WVR4U0I4SFJlQTN4dFVFQTNRVEEzMDRWcE9USW1FdnEyT09kZ2tmQy1pMlBnZmJXNXo5QmxsWnFtX21td0V4NE4tMkFUTnpqMFE?oc=5",
-    "time": "2026-12-21T06:17:49+00:00",
+    "title": "Gold Price Forecast: Strong Dollar Raises Risk of Another Selloff - FXEmpire",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNR3dUY3l2NDh1M0ZUOEppaDkzdUVfZjJKN0k2TXhjaXdKY09JMlI1c0daMnpGdUIyWElfdjdmN1MyWFJac0dlYzVLbFVWX1dxWUMyUThFTTFIZWNoOW1vbktMaDNUVzAxWWtna2owT1dLSi16X1p1VDFTQVRFZ2lEekRZU1ZHOEQ4WW10bThqc2thRG1CSTJLdlJoUERDU3V3QmMwVV9tWjk4Ym5DaXF4a0dORlJydw?oc=5",
+    "time": "2026-12-21T02:00:00+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -159,6 +159,13 @@
     "event": false
    },
    {
+    "title": "Gold price in India: Rates on December 21 - FXStreet",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNX0RSMjBzMkJqRWRvWGllWjM4UXR4YzJpZnp5Qy1pUjVGRk1HMWNLejBaN2VoTTVJLWoxRS03blNkSDNWTmFYNUFiZHU4N3E1QmZTS3VWWEE5a0lPZS1UY1FzNC1YQ3lTQ2dBeVB5enVPZGJKN1JNSGVxUnRzRGt1YnlVb0VKRG1NalY1RUp0ajNsT1NGa0tuRnlOeGoxUmNQaUVwSXlR?oc=5",
+    "time": "2026-12-21T04:37:05+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
     "title": "Gold Price on 20 December 2026 - Gold Price",
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBOd1NGYlh1Q1hsM3RvTUhGSEttTEVDclFTbm1LZWxHdEZQTy02ZW50LTdUd0N1UnJsX3FVM21XQ3M0ZjgxZTJkUHBnZTE0R2hMRXRvSWJfVktrbmhHNkE?oc=5",
     "time": "2026-12-21T03:09:10+00:00",
@@ -166,9 +173,9 @@
     "event": false
    },
    {
-    "title": "Gold price in India: Rates on December 21 - FXStreet",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNX0RSMjBzMkJqRWRvWGllWjM4UXR4YzJpZnp5Qy1pUjVGRk1HMWNLejBaN2VoTTVJLWoxRS03blNkSDNWTmFYNUFiZHU4N3E1QmZTS3VWWEE5a0lPZS1UY1FzNC1YQ3lTQ2dBeVB5enVPZGJKN1JNSGVxUnRzRGt1YnlVb0VKRG1NalY1RUp0ajNsT1NGa0tuRnlOeGoxUmNQaUVwSXlR?oc=5",
-    "time": "2026-12-21T04:37:05+00:00",
+    "title": "Gold Rate Today in India, 21 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oS1doakpSUWg2blRCZGtNeWp5UXFadUo5cVZtTzd5bzBsdHNnUHlsTG9KVEN5UGVMaENmNVNDSGxrVmVLaHgtYWRPeEE?oc=5",
+    "time": "2026-12-21T06:30:55+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -180,16 +187,16 @@
     "event": false
    },
    {
-    "title": "Integra Resources: $1.4 Billion Of Gold Projects For A $300 Million Value - Seeking Alpha",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPb3VBQUNwNWk3VFpYLTdxSUoxOFAxazlSY1ZYMzZyeUtvYnc2RGpfU0RWMURNR2xselhzS0VKbnpfa0lQWWpsOTh4NWV6bV9mOHVRSG0yOVk5RU5Zcks1RTFoRmlfMC1HZUtKd1I5MTN3WW1xM0JTbXAtWjAzZ2UxZWxPdEFBdjFRZURaTW1STnVXaGQwV1dobTVTNHhJbEhYOTNjZEZIVkhfdmZfNmhQWA?oc=5",
-    "time": "2026-12-21T04:46:07+00:00",
+    "title": "Gold, silver prices today, 21 December: Check retail rates of 24K, 22K, 18K gold, 999 fine silver\u2014Chennai, Mumbai, Delhi - Livemint",
+    "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQeXV2YzN4M3l1b2g2ejNFSjI1QUpCVnZ4RTNkazJRZEc3QnpIbzBoVGI2MHFzSnY1a1NXOTNQZzBBekVoSEI5eWFPZzNRZl9OWXpGMDkyMmNfcmhxaklOd1hYak5GcFl3Ym4tZndCU2hoN011dXNJRklxWHppb0tJNU9ONGJpS0lRc1k3V0Y2enNvREpOdjgwTHpwZDdZc0F6b2k3ZWhaZWttVElhU2txN2N5Y2JLZ1dtYlNLOTNlZlFBRFZHWVc5anZxN1ZXWXphRGJLcHR4RE53YUNNVV9UcUhUcDU5bUJObmdRTFZ3Y0hxeUZYU1VkVUNKSjhNV0XSAYQCQVVfeXFMUGhldndfYmdNaU9ZdVdtN1ZSUWo2Nm9RUHd3LVpTdWY5anFuZVYtRld4S2dEUVhRTDJZMUJUU1RXaU9LSFNYQmxFTGVJLTNQVXVLVkotcWlBTnhubGJBazBiSmlpcW16M3hZQzQtQVhqUmRYWDlVbXpMX3kwd18tM3ZjRVN5eER6dFRxWk5ubTJoVDgxNnpPVzVwRWd4bmloUkR6cGRvZ1R2T0RZR01MMTB0eHVLdjhvX3ZDa3h1UTR3aUxDUXZxamJBZl9BQ2Z0UnFXNkhRYlpvbm1XZnJ5cFdlZjlqbWxmSTJ1YXFET1IybWllNkFSYnAwem1nVGpoWGVPZUg?oc=5",
+    "time": "2026-12-21T05:20:35+00:00",
     "sentiment": "neu",
     "event": false
    },
    {
-    "title": "Gold Rate Today in India, 21 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
-    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oS1doakpSUWg2blRCZGtNeWp5UXFadUo5cVZtTzd5bzBsdHNnUHlsTG9KVEN5UGVMaENmNVNDSGxrVmVLaHgtYWRPeEE?oc=5",
-    "time": "2026-12-21T03:31:01+00:00",
+    "title": "Integra Resources: $1.4 Billion Of Gold Projects For A $300 Million Value - Seeking Alpha",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPb3VBQUNwNWk3VFpYLTdxSUoxOFAxazlSY1ZYMzZyeUtvYnc2RGpfU0RWMURNR2xselhzS0VKbnpfa0lQWWpsOTh4NWV6bV9mOHVRSG0yOVk5RU5Zcks1RTFoRmlfMC1HZUtKd1I5MTN3WW1xM0JTbXAtWjAzZ2UxZWxPdEFBdjFRZURaTW1STnVXaGQwV1dobTVTNHhJbEhYOTNjZEZIVkhfdmZfNmhQWA?oc=5",
+    "time": "2026-12-21T04:46:07+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -201,13 +208,6 @@
     "event": false
    },
    {
-    "title": "Gold prices edge higher as investors await Fed policy outlook - Mining.com.au",
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVTRmVHVxSG54NGZKdm5VRXZrT3pzazlzZzViVWFMcVlOM2hCWGR3aWdtQlhNZEdrYUtSSVR6eHkyb2tHQ2d3Vzc5a1BGbm1SUi1QR3RVaDN2U2I3b0pvbnFvejZ0dGVSMi1IQkdXVWJUZ3U2LVNfb1p6bnIxbzd1b2dyZkZONjdlWUJ1Vg?oc=5",
-    "time": "2026-12-21T06:30:20+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
     "title": "Gold futures could fall another $37 and Santa's worried. Why prop traders should worry about the first $3 - investingLive",
     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZFFzekZsa0pUUWMyZzJhQjZmN2NoTWwwLW9lQVNOWkhHTm1EUnpsZzYxazEyVFF6UmxmMzJ2NkFhZ1EyMHhxaWlBbUg3M1ozd0lhN2s1VkpoX2VSMTNJMC1IcUV4Y1d5dVc5NUlmcDdUcGxETHRhNFdVcnEzOEtuWEphOUhESGhGM0pkM1Rwd3hoLVpzV2IxdE8wOXE0aWRRVVlSa0w2R0s0Y0txTVZUZlU0b1N0XzB0eE4xRzJuanVoV0Q5RlF6TVloVDlGTGZjSk9Cd0xYWjQ?oc=5",
     "time": "2026-12-21T07:00:11+00:00",
@@ -215,9 +215,9 @@
     "event": false
    },
    {
-    "title": "Gold Price History Macro Cycle Analysis using 12M Candlesticks for TVC:GOLD by LevelsBySBT - TradingView",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUzVQVTd1LWVzdVhsbzZfdlBIM0J0U0dRSXNNM1VOUzBSNy1JTWpPLXllcUpCdlJUVE9LY0c4ejNXR3VheHJvWGNGbVVFRUdJcUVOc3VOaHNtTWdod0dWRE1DOGFwZVhDVmc2VE5sdFBEbnNBRDJtUEpHLUJkc2RIZzZVeFpiMDFuMUN6VF9hOW4zc3c3ZVF5YTlPMFVkWVZKc0FkcDRBZmpmbXVzRE1paQ?oc=5",
-    "time": "2026-12-20T19:05:15+00:00",
+    "title": "Gold prices edge higher as investors await Fed policy outlook - Mining.com.au",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVTRmVHVxSG54NGZKdm5VRXZrT3pzazlzZzViVWFMcVlOM2hCWGR3aWdtQlhNZEdrYUtSSVR6eHkyb2tHQ2d3Vzc5a1BGbm1SUi1QR3RVaDN2U2I3b0pvbnFvejZ0dGVSMi1IQkdXVWJUZ3U2LVNfb1p6bnIxbzd1b2dyZkZONjdlWUJ1Vg?oc=5",
+    "time": "2026-12-21T06:30:20+00:00",
     "sentiment": "neu",
     "event": false
    }
@@ -247,7 +247,6 @@
   }
  ],
  "series": [
-  3736.2,
   3721.3,
   3714.9,
   3705.4,
@@ -269,9 +268,9 @@
   3710.6,
   3715.7,
   3743.0,
-  3741.8,
+  3742.2,
   3749.0,
-  3743.9,
+  3743.7,
   3742.9,
   3743.7,
   3760.0,
@@ -283,14 +282,14 @@
   3729.4,
   3731.4,
   3722.5,
-  3714.6,
+  3714.4,
   3711.1,
   3701.7,
   3712.5,
   3732.1,
   3730.0,
   3705.1,
-  3692.4,
+  3692.9,
   3684.3,
   3685.0,
   3689.4,
@@ -305,7 +304,7 @@
   3724.9,
   3717.6,
   3717.8,
-  3729.2,
+  3729.0,
   3721.0,
   3725.8,
   3722.4,
@@ -322,7 +321,7 @@
   3724.9,
   3715.5,
   3721.9,
-  3708.2,
+  3708.0,
   3708.6,
   3710.9,
   3709.2,
@@ -334,14 +333,14 @@
   3669.7,
   3676.5,
   3678.9,
-  3660.9,
+  3661.3,
   3665.5,
   3637.6,
   3644.3,
   3641.7,
   3654.0,
   3666.2,
-  3677.9,
+  3677.8,
   3676.5,
   3679.1,
   3675.2,
@@ -350,8 +349,8 @@
   3698.1,
   3695.3,
   3695.8,
-  3697.9,
-  3699.6,
+  3697.8,
+  3699.5,
   3697.5,
   3697.2,
   3696.6,
@@ -360,7 +359,7 @@
   3695.2,
   3686.9,
   3690.5,
-  3699.4,
+  3699.5,
   3727.8,
   3728.7,
   3733.7,
@@ -370,7 +369,7 @@
   3719.4,
   3723.3,
   3698.0,
-  3696.0,
+  3695.8,
   3690.8,
   3689.8,
   3690.1,
@@ -383,19 +382,20 @@
   3655.0,
   3650.8,
   3655.6,
-  3665.4,
+  3665.7,
   3672.9,
   3672.9,
   3671.9,
-  3665.0,
+  3664.9,
   3677.9,
   3691.8,
-  3703.2,
+  3703.1,
   3688.5,
   3668.5,
   3675.1,
-  3671.4,
+  3685.1,
   3676.1,
-  3670.6
+  3670.6,
+  3668.4
  ]
 }
