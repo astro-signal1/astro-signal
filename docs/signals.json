@@ -105,10 +105,10 @@
   "edge": true,
   "optimized": "2026-12-20T01:47:25.326919+00:00"
  },
- "updated": "2026-12-21T14:55:40.888396+00:00",
+ "updated": "2026-12-21T15:50:37.033632+00:00",
  "demo": false,
  "symbol": "GC=F",
- "price": 3644.9,
+ "price": 3642.0,
  "status": "active",
  "session": {
   "filter": true,
@@ -134,7 +134,7 @@
   "net_pips": 586
  },
  "news": {
-  "score": -0.08,
+  "score": -0.17,
   "event_risk": false,
   "items": [
    {
@@ -173,6 +173,20 @@
     "event": false
    },
    {
+    "title": "Gold Price Outlook December 2026 After the Fed Hike - GoldSilver",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaW84c2RKN3RGd1JBRDU2akhNRWxWVGkwaXEzcHFSV252XzVjN3BDY2ZqVDlwdWE1X19SNTFldzdCT19fdzdOM3djZkV0T1pRVmhCOHdMMDNzTUpTaVJFbFJtcDZULW9STXhoOTFDaFBuN1AxemhIM2EzbVhlN3VSUUhtRQ?oc=5",
+    "time": "2026-12-21T15:18:56+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "He Moved Half His IRA Into Gold at 66. The Allocation, Not the Gold Price, Was the Mistake. - 24/7 Wall St.",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRzc2OFYxdzRuYUlUOUhBY092bElkWk1HWjlzMW1NWURlMERUMlFBaGN3STloTXZPT0pteUdPZFVEc2xZZHBNTUU5MDR5R3Nqa2VJUGQ1YmFUUDJtcXFPMmE0alhoYzBBMFZGOWsyTUFnaTBkTTRRdWY5cGo0TTFDU3Z2Y2xIM3VSXzJNdzB2SXp2azI5OFI4Sy1KOEtISGRjeDJHcV9MeUxSaVBwQ3pSbm44YXRnc0RyM0VGTmVnTEJ6VmVyOUZ4Y2YzaG5yY1pLR095bA?oc=5",
+    "time": "2026-12-21T15:00:00+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
     "title": "Gold and silver prices ease as Treasury yields breach 5%, investors await PCE data \u2013 Kitco AM Report - Kitco",
     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNc3NJallGVFRBQUp4cmoxMGpHbE4yV3A2U0lMQ2V6WWIzVkJ0UEhRY0sxaXNSN1dvcWdCcGx2Mm9LMHM5UkZkZjkxVE5qd3A2RlNHX0RXTExUTVQ5RzZpTDRRR2pqQjBvQ2QxZFpvOTAzUlRlVHE0TGxBajRtWjZGVXlZbC1JOGN5Y2tDSWEteTlnRk9mdEIwcFdSbnM0dWtYX3B6cGpBX1BWMmY1d3ZpUEtVVEIzb3ctRlE?oc=5",
     "time": "2026-12-21T13:49:27+00:00",
@@ -180,10 +194,10 @@
     "event": false
    },
    {
-    "title": "Gold price today crashes, bullion experts make projections for 2027 - The Economic Times",
-    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaE52ZWxJLVotdlA4eG9ua2ZJV3dNQkhab1R0c3lsamJCcXF2bmhRSUtOY1h2QzE1VGVJcE1jd1ZIRzNhSlpOa0hPZVl5VDVVNC1CaVVRdUtVY3RyUGJ5eDNsMXBMcl9fMDM1SEdPVzRRaWl5TTVhM3NDcFNoVlhHUGlmR2NsQjBaemkwNDFIekZkelZPUGVYc3QtZG1SSHRxSUttWFd1bUdjM25IVk91QVNza3JEYkRvZ2VtN19yNTJxZVhwanZuUF9ZX1pZUFRE?oc=5",
-    "time": "2026-12-21T14:32:47+00:00",
-    "sentiment": "neu",
+    "title": "Gold Down As Global Rate Hikes Continue - Canadian Mining Report",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeFZDaEFXT3ROQnBCMmVmSkJMSHdLZXJsUVpUZ1dfZUFYbUF2Q0ZLTTIzQlptb3BsYzN3N3lUOWg1N1luYWpKM21BRjd4UlgyVGpxQ0daQ1FKQnB3V2lxSHBVbjd0aUh3S0V5WDZvVkp3U21xRE5Jblp2OUdkSzU4M3ZuSnZaVlAwb2RLWU1hWHBzZw?oc=5",
+    "time": "2026-12-21T15:16:36+00:00",
+    "sentiment": "bear",
     "event": false
    },
    {
@@ -201,23 +215,9 @@
     "event": false
    },
    {
-    "title": "Gold Price Today $3,656: Second Weekly Loss on Fed Hike Bets - FinanceFeeds",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZ0tpck5qUkktV1FhQnBjRFA5V1pRdEVnbUszSnlZZ19ZX0dDSExIdzNHZmpiRWpCQ0ROcTRfR0Q1LUdhallsV21oN000RGpfaHNLZ2JUaXRpckI1Q0pHaFhhaFdFLUVLVzlJb2VDNUZBdWdZV3I3TDJGUGE5MHd2ZEtFWGVDSWNTZFVYaHVqM2NtOERMV1JLeWV6Y0tqVlFza3RzQWJpaFBKTHc?oc=5",
-    "time": "2026-12-21T06:50:47+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Gold Price on 20 December 2026 - Gold Price",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBOd1NGYlh1Q1hsM3RvTUhGSEttTEVDclFTbm1LZWxHdEZQTy02ZW50LTdUd0N1UnJsX3FVM21XQ3M0ZjgxZTJkUHBnZTE0R2hMRXRvSWJfVktrbmhHNkE?oc=5",
-    "time": "2026-12-21T03:09:10+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Gold outlook: XAU/USD stays under pressure as the dollar extends its winning streak - Forex.com",
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcHlDamVzT2xYNmM2NEdFWF9GdUhNTUxXX3BTWlgxd3E4X0tFTm1aakVBWVpWdGNScEdLY0EycXRSRThFcV9uQzZ6Ui1hN0JOT3hhZDlUdVFMSWF2Qm5Sdkk5VDVBRUhsRGZ6SzJfQjRVRzIxZnowUnNJWVJUZ1NJeG9HdV9VX18zbmtYQkpxNFN2U3lXNEZPSWVGczlOdXlSZGtpS0dqaWRTWW1Hb0tZbzk0a2lZS056NGdKeEtFUktZWnE2?oc=5",
-    "time": "2026-12-21T13:34:42+00:00",
+    "title": "Gold Price Searches Top 7M a Month, iFOREX Data Shows - FinanceFeeds",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRGNVUkFDZXhlMWN6dUkxUjJNUmt0eE9rQlpYNWlYV3dfRmxuSU94T3paOFk5YlRjSmRfMTJ5ZlhZMUtGV1VUdVhEWGhtUUNHLWV6WUxERDI2YXFGOTl6VXVhTmJZanhWU19CVjB5RkNjUWxEQzFJVkNvSVVfbmhENmE2dVJsRy0xOHNSUTNPbjNzb2tWcVhHWUYyLWR5SlFyQV9IN3JabDc?oc=5",
+    "time": "2026-12-21T15:29:34+00:00",
     "sentiment": "neu",
     "event": false
    }
@@ -247,7 +247,6 @@
   }
  ],
  "series": [
-  3667.5,
   3666.9,
   3672.5,
   3673.7,
@@ -262,9 +261,9 @@
   3710.6,
   3715.7,
   3743.0,
-  3741.8,
+  3742.2,
   3749.0,
-  3743.9,
+  3743.7,
   3742.9,
   3743.7,
   3760.0,
@@ -276,14 +275,14 @@
   3729.4,
   3731.4,
   3722.5,
-  3714.6,
+  3714.4,
   3711.1,
   3701.7,
   3712.5,
   3732.1,
   3730.0,
   3705.1,
-  3692.4,
+  3692.9,
   3684.3,
   3685.0,
   3689.4,
@@ -298,7 +297,7 @@
   3724.9,
   3717.6,
   3717.8,
-  3729.2,
+  3729.0,
   3721.0,
   3725.8,
   3722.4,
@@ -315,7 +314,7 @@
   3724.9,
   3715.5,
   3721.9,
-  3708.2,
+  3708.0,
   3708.6,
   3710.9,
   3709.2,
@@ -327,14 +326,14 @@
   3669.7,
   3676.5,
   3678.9,
-  3660.9,
+  3661.3,
   3665.5,
   3637.6,
   3644.3,
   3641.7,
   3654.0,
   3666.2,
-  3677.9,
+  3677.8,
   3676.5,
   3679.1,
   3675.2,
@@ -343,8 +342,8 @@
   3698.1,
   3695.3,
   3695.8,
-  3697.9,
-  3699.6,
+  3697.8,
+  3699.5,
   3697.5,
   3697.2,
   3696.6,
@@ -353,7 +352,7 @@
   3695.2,
   3686.9,
   3690.5,
-  3699.4,
+  3699.5,
   3727.8,
   3728.7,
   3733.7,
@@ -363,7 +362,7 @@
   3719.4,
   3723.3,
   3698.0,
-  3696.0,
+  3695.8,
   3690.8,
   3689.8,
   3690.1,
@@ -376,14 +375,14 @@
   3655.0,
   3650.8,
   3655.6,
-  3665.4,
+  3665.7,
   3672.9,
   3672.9,
   3671.9,
-  3665.0,
+  3664.9,
   3677.9,
   3691.8,
-  3703.2,
+  3703.1,
   3688.5,
   3668.5,
   3675.1,
@@ -396,6 +395,7 @@
   3661.2,
   3660.3,
   3655.0,
-  3644.9
+  3644.9,
+  3642.0
  ]
 }
