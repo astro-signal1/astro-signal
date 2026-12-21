@@ -1,6 +1,44 @@
 {
  "history": [
   {
+   "id": "2026121808",
+   "side": "SELL",
+   "entry": 3683.4,
+   "sl": 3697.24,
+   "tp": 3641.89,
+   "sl_pips": 138,
+   "tp_pips": 415,
+   "score": 80,
+   "session": "Cambodia",
+   "news_score": 0.0,
+   "bar_time": "2026-12-18T08:00:00+00:00",
+   "why": [
+    {
+     "ok": true,
+     "t": "Trend agrees (50 average vs 100 average)"
+    },
+    {
+     "ok": false,
+     "t": "50 average has sloped the same way for 20 candles"
+    },
+    {
+     "ok": true,
+     "t": "Momentum agrees without being stretched"
+    },
+    {
+     "ok": true,
+     "t": "Price is near the 50 average, not chasing"
+    },
+    {
+     "ok": true,
+     "t": "Gold has moved enough lately to reach the target"
+    }
+   ],
+   "status": "sl",
+   "closed": "2026-12-21T00:00:00+00:00",
+   "result_pips": -138
+  },
+  {
    "id": "2026120413",
    "side": "BUY",
    "entry": 3732.9,
@@ -39,42 +77,7 @@
    "result_pips": 724
   }
  ],
- "open": {
-  "id": "2026121808",
-  "side": "SELL",
-  "entry": 3683.4,
-  "sl": 3697.24,
-  "tp": 3641.89,
-  "sl_pips": 138,
-  "tp_pips": 415,
-  "score": 80,
-  "session": "Cambodia",
-  "news_score": 0.0,
-  "bar_time": "2026-12-18T08:00:00+00:00",
-  "why": [
-   {
-    "ok": true,
-    "t": "Trend agrees (50 average vs 100 average)"
-   },
-   {
-    "ok": false,
-    "t": "50 average has sloped the same way for 20 candles"
-   },
-   {
-    "ok": true,
-    "t": "Momentum agrees without being stretched"
-   },
-   {
-    "ok": true,
-    "t": "Price is near the 50 average, not chasing"
-   },
-   {
-    "ok": true,
-    "t": "Gold has moved enough lately to reach the target"
-   }
-  ],
-  "status": "open"
- },
+ "open": null,
  "params": {
   "sl_atr": 1.0,
   "tp_atr": 3.0,
@@ -102,14 +105,14 @@
   "edge": true,
   "optimized": "2026-12-20T01:47:25.326919+00:00"
  },
- "updated": "2026-12-20T23:41:38.168976+00:00",
+ "updated": "2026-12-21T01:27:11.796218+00:00",
  "demo": false,
  "symbol": "GC=F",
- "price": 3677.9,
+ "price": 3703.1,
  "status": "active",
  "session": {
   "filter": true,
-  "now": null,
+  "now": "Cambodia",
   "windows": {
    "Cambodia": [
     "Asia/Phnom_Penh",
@@ -124,20 +127,20 @@
   }
  },
  "live": {
-  "closed": 1,
+  "closed": 2,
   "wins": 1,
-  "losses": 0,
-  "win_rate": 100.0,
-  "net_pips": 724
+  "losses": 1,
+  "win_rate": 50.0,
+  "net_pips": 586
  },
  "news": {
-  "score": 0.0,
+  "score": 0.08,
   "event_risk": false,
   "items": [
    {
     "title": "Gold Price Forecast: Strong Dollar Raises Risk of Another Selloff - FXEmpire",
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNR3dUY3l2NDh1M0ZUOEppaDkzdUVfZjJKN0k2TXhjaXdKY09JMlI1c0daMnpGdUIyWElfdjdmN1MyWFJac0dlYzVLbFVWX1dxWUMyUThFTTFIZWNoOW1vbktMaDNUVzAxWWtna2owT1dLSi16X1p1VDFTQVRFZ2lEekRZU1ZHOEQ4WW10bThqc2thRG1CSTJLdlJoUERDU3V3QmMwVV9tWjk4Ym5DaXF4a0dORlJydw?oc=5",
-    "time": "2026-12-20T23:06:11+00:00",
+    "time": "2026-12-20T23:48:30+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -170,9 +173,23 @@
     "event": false
    },
    {
+    "title": "Horizon Gold targets Q2 investment decision at Gum Creek - ICYMI - Proactive financial news",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNktTZU9BbVI5Yzh3cUlyUHlsR0hmT3hGak81dS1XOElDRVlLeDMxdGhkWUthWTRFSmdYOG9kRFRDVHBXUnlkZG03aGw3UXc2SVlTSFYwRk9vTjNaNHVRcElJT1VCS3hMMHduOHhzbHB3NU5vNDl3SHprWGZKX1FnblgyQmxHNGpPNm5hNGRsVWpuUk4zWjdubE5TMl81WTROc05TZGFzSjdzclozNzF6NEZGdzNSb2oyaXotU1M4Q05FZnlKRDY5eERlbi1fdw?oc=5",
+    "time": "2026-12-21T00:40:00+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
     "title": "What to Make of the Rise in China\u2019s Gold Buying - Robin J Brooks | Substack",
     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBQVS10VUxNX3lJZi10WFRZbEFEX1lUWUtOMzdaQVVyeXp0cHFKanNDT04ycktvSlh0ZzNSSmg4Zmo1MFladlVhU3VlY2dvMVFVYUpRMHI2YWFNZVgzcFFTSjhhd1BSbGZXdDR3TnNGYTBHMkRqREVjSFJR?oc=5",
     "time": "2026-12-20T10:01:47+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Why unhedged gold miners cannot afford to time the market - Mining.com.au",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE80MFRhZURxWGoyVzRDQ1FrRlRSZ3Q4OFVYNWRJY1Y2OVphOEhUOXFSdnRtWTZrN3lZczhGWk1CaUdGcU9OZ3B2My0yRndsY1F4OHNGVlRfQkFuTVlPa1I3ZmwxRGNyY05uRzY5aUl3YkpMV00?oc=5",
+    "time": "2026-12-21T01:09:31+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -191,31 +208,17 @@
     "event": false
    },
    {
-    "title": "Gold Price on 19 December 2026 - Gold Price",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBVSkpsMk1CTlFxTnk3YXpIcWU1VVhlOVBrOG1MV0hxaVRVUjBaX0Z6XzVSYTlNSnR6UkVfR3dPd1dOREk4Uko1dVZTR3ppUVlzZUwzNE1vWFlEN1g3UlE?oc=5",
-    "time": "2026-12-20T03:43:42+00:00",
+    "title": "Billionaire Ray Dalio Called Gold \u2018Risk-Reducing and Return-Enhancing\u2019 in 2019. $100,000 in Gold Then Is Now About $252,000, and It Barely Slipped in the 2020 Crash - 24/7 Wall St.",
+    "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNbEhiR2JsZmJSX2tSbUJ6WmI5cnBqS3liRE14MWRpeDJSVFpNaHJMRW41M2FVVVk2Q18tUGdQc1ZpZDAwLU1oVWdOUlBiSG1sQmFNWi1VUTZvSXZuNXJfVGdVT1MtTUhlSURQT1AyM01mM01mZDlOa3ZEOV9OcHJhOUlmS21FSFhycEZYcURlbGl5X3B4SkhBTVFYR2xGMVAxNF83UUtCd2hRQlQ2a1Z3a3ZQYXZYYWFTV0VqY3lWRDZ5S082dEY4OUp1UVo1SjZDTFRYbXFjU012TEhlbG5POTI1V1FoN0lGRmpzTzM3dDB5SWM3YmM3SzRSU2ZjWEU5TXJlRDh1WWluSXBXdFlQWmhJMW5JQ3R3bmNXNURPTnNfRnJVWmxuR2F1S0t6SXZu?oc=5",
+    "time": "2026-12-20T23:44:00+00:00",
     "sentiment": "neu",
     "event": false
    },
    {
-    "title": "Central Banks Own Tons of Gold. Should Your Retirement Account Own Any? - 24/7 Wall St.",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVG9lYUxJNzhLRzY5czlVOEdDaklWa3c3WVlmX0hJMTNMMmpWR2IyNDA3c2d4ZWVPNkVTM0YtTDdUWWxUbklKamcxbmFUOVhfQXNOYldjTS05SzU3MTRmYXVPaXZCcjRJaFBPQkNFZlY5dFk5aDR1ME43M0Vzb09QSVdsZWNzVVJHcGZmSUVhRXNUT1MyTTdNRGhZTl93RnpjakpOT3Z2S2dSRVJqbUxoVnlfS096OS1sTWE3QQ?oc=5",
-    "time": "2026-12-20T15:00:00+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Gemstones losing lustre in China as investment assets, but gold still shines - South China Morning Post",
-    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQM25TWEdzMTg5T3NtOGZ5dnB2Y0VnOEc2Ymp4Q1VjSXk1N3Y2MEgwNlhuU01SbGVqbjVOdXg2RHdPazRMSlctVWl1dDVpSFI1amFkQTdycTNQRG9VbUZ0Uk1weXF0VHlQb2xmTFNFb091NHZjOXEyamc5UDRHcTZWdDdKdjBDNGZLRlNxdnM1S21XWUFHLWFtMUZjVEY5ZU5Xd0lieDZyNUtSWHliVE1Fa2FmUlR4UEF3cUJLTFdaNk9xT3BqcWhKTUlSMkF5QdIBzgFBVV95cUxNUExITlp6Mmc4OGlCTjNnNFE3QlA0Wjg2SGpTMWRfY1RLZmtZeWwxUUNNTEx1MnR3MVFSaVJZbzVjOHFKMmtiaVJFWjVHVDlOYVg2c3J6ZHhTUmtnRDFoZE1XbUlmTi1NazkzLU1WYV9Fam1fOXJoNV92SnFGNGtydlppbG9JZGRJLS11U3RGeVg1eWQtTzhEdzQ5a0JWbDZ6YlNFMGhXYUpkYjBGeWcwcUZTdUh2Q3hXRzdwRUtyTXF2S01WSE5YcVBfajcwZw?oc=5",
-    "time": "2026-12-20T12:00:07+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Gold, silver prices outlook: US inflation data, Fed signals to keep bullion volatile next week - The Times of India",
-    "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQQ2NCZHo0UWhmUWxkanRjWXZ2bUpwblpzd0dWUERYcjhDM0dxTzcwRy1LZ1ZRTVVYOWNUaVlCc21tVTZyZ3BmNXExSnFxTjdyUXFhZnE3d3B6VEpFTjNld0F5VEJoNWFkWmxOOWJPajJWTnlYZUJDSGJsazUydlpRVmpya3JZc0M3YXN4eXNmLVc3QzhFdFNyR3Zpa29sR1llZFZmd0tzaC1lbnAwNUlrTy1FTVhNdVFLTG9JZ2E4dl9xQm5WNGtjMEt2dW5wY091aHlHSHR4ckVMVnNJRThwZXd5blJnelRpcndYbmY0eXVGRjBWV0c2SFhOQlU1UFJZa1VnX000V3nSAY4CQVVfeXFMTWg2S19QQmJ3R01OQWpDS09PTUxSZ0JlcDNza0ExNWx1Q0dacURsTVlIRzRmUTFnOFctRHcwZXZMVE1qZmZ6QzVuOHd2OVlScFg0ejNzYzZBN29YOFN6Q3FrTXk1Z1E4WHdVdTRoTE9lNFR2N1dIMGNuSjhpVDEzVmR3cGhkNXFaZTF1U0x0eWoxQVZjb0tCaExrQ2RoVEVGa0lDWUdlUGVtVkdweVhjTmtFYUlZUURZdy1UN1BmcVZ1Ukh4OS1GeGxHQjlZeUticXJzNnJrclU2WU1rT0FQLXN6TDNxUC1WenRxN1hkcjktVVlBeXE4SEdpMEFjSERTTVkzVTNBMy1ta1RidHBR?oc=5",
-    "time": "2026-12-20T12:23:00+00:00",
-    "sentiment": "neu",
+    "title": "Gold rises above $3,650 on softer US Dollar, traders await key US inflation data - FXStreet",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPR0hBZW9ELWJPbWw1aUhuQjNhWkY3WmlZVHZBOGtsbmhJdGcyUjFjcGw4WFlkdUNTcndwdl9JaXE5MEdCNG8tdUQ0Rl95bDBnNk40UElURk1XQ1V0dVN0UHV2a2dfNHlIbGYwWGp5WnU4YXFhYWowUjdpbERQZ2x2bTJkaWFUZEYyeng3ZEhjMU9veWZaUTlyZ3FSOWFGek1OMEJrV2VuSzhMWllRUHN0ZWpHVUJSOTdWb2lLbzVR?oc=5",
+    "time": "2026-12-21T00:54:37+00:00",
+    "sentiment": "bull",
     "event": false
    }
   ]
@@ -231,7 +234,7 @@
    "t": "50 average has sloped the same way for 20 candles"
   },
   {
-   "ok": true,
+   "ok": false,
    "t": "Momentum agrees without being stretched"
   },
   {
@@ -244,8 +247,6 @@
   }
  ],
  "series": [
-  3801.3,
-  3804.4,
   3799.8,
   3806.1,
   3788.8,
@@ -393,6 +394,8 @@
   3672.9,
   3671.9,
   3664.9,
-  3677.9
+  3677.9,
+  3691.8,
+  3703.1
  ]
 }
