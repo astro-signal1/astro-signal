@@ -105,10 +105,10 @@
   "edge": true,
   "optimized": "2026-12-20T01:47:25.326919+00:00"
  },
- "updated": "2026-12-21T16:48:38.205652+00:00",
+ "updated": "2026-12-21T17:43:30.654972+00:00",
  "demo": false,
  "symbol": "GC=F",
- "price": 3646.9,
+ "price": 3644.6,
  "status": "active",
  "session": {
   "filter": true,
@@ -134,20 +134,20 @@
   "net_pips": 586
  },
  "news": {
-  "score": -0.08,
+  "score": 0.08,
   "event_risk": false,
   "items": [
-   {
-    "title": "Gold falls on hawkish Fed rate outlook ahead of US inflation data - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzMxdUZabDhHRUlxMG4wWTI1d1Q2UzRyZlRPSnozakFyRjZ0cHI2Zm5Bakc4dFdwU0JnNGFEYjlvVmVUM3c5THlWdUhiTDh3NjFkYWJuU0R5WVR4U0I4SFJlQTN4dFVFQTNRVEEzMDRWcE9USW1FdnEyT09kZ2tmQy1pMlBnZmJXNXo5QmxsWnFtX21td0V4NE4tMkFUTnpqMFE?oc=5",
-    "time": "2026-12-21T13:18:25+00:00",
-    "sentiment": "bear",
-    "event": false
-   },
    {
     "title": "Gold Price Struggles as AI Rebound Risks 'Sudden Stop' - BullionVault",
     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPODJvbHhCemdfMTdGal9LQ0ZXN0VoYXMxdzY5ZlpMR21IV0V4OHVIMi12aVFpSmZGVWtOLUZTcUtxZkFhR0c3MWxFODhWamtWajFKMjZNRUw2T1BZd0oxWm9oOV9ZRnIwVnhfVXlaMkdkd3hBTFVSV2VVSWRoT056THYycmFsZG5EcnRyRg?oc=5",
     "time": "2026-12-21T13:33:42+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Current price of gold as of December 21, 2026 - Fortune",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5lMEJoTm5Oa3cwLXNCWFRacTcyTkx4dTJWcEw2TGx0MmtjTHRuMUthaEZ4dkxJWVJKdEVFQnh2Q3NCb3JReDIzSEFpOThIR2RtbDk1UmJ3SWVqaFo1U1BZUnE2eWFrb0k4OUl0TEJR?oc=5",
+    "time": "2026-12-21T16:53:00+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -166,9 +166,9 @@
     "event": false
    },
    {
-    "title": "Gold prices today, Monday, December 21, 2026: Gold prices down nearly 16% year over year this morning - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNeTBUQ2Q2a1ZjT3B0RzVJSDRieTV0TXg3M3ZvUDlIdTZnRlNPREhtVXFKSUpocHpuV2FhZVJNNldzNEVndUNpVlVWVVFoS0lReU4xZUc0bmlCMmJSSUp6aG9qSFFQRU5WMjAyRnNQSEc4akRyVW5WV3FVb1YxbmROUUVFeE9EQnNzSFFCLWRvV0JJQ0RqWHFleHN4WWw1TTFzS3NGOHI4Y2hSdFN0Vk80d21MbmRubmJreWx1ZkJLcTZCQmw1bkNKdmhtQVRZSzkwalczV1BWLXpCYXRuSlAxemYxZHNENXdROE5GNG5xMlUyRFdkY09ZdTVkMFBZaXBHaXc?oc=5",
-    "time": "2026-12-21T12:29:19+00:00",
+    "title": "Gold price slips to near three-week low as rate-hike bets lift yields - Mining.com",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWVRqcFQxcmhMQ05HWTBkeVFqc3JVcFNlWWJSUWszN0xQMlRPdzRYMzFfbHNGdGRIYW15TE11Q1JFZVdVLW1IUlJQTjN0Ri11eThrWlVpTXhKak9pTlBtMl9zX21HSnRONmlNX1ZILXBnQ2w3Rm9KNXpxQUgtM0xMX1VsUHM5TF9EUUFXdEJIaURnd1YySXRsdlY3VGMwUQ?oc=5",
+    "time": "2026-12-21T17:19:30+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -180,16 +180,16 @@
     "event": false
    },
    {
-    "title": "He Moved Half His IRA Into Gold at 66. The Allocation, Not the Gold Price, Was the Mistake. - 24/7 Wall St.",
-    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRzc2OFYxdzRuYUlUOUhBY092bElkWk1HWjlzMW1NWURlMERUMlFBaGN3STloTXZPT0pteUdPZFVEc2xZZHBNTUU5MDR5R3Nqa2VJUGQ1YmFUUDJtcXFPMmE0alhoYzBBMFZGOWsyTUFnaTBkTTRRdWY5cGo0TTFDU3Z2Y2xIM3VSXzJNdzB2SXp2azI5OFI4Sy1KOEtISGRjeDJHcV9MeUxSaVBwQ3pSbm44YXRnc0RyM0VGTmVnTEJ6VmVyOUZ4Y2YzaG5yY1pLR095bA?oc=5",
-    "time": "2026-12-21T15:00:00+00:00",
+    "title": "Gold prices today, Monday, December 21, 2026: Gold prices down nearly 16% year over year this morning - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNeTBUQ2Q2a1ZjT3B0RzVJSDRieTV0TXg3M3ZvUDlIdTZnRlNPREhtVXFKSUpocHpuV2FhZVJNNldzNEVndUNpVlVWVVFoS0lReU4xZUc0bmlCMmJSSUp6aG9qSFFQRU5WMjAyRnNQSEc4akRyVW5WV3FVb1YxbmROUUVFeE9EQnNzSFFCLWRvV0JJQ0RqWHFleHN4WWw1TTFzS3NGOHI4Y2hSdFN0Vk80d21MbmRubmJreWx1ZkJLcTZCQmw1bkNKdmhtQVRZSzkwalczV1BWLXpCYXRuSlAxemYxZHNENXdROE5GNG5xMlUyRFdkY09ZdTVkMFBZaXBHaXc?oc=5",
+    "time": "2026-12-21T12:29:19+00:00",
     "sentiment": "neu",
     "event": false
    },
    {
-    "title": "Gold price today crashes, bullion experts make projections for 2027 - The Economic Times",
-    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaE52ZWxJLVotdlA4eG9ua2ZJV3dNQkhab1R0c3lsamJCcXF2bmhRSUtOY1h2QzE1VGVJcE1jd1ZIRzNhSlpOa0hPZVl5VDVVNC1CaVVRdUtVY3RyUGJ5eDNsMXBMcl9fMDM1SEdPVzRRaWl5TTVhM3NDcFNoVlhHUGlmR2NsQjBaemkwNDFIekZkelZPUGVYc3QtZG1SSHRxSUttWFd1bUdjM25IVk91QVNza3JEYkRvZ2VtN19yNTJxZVhwanZuUF9ZX1pZUFRE0gHWAUFVX3lxTE55VnlZa00yc1hqMnRHSU9CSEdwTWJCYUVXYUtiVXNBRy1lTkJsU1ZmQklvMF9yOF9vcTNfTFZ1b2M3aHI1YU94OEFiY2RTU09BVjMwcGx2amlZWVllX0xoaEhDcEJnUHlNbWU5c1cwVllLWWdzZ3BOTHk2Ql9yaWtJZGpDbDBnbEZtWWNyd29iVVZUZ0tZN1hZd3JlS3dnR0VTVUFvRDlSZTVySTJldlkwMVFvZ3FTS3pYUnpacE9Fa0FMQ1FrU0xxcnk4R3V2LUFvWTBDVVE?oc=5",
-    "time": "2026-12-21T14:32:47+00:00",
+    "title": "He Moved Half His IRA Into Gold at 66. The Allocation, Not the Gold Price, Was the Mistake. - 24/7 Wall St.",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRzc2OFYxdzRuYUlUOUhBY092bElkWk1HWjlzMW1NWURlMERUMlFBaGN3STloTXZPT0pteUdPZFVEc2xZZHBNTUU5MDR5R3Nqa2VJUGQ1YmFUUDJtcXFPMmE0alhoYzBBMFZGOWsyTUFnaTBkTTRRdWY5cGo0TTFDU3Z2Y2xIM3VSXzJNdzB2SXp2azI5OFI4Sy1KOEtISGRjeDJHcV9MeUxSaVBwQ3pSbm44YXRnc0RyM0VGTmVnTEJ6VmVyOUZ4Y2YzaG5yY1pLR095bA?oc=5",
+    "time": "2026-12-21T15:00:00+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -201,10 +201,10 @@
     "event": false
    },
    {
-    "title": "Gold Price Slides Toward $3,600 as Bullion Heads for Worst Year Since 2013 - CoinCodex",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNd2xhSGViT3l6WFlfX3Y3SS1ZbFZVcmR0R2Z2aXJOMjVoR0dMb1ViQ3B0X3BlN3VzSlpJX2VzYkc4dG9mcjJuLVJEVndaMEtJYWpPVTY5QzNEN1hzbG42VnZmYlNRVlhhYWZUM1RyTWhLLXdyZlNFTTdSdjd0MldzZVFFYjUyb2wzbGVLd0VpT3JiUTlaWWJXUHNOd2tGVm5mdzJHay1VbzA0UWtmOEE?oc=5",
-    "time": "2026-12-21T15:50:00+00:00",
-    "sentiment": "bull",
+    "title": "Gold price today crashes, bullion experts make projections for 2027 - The Economic Times",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaE52ZWxJLVotdlA4eG9ua2ZJV3dNQkhab1R0c3lsamJCcXF2bmhRSUtOY1h2QzE1VGVJcE1jd1ZIRzNhSlpOa0hPZVl5VDVVNC1CaVVRdUtVY3RyUGJ5eDNsMXBMcl9fMDM1SEdPVzRRaWl5TTVhM3NDcFNoVlhHUGlmR2NsQjBaemkwNDFIekZkelZPUGVYc3QtZG1SSHRxSUttWFd1bUdjM25IVk91QVNza3JEYkRvZ2VtN19yNTJxZVhwanZuUF9ZX1pZUFRE0gHWAUFVX3lxTE55VnlZa00yc1hqMnRHSU9CSEdwTWJCYUVXYUtiVXNBRy1lTkJsU1ZmQklvMF9yOF9vcTNfTFZ1b2M3aHI1YU94OEFiY2RTU09BVjMwcGx2amlZWVllX0xoaEhDcEJnUHlNbWU5c1cwVllLWWdzZ3BOTHk2Ql9yaWtJZGpDbDBnbEZtWWNyd29iVVZUZ0tZN1hZd3JlS3dnR0VTVUFvRDlSZTVySTJldlkwMVFvZ3FTS3pYUnpacE9Fa0FMQ1FrU0xxcnk4R3V2LUFvWTBDVVE?oc=5",
+    "time": "2026-12-21T14:32:47+00:00",
+    "sentiment": "neu",
     "event": false
    },
    {
@@ -215,10 +215,10 @@
     "event": false
    },
    {
-    "title": "Gold Down As Global Rate Hikes Continue - Canadian Mining Report",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeFZDaEFXT3ROQnBCMmVmSkJMSHdLZXJsUVpUZ1dfZUFYbUF2Q0ZLTTIzQlptb3BsYzN3N3lUOWg1N1luYWpKM21BRjd4UlgyVGpxQ0daQ1FKQnB3V2lxSHBVbjd0aUh3S0V5WDZvVkp3U21xRE5Jblp2OUdkSzU4M3ZuSnZaVlAwb2RLWU1hWHBzZw?oc=5",
-    "time": "2026-12-21T15:16:36+00:00",
-    "sentiment": "bear",
+    "title": "Gold Price Slides Toward $3,600 as Bullion Heads for Worst Year Since 2013 - CoinCodex",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNd2xhSGViT3l6WFlfX3Y3SS1ZbFZVcmR0R2Z2aXJOMjVoR0dMb1ViQ3B0X3BlN3VzSlpJX2VzYkc4dG9mcjJuLVJEVndaMEtJYWpPVTY5QzNEN1hzbG42VnZmYlNRVlhhYWZUM1RyTWhLLXdyZlNFTTdSdjd0MldzZVFFYjUyb2wzbGVLd0VpT3JiUTlaWWJXUHNOd2tGVm5mdzJHay1VbzA0UWtmOEE?oc=5",
+    "time": "2026-12-21T15:50:00+00:00",
+    "sentiment": "bull",
     "event": false
    }
   ]
@@ -247,7 +247,6 @@
   }
  ],
  "series": [
-  3672.5,
   3673.7,
   3685.1,
   3721.2,
@@ -260,9 +259,9 @@
   3710.6,
   3715.7,
   3743.0,
-  3741.8,
+  3742.2,
   3749.0,
-  3743.9,
+  3743.7,
   3742.9,
   3743.7,
   3760.0,
@@ -274,14 +273,14 @@
   3729.4,
   3731.4,
   3722.5,
-  3714.6,
+  3714.4,
   3711.1,
   3701.7,
   3712.5,
   3732.1,
   3730.0,
   3705.1,
-  3692.4,
+  3692.9,
   3684.3,
   3685.0,
   3689.4,
@@ -296,7 +295,7 @@
   3724.9,
   3717.6,
   3717.8,
-  3729.2,
+  3729.0,
   3721.0,
   3725.8,
   3722.4,
@@ -313,7 +312,7 @@
   3724.9,
   3715.5,
   3721.9,
-  3708.2,
+  3708.0,
   3708.6,
   3710.9,
   3709.2,
@@ -325,14 +324,14 @@
   3669.7,
   3676.5,
   3678.9,
-  3660.9,
+  3661.3,
   3665.5,
   3637.6,
   3644.3,
   3641.7,
   3654.0,
   3666.2,
-  3677.9,
+  3677.8,
   3676.5,
   3679.1,
   3675.2,
@@ -341,8 +340,8 @@
   3698.1,
   3695.3,
   3695.8,
-  3697.9,
-  3699.6,
+  3697.8,
+  3699.5,
   3697.5,
   3697.2,
   3696.6,
@@ -351,7 +350,7 @@
   3695.2,
   3686.9,
   3690.5,
-  3699.4,
+  3699.5,
   3727.8,
   3728.7,
   3733.7,
@@ -361,7 +360,7 @@
   3719.4,
   3723.3,
   3698.0,
-  3696.0,
+  3695.8,
   3690.8,
   3689.8,
   3690.1,
@@ -374,14 +373,14 @@
   3655.0,
   3650.8,
   3655.6,
-  3665.4,
+  3665.7,
   3672.9,
   3672.9,
   3671.9,
-  3665.0,
+  3664.9,
   3677.9,
   3691.8,
-  3703.2,
+  3703.1,
   3688.5,
   3668.5,
   3675.1,
@@ -396,6 +395,7 @@
   3655.0,
   3644.9,
   3642.0,
-  3646.9
+  3646.8,
+  3644.6
  ]
 }
