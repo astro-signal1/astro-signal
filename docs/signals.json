@@ -105,10 +105,10 @@
   "edge": true,
   "optimized": "2026-12-20T01:47:25.326919+00:00"
  },
- "updated": "2026-12-21T02:54:36.641743+00:00",
+ "updated": "2026-12-21T03:55:46.960448+00:00",
  "demo": false,
  "symbol": "GC=F",
- "price": 3688.5,
+ "price": 3668.5,
  "status": "active",
  "session": {
   "filter": true,
@@ -152,6 +152,13 @@
     "event": false
    },
    {
+    "title": "Gold Price on 20 December 2026 - Gold Price",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBOd1NGYlh1Q1hsM3RvTUhGSEttTEVDclFTbm1LZWxHdEZQTy02ZW50LTdUd0N1UnJsX3FVM21XQ3M0ZjgxZTJkUHBnZTE0R2hMRXRvSWJfVktrbmhHNkE?oc=5",
+    "time": "2026-12-21T03:09:10+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
     "title": "Gold Rate Today in India, 21 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oS1doakpSUWg2blRCZGtNeWp5UXFadUo5cVZtTzd5bzBsdHNnUHlsTG9KVEN5UGVMaENmNVNDSGxrVmVLaHgtYWRPeEE?oc=5",
     "time": "2026-12-21T00:30:24+00:00",
@@ -187,16 +194,16 @@
     "event": false
    },
    {
-    "title": "What to Make of the Rise in China\u2019s Gold Buying - Robin J Brooks | Substack",
-    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBQVS10VUxNX3lJZi10WFRZbEFEX1lUWUtOMzdaQVVyeXp0cHFKanNDT04ycktvSlh0ZzNSSmg4Zmo1MFladlVhU3VlY2dvMVFVYUpRMHI2YWFNZVgzcFFTSjhhd1BSbGZXdDR3TnNGYTBHMkRqREVjSFJR?oc=5",
-    "time": "2026-12-20T10:01:47+00:00",
+    "title": "Why unhedged gold miners cannot afford to time the market - Mining.com.au",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE80MFRhZURxWGoyVzRDQ1FrRlRSZ3Q4OFVYNWRJY1Y2OVphOEhUOXFSdnRtWTZrN3lZczhGWk1CaUdGcU9OZ3B2My0yRndsY1F4OHNGVlRfQkFuTVlPa1I3ZmwxRGNyY05uRzY5aUl3YkpMV00?oc=5",
+    "time": "2026-12-21T01:09:31+00:00",
     "sentiment": "neu",
     "event": false
    },
    {
-    "title": "Why unhedged gold miners cannot afford to time the market - Mining.com.au",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE80MFRhZURxWGoyVzRDQ1FrRlRSZ3Q4OFVYNWRJY1Y2OVphOEhUOXFSdnRtWTZrN3lZczhGWk1CaUdGcU9OZ3B2My0yRndsY1F4OHNGVlRfQkFuTVlPa1I3ZmwxRGNyY05uRzY5aUl3YkpMV00?oc=5",
-    "time": "2026-12-21T01:09:31+00:00",
+    "title": "What to Make of the Rise in China\u2019s Gold Buying - Robin J Brooks | Substack",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBQVS10VUxNX3lJZi10WFRZbEFEX1lUWUtOMzdaQVVyeXp0cHFKanNDT04ycktvSlh0ZzNSSmg4Zmo1MFladlVhU3VlY2dvMVFVYUpRMHI2YWFNZVgzcFFTSjhhd1BSbGZXdDR3TnNGYTBHMkRqREVjSFJR?oc=5",
+    "time": "2026-12-20T10:01:47+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -213,13 +220,6 @@
     "time": "2026-12-20T23:44:00+00:00",
     "sentiment": "neu",
     "event": false
-   },
-   {
-    "title": "Gold price drops, silver price makes uptick | The Annapurna Express - Howl.link",
-    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9FQjBSRTBBU1o1ejMxWUR5MXYxUm15NVc2WVlfNDdNYVl3cWZEVTRWM1VIR1pxUXMtTm1J?oc=5",
-    "time": "2026-12-20T07:11:27+00:00",
-    "sentiment": "neu",
-    "event": false
    }
   ]
  },
@@ -234,7 +234,7 @@
    "t": "50 average has sloped the same way for 20 candles"
   },
   {
-   "ok": false,
+   "ok": true,
    "t": "Momentum agrees without being stretched"
   },
   {
@@ -247,7 +247,6 @@
   }
  ],
  "series": [
-  3806.1,
   3788.8,
   3758.2,
   3758.7,
@@ -396,6 +395,7 @@
   3677.9,
   3691.8,
   3703.1,
-  3688.5
+  3688.5,
+  3668.5
  ]
 }
