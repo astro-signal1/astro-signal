@@ -105,10 +105,10 @@
   "edge": true,
   "optimized": "2026-12-20T01:47:25.326919+00:00"
  },
- "updated": "2026-12-22T07:00:46.710971+00:00",
+ "updated": "2026-12-22T08:09:35.490453+00:00",
  "demo": false,
  "symbol": "GC=F",
- "price": 3610.3,
+ "price": 3613.0,
  "status": "active",
  "session": {
   "filter": true,
@@ -138,9 +138,23 @@
   "event_risk": false,
   "items": [
    {
+    "title": "Gold Price Forecast: XAU/USD Two-Week Selloff Puts Recovery at Risk - www.stonex.com",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOE1TR3RrakpFNzF0Zlc5NU1MT0hrc3cwOVpwdHN1Tk1QYXNzcEtnd0xrdF9qTi1hLXpEWEVPQURsbmpOaEljQnRJSWNtVnM4WFBfZGRIR2t5VzNjaHJzaDFzM3JFQXVrQkhvVV9YeW5oREc1dVoxcjNpRzNZcmh0bmVRSURlM0E1TWpxcmhCcERpY2dJalpBQjZGeFIzc0NjNDc0MjFZQU5iNkE3T0hvSmJqRE4?oc=5",
+    "time": "2026-12-22T07:16:57+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
     "title": "Gold hits near three-week low; US inflation data in focus - Reuters",
     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ?oc=5",
     "time": "2026-12-22T05:56:44+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Gold Price Forecast: XAU/USD looks vulnerable to further fall below $3,600 - FXStreet",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcXpfWnZpb2tPYlF0aVVMaHFRSTNLV19YUWFNVm1SUWptcTZfVjdfbmpiSjhHeG0zcVZsLThmVFBXdGlvazF6dTF0UUw3YVZfZ2JIRGFlVTdiT3p1eVhPNndTU0VjZFZvdFViWU5BenVMbXZVWjdBckJaZ3dUUDhkWDhKUjUzcjZ3RjVRX2F2bUpxWllRQXhNQWpTTDVwRGVHV21uYXpMM3BFRFhsQ2xDczZOT0dXNWlOUXA4?oc=5",
+    "time": "2026-12-22T03:42:38+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -159,20 +173,6 @@
     "event": false
    },
    {
-    "title": "Gold Price Forecast: XAU/USD looks vulnerable to further fall below $3,600 - FXStreet",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcXpfWnZpb2tPYlF0aVVMaHFRSTNLV19YUWFNVm1SUWptcTZfVjdfbmpiSjhHeG0zcVZsLThmVFBXdGlvazF6dTF0UUw3YVZfZ2JIRGFlVTdiT3p1eVhPNndTU0VjZFZvdFViWU5BenVMbXZVWjdBckJaZ3dUUDhkWDhKUjUzcjZ3RjVRX2F2bUpxWllRQXhNQWpTTDVwRGVHV21uYXpMM3BFRFhsQ2xDczZOT0dXNWlOUXA4?oc=5",
-    "time": "2026-12-22T03:42:38+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Gold price forecasts for 2027: big banks see $4,500 to $5,000 by the end of the year - investingLive",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZmZnMVZrUVZFb0VfV1IzSXhrclh3Tm5BaHZ6bFFQdUJ5b0xibXByNU16QVNqTFhkak9RS3dOU0hqYlgySGJON0RWX2RReDhHTktXYzVLMHBoMldJYVMtMzdmeFNTTTBrQVJvYWhiN0tPeGVCMW5zY3FvczV0U0JlR2xSN3NMamlINnlha2tIckRxcFFzeU1DM3UwUXktLUlCYjhWNnlOVm1IM1hreURHblZ0Skp4NTA0a1RWMA?oc=5",
-    "time": "2026-12-22T01:21:05+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
     "title": "Gold Price Today: Gold Falls 1.52% on December 21, 2026 - USA Today",
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZzNWd0RIZF8taFFwNmt1eDZBRFRxLTlnMFJ0X1pjeTBYVmdrWEFjaENPaGloM2JSY1llRTNZbnVVUzJnSG5ydXN6ajlxd0xVTHp6MVM5ZDA1eUlXVkltZlZfcF81YmNGcXFsd2JWUWVZZXdTdzRLTk1yN0JvUWRjYVpZY1ZWT1RnaE5VY1haZ2k1NE1xbVV4Tk9BaGNWWEVSaWFj?oc=5",
     "time": "2026-12-21T21:04:00+00:00",
@@ -180,9 +180,9 @@
     "event": false
    },
    {
-    "title": "Current price of gold as of December 21, 2026 - Fortune",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5lMEJoTm5Oa3cwLXNCWFRacTcyTkx4dTJWcEw2TGx0MmtjTHRuMUthaEZ4dkxJWVJKdEVFQnh2Q3NCb3JReDIzSEFpOThIR2RtbDk1UmJ3SWVqaFo1U1BZUnE2eWFrb0k4OUl0TEJR?oc=5",
-    "time": "2026-12-21T16:53:00+00:00",
+    "title": "Gold price forecasts for 2027: big banks see $4,500 to $5,000 by the end of the year - investingLive",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZmZnMVZrUVZFb0VfV1IzSXhrclh3Tm5BaHZ6bFFQdUJ5b0xibXByNU16QVNqTFhkak9RS3dOU0hqYlgySGJON0RWX2RReDhHTktXYzVLMHBoMldJYVMtMzdmeFNTTTBrQVJvYWhiN0tPeGVCMW5zY3FvczV0U0JlR2xSN3NMamlINnlha2tIckRxcFFzeU1DM3UwUXktLUlCYjhWNnlOVm1IM1hreURHblZ0Skp4NTA0a1RWMA?oc=5",
+    "time": "2026-12-22T01:21:05+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -194,16 +194,16 @@
     "event": false
    },
    {
-    "title": "Gold Price Analysis Today | Forex Gold Analysis | XAU/USD Analysis - December 22, 2026 - Mitrade",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcWk0M0JGdWNwRnAxSE9HSVlkc3FjbWFjYkdiU25JVzg1cktSOGQ1Ulo5empPTmZWUURtNWhLQXZlMFgzVHJfUzQyeWMxbDl0TGI2V2FrX0NCLTBvRjU3YkhGYzBjN08xOHdvSzV3TWEwMmNwbFJ5MzJBNUdEcU90YlFCc0ppaFZGdTFDdXF6RQ?oc=5",
-    "time": "2026-12-22T02:27:55+00:00",
+    "title": "Current price of gold as of December 21, 2026 - Fortune",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5lMEJoTm5Oa3cwLXNCWFRacTcyTkx4dTJWcEw2TGx0MmtjTHRuMUthaEZ4dkxJWVJKdEVFQnh2Q3NCb3JReDIzSEFpOThIR2RtbDk1UmJ3SWVqaFo1U1BZUnE2eWFrb0k4OUl0TEJR?oc=5",
+    "time": "2026-12-21T16:53:00+00:00",
     "sentiment": "neu",
     "event": false
    },
    {
-    "title": "Gold Bears May Be Running Out of Road Ahead of US PCE - www.stonex.com",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeUxVeFpnaEVOc0pacFRldkY4RTdCZFNLOVVDZjhUY2czaWRIOE1vNDZNb1BiUnljNUJhNlpiRy0tbjJoWTVtZGVEc2ZpVVRTNFNGYlFFMFQ5Mm4xOU0wc05Jb28zS0lOdWxpc1NQeGIxSjUwU1FvUUN2VWpJS0hOejNsZVlaVnl6MHJCaWdkN3V3ZG1OTU9YRUIxQnRTaFBva1YzcnEtWTl2Q01PcmNvSHpB?oc=5",
-    "time": "2026-12-21T23:10:45+00:00",
+    "title": "Gold Price Analysis Today | Forex Gold Analysis | XAU/USD Analysis - December 22, 2026 - Mitrade",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcWk0M0JGdWNwRnAxSE9HSVlkc3FjbWFjYkdiU25JVzg1cktSOGQ1Ulo5empPTmZWUURtNWhLQXZlMFgzVHJfUzQyeWMxbDl0TGI2V2FrX0NCLTBvRjU3YkhGYzBjN08xOHdvSzV3TWEwMmNwbFJ5MzJBNUdEcU90YlFCc0ppaFZGdTFDdXF6RQ?oc=5",
+    "time": "2026-12-22T02:27:55+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -215,9 +215,9 @@
     "event": false
    },
    {
-    "title": "Every Christmas Since 2015, a Grandmother Gave Each of Her 3 Grandchildren a 1-Ounce Gold Coin. Now 76, the 33 Coins She Paid About $61,800 For Are Worth About $121,800 - 24/7 Wall St.",
-    "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQNlROazNGWG04Vy1ZbmhVUFBnOHhmekRhNXlfVkptRXh5RlM5MnA2UXA1YkZTcW5jVGVPem5xMC03VHRObzU1TFNzUm5xaC1ZQ2VsUkVuYnJDUzhGVFpUdXdlUVE2MVhqWGY4Slh5dHQ1dlVtV0o5ZW9DRmhnWGJ2WDlrMEJYeENsWDZzdWt6QkZKdDZ4dG5ZaHpkZ0t1VmVGbFp5eGZuMXlVRGd1Uk15ODhhWmEyOGJPOHd6ZnpHZElMNTc3XzRqaTVPeU5paHIyaWtsQXJrcERhRFAzYnhhcDhVT1dEV05vUXJjRzQ2bmtpQkNqVmc1bVg4SmowdE9zLWZuS3VCczdoTzBqaVdYT1pEMXhLMFl2WXk1QTFLdENkb21acmdaMkktTmptb25ZbUdXak1iRQ?oc=5",
-    "time": "2026-12-22T04:24:00+00:00",
+    "title": "Gold Rate Today in India, 22 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oS1doakpSUWg2blRCZGtNeWp5UXFadUo5cVZtTzd5bzBsdHNnUHlsTG9KVEN5UGVMaENmNVNDSGxrVmVLaHgtYWRPeEE?oc=5",
+    "time": "2026-12-22T03:37:22+00:00",
     "sentiment": "neu",
     "event": false
    }
@@ -247,7 +247,6 @@
   }
  ],
  "series": [
-  3742.2,
   3749.0,
   3743.7,
   3742.9,
@@ -396,6 +395,7 @@
   3627.3,
   3628.9,
   3624.2,
-  3610.3
+  3608.8,
+  3613.0
  ]
 }
