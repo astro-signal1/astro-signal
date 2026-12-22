@@ -105,10 +105,10 @@
   "edge": true,
   "optimized": "2026-12-20T01:47:25.326919+00:00"
  },
- "updated": "2026-12-22T10:49:26.203737+00:00",
+ "updated": "2026-12-22T11:44:41.269027+00:00",
  "demo": false,
  "symbol": "GC=F",
- "price": 3603.5,
+ "price": 3605.2,
  "status": "active",
  "session": {
   "filter": true,
@@ -134,13 +134,13 @@
   "net_pips": 586
  },
  "news": {
-  "score": -0.08,
+  "score": 0.0,
   "event_risk": false,
   "items": [
    {
-    "title": "Gold extends losses on rate-hike bets; key US inflation in focus - Reuters",
+    "title": "Gold extends losses as dollar firms ahead of US inflation data - Reuters",
     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ?oc=5",
-    "time": "2026-12-22T09:08:17+00:00",
+    "time": "2026-12-22T11:07:50+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -152,9 +152,9 @@
     "event": false
    },
    {
-    "title": "Gold Price Today $3,596: Below $3,600 as 10-Year Tops 5% - FinanceFeeds",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPR2pWaHhLVUNmUk03ZlcxUUo0b0hQZHVfTExqWkV1dmdwRUdFWktXaGxVT19IOGpSRHNVOGFnZVNoT3RIRVQxLW5wUldxaG0ySjYxR1VpWHZ1QUtTM0w1cWh4NnZnaEJINlQtYTVYbmVDSlVfQ3IzVDVzY2pIUi1OOERqV2xJVXduZVgzajQ4dk02em1BUWxOdXl0XzA3bTVXdVQtOWtyUWxZZEdDczUtZG56eGk1QWRtN203OVZta21xbms0aEprbg?oc=5",
-    "time": "2026-12-22T06:45:00+00:00",
+    "title": "Gold Price Canada Today | Live Gold Price in CAD - Kitco",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBVMHM0YXN3UkRUdlVZXzdrUjJmSHh5eFZ6Q0pSOVhYV1pLU0VzSXNhWGRVREpJbm9uX3pvSkZsMDNVRmg4a3JPYXlTY2N3OEF5Wm00MA?oc=5",
+    "time": "2026-12-22T07:52:02+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -166,9 +166,16 @@
     "event": false
    },
    {
-    "title": "Gold will reach $4,500/oz, silver $54/oz by Q4 2027 as markets price in Fed easing \u2013 ING - Kitco",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaWgzQnpNY2RTNmR5bjVQek9yX3ZjMTV1SmFUQjRSZ0pDQWowbGt2QXpaRGRqMmd4M1lkd0JSQVNMSGZFSkQwVW9HWkItTGd4SjFxYXI1LTNBYUhLNVprbFBRa2NnalpKekF3TnplQnJjS0t0TnlMblloaXl0cThBejBtSHRQalR3ZUg1NWpxY091dE5tNWlKT3NyMzlGX3Zzd3o5ZGlFM2RrbnhKZHZjcWVNczV3bXk2?oc=5",
-    "time": "2026-12-21T21:51:55+00:00",
+    "title": "Gold Price Today on December 22, 2026 - USA Today",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRi1YS0RWeTNfbzJXRTlGR2lHZGJOX2U4VEhKUVZZeWR6aVZWOE4zbzZDMFcwYklvMHVrS0hSMkV3andybm82eEkyWDdjTnhaeWE1dUZsc0wwblZDeG5ZSk9RWTFYNFFHSFBzNlNSVEhQYy13Y2EzWlFTUEJjSHM5a3FkcC16Si11ZU56ZHFUbzNWSUQ4ZG45VkxyMEg2T3U5MEg0?oc=5",
+    "time": "2026-12-22T11:10:12+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Gold Rate Today in India, 22 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oS1doakpSUWg2blRCZGtNeWp5UXFadUo5cVZtTzd5bzBsdHNnUHlsTG9KVEN5UGVMaENmNVNDSGxrVmVLaHgtYWRPeEE?oc=5",
+    "time": "2026-12-22T09:39:03+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -180,30 +187,9 @@
     "event": false
    },
    {
-    "title": "Gold Price Struggles as AI Rebound Risks 'Sudden Stop' - BullionVault",
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPODJvbHhCemdfMTdGal9LQ0ZXN0VoYXMxdzY5ZlpMR21IV0V4OHVIMi12aVFpSmZGVWtOLUZTcUtxZkFhR0c3MWxFODhWamtWajFKMjZNRUw2T1BZd0oxWm9oOV9ZRnIwVnhfVXlaMkdkd3hBTFVSV2VVSWRoT056THYycmFsZG5EcnRyRg?oc=5",
-    "time": "2026-12-21T13:33:42+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Gold Price Today: Gold Falls 1.52% on December 21, 2026 - USA Today",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZzNWd0RIZF8taFFwNmt1eDZBRFRxLTlnMFJ0X1pjeTBYVmdrWEFjaENPaGloM2JSY1llRTNZbnVVUzJnSG5ydXN6ajlxd0xVTHp6MVM5ZDA1eUlXVkltZlZfcF81YmNGcXFsd2JWUWVZZXdTdzRLTk1yN0JvUWRjYVpZY1ZWT1RnaE5VY1haZ2k1NE1xbVV4Tk9BaGNWWEVSaWFj?oc=5",
-    "time": "2026-12-21T21:04:00+00:00",
-    "sentiment": "bear",
-    "event": false
-   },
-   {
-    "title": "Gold price forecasts for 2027: big banks see $4,500 to $5,000 by the end of the year - investingLive",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZmZnMVZrUVZFb0VfV1IzSXhrclh3Tm5BaHZ6bFFQdUJ5b0xibXByNU16QVNqTFhkak9RS3dOU0hqYlgySGJON0RWX2RReDhHTktXYzVLMHBoMldJYVMtMzdmeFNTTTBrQVJvYWhiN0tPeGVCMW5zY3FvczV0U0JlR2xSN3NMamlINnlha2tIckRxcFFzeU1DM3UwUXktLUlCYjhWNnlOVm1IM1hreURHblZ0Skp4NTA0a1RWMA?oc=5",
-    "time": "2026-12-22T01:21:05+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Current price of gold as of December 21, 2026 - Fortune",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5lMEJoTm5Oa3cwLXNCWFRacTcyTkx4dTJWcEw2TGx0MmtjTHRuMUthaEZ4dkxJWVJKdEVFQnh2Q3NCb3JReDIzSEFpOThIR2RtbDk1UmJ3SWVqaFo1U1BZUnE2eWFrb0k4OUl0TEJR?oc=5",
-    "time": "2026-12-21T16:53:00+00:00",
+    "title": "Gold Dips Below $3600 On Rate-hike Bets - Nasdaq",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBXeXNqeXBlcE1KNlNLTFZtZ05zeWxQN2ZWQjJRTmpnelNJb3hvZXRZWHZCQUtOY2lDemtiZWdPNFFBUnptVU1OMlV1dXVNQzhzcDVZNDZDcEZvdVNzV19SZS1YR19pZVJYMHJEZnI5MDJqVW8tQmc?oc=5",
+    "time": "2026-12-22T10:03:00+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -215,9 +201,23 @@
     "event": false
    },
    {
-    "title": "Gold Rate Today in India, 22 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
-    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oS1doakpSUWg2blRCZGtNeWp5UXFadUo5cVZtTzd5bzBsdHNnUHlsTG9KVEN5UGVMaENmNVNDSGxrVmVLaHgtYWRPeEE?oc=5",
-    "time": "2026-12-22T06:36:38+00:00",
+    "title": "Current price of gold as of December 21, 2026 - Fortune",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5lMEJoTm5Oa3cwLXNCWFRacTcyTkx4dTJWcEw2TGx0MmtjTHRuMUthaEZ4dkxJWVJKdEVFQnh2Q3NCb3JReDIzSEFpOThIR2RtbDk1UmJ3SWVqaFo1U1BZUnE2eWFrb0k4OUl0TEJR?oc=5",
+    "time": "2026-12-21T16:53:00+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Gold Price Struggles as AI Rebound Risks 'Sudden Stop' - BullionVault",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPODJvbHhCemdfMTdGal9LQ0ZXN0VoYXMxdzY5ZlpMR21IV0V4OHVIMi12aVFpSmZGVWtOLUZTcUtxZkFhR0c3MWxFODhWamtWajFKMjZNRUw2T1BZd0oxWm9oOV9ZRnIwVnhfVXlaMkdkd3hBTFVSV2VVSWRoT056THYycmFsZG5EcnRyRg?oc=5",
+    "time": "2026-12-21T13:33:42+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Gold price forecasts for 2027: big banks see $4,500 to $5,000 by the end of the year - investingLive",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZmZnMVZrUVZFb0VfV1IzSXhrclh3Tm5BaHZ6bFFQdUJ5b0xibXByNU16QVNqTFhkak9RS3dOU0hqYlgySGJON0RWX2RReDhHTktXYzVLMHBoMldJYVMtMzdmeFNTTTBrQVJvYWhiN0tPeGVCMW5zY3FvczV0U0JlR2xSN3NMamlINnlha2tIckRxcFFzeU1DM3UwUXktLUlCYjhWNnlOVm1IM1hreURHblZ0Skp4NTA0a1RWMA?oc=5",
+    "time": "2026-12-22T01:21:05+00:00",
     "sentiment": "neu",
     "event": false
    }
@@ -234,7 +234,7 @@
    "t": "50 average has sloped the same way for 20 candles"
   },
   {
-   "ok": false,
+   "ok": true,
    "t": "Momentum agrees without being stretched"
   },
   {
@@ -247,7 +247,6 @@
   }
  ],
  "series": [
-  3743.7,
   3760.0,
   3755.9,
   3733.7,
@@ -396,6 +395,7 @@
   3609.0,
   3612.4,
   3617.2,
-  3603.5
+  3603.5,
+  3605.2
  ]
 }
