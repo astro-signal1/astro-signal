@@ -105,14 +105,14 @@
   "edge": true,
   "optimized": "2026-12-20T01:47:25.326919+00:00"
  },
- "updated": "2026-12-23T12:56:39.167630+00:00",
+ "updated": "2026-12-23T13:59:56.082452+00:00",
  "demo": false,
  "symbol": "GC=F",
- "price": 3617.5,
+ "price": 3614.5,
  "status": "active",
  "session": {
   "filter": true,
-  "now": null,
+  "now": "New York",
   "windows": {
    "Cambodia": [
     "Asia/Phnom_Penh",
@@ -138,6 +138,13 @@
   "event_risk": false,
   "items": [
    {
+    "title": "Gold price today, Wednesday, December 23, 2026: Gold experts weigh in on next year after a disappointing 2026 - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPWGVtZTlKdWl4V1FPTWd5bURSOGZRS3lRMXBPVGZYd0IyOGQ1d3ZkOFFxbGw3Y1ZYOC0zUjJpRVZ0MVlHSHJXY1ZRZ01LaHpxVVRSMEVONDFZSk90NkhORlRmTmttTzdOaFdzYmxXVmlLZDMxQW1BRUlEMlNFbzAtV0xrNUxLSm5ZendvVzVYdDdhek9KMDY2SjRpck5teGlUWHRBTUVHM0Rzb2lhdkhkaWhodkVXYU1GWnR1TlhTOEVrNE9aV3RPZFV2TnM5bGVIWHNZTzNVYzVLVld5R00tM2puRWZmcS1ldFExcEcwRlFWU200akFVR29YRVBxT0xjb190SlhFVkV4dkZ1MlE?oc=5",
+    "time": "2026-12-23T12:25:19+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
     "title": "Gold Price Today on December 23, 2026 - USA Today",
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZEJWOXNTbGg1dmcyR094cEpHMU9saUhpN05BYlB5SElzai0yQ2ZZSldvQy04MkxENkQ1dzVyd1FXUWg2aWV1REdiQ3BQLWNTSFd0RjdyRUxkZ0NkMEhFZDYwTUNGdUFaM2g5WFFtZ18yb3o5TGFXRElCcTBYbnVCSWtjMDVmOUtnMGhVUW5lZXdqa2t2cnQwT2xRb3AtM00xQlJJ?oc=5",
     "time": "2026-12-23T11:12:11+00:00",
@@ -145,16 +152,9 @@
     "event": false
    },
    {
-    "title": "Gold (XAU/USD) Price Forecast: Deeper Correction Puts Major Support in Focus - FXEmpire",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSGRVSXB3Y1JWLWpnZDdhdnotUlZ5Y3NEN2tVdDAwMnE3VkRzSGJ1NTVVYWItNWp1UWFWTVFrcTlJNzdSWG93U1o1QkhHeWlZVWo3YlB0a053N2VTdl8yRE9naUJpTnlkVlFtelktT2JENVhxcWhic1NZZ3J6ODBEYnI3RnotWnc2TTRNVUIzajh5TnlCcjh3M1FvaHBrczl0SFVQaUVxSVVVQTBSd2FrUkNxS05XUjk2SVpVbXcxWXVwdw?oc=5",
-    "time": "2026-12-23T06:10:00+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Gold price today, Wednesday, December 23, 2026: Gold experts weigh in on next year after a disappointing 2026 - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPWGVtZTlKdWl4V1FPTWd5bURSOGZRS3lRMXBPVGZYd0IyOGQ1d3ZkOFFxbGw3Y1ZYOC0zUjJpRVZ0MVlHSHJXY1ZRZ01LaHpxVVRSMEVONDFZSk90NkhORlRmTmttTzdOaFdzYmxXVmlLZDMxQW1BRUlEMlNFbzAtV0xrNUxLSm5ZendvVzVYdDdhek9KMDY2SjRpck5teGlUWHRBTUVHM0Rzb2lhdkhkaWhodkVXYU1GWnR1TlhTOEVrNE9aV3RPZFV2TnM5bGVIWHNZTzNVYzVLVld5R00tM2puRWZmcS1ldFExcEcwRlFWU200akFVR29YRVBxT0xjb190SlhFVkV4dkZ1MlE?oc=5",
-    "time": "2026-12-23T12:25:19+00:00",
+    "title": "Gold Price Forecast: Gold Struggles as Dow Jones Nears 50,000 - FXEmpire",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOU2Y5bEc2NUJtZm9PQm8xbEp2NjRmeVpaenZEVnBsMWtyQnZHcllrY1F1RXhDVjZYRmlfempIUnY4Q2Y3NnBvV2xUaDNzdkRVdlVEX3hQOXM2MTZBZFI2WnFxSml4MG5uU2Vudi0xbk5YUHN0RWNnZUNQeW1FOVlpZy1XWmNuT0pZTHh0S0MwdzNzNnNmeV9HSFo3SmxTVWt4VG5zcXNNMjI2R1hRYnJV?oc=5",
+    "time": "2026-12-23T12:05:24+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -173,9 +173,9 @@
     "event": false
    },
    {
-    "title": "Uzbekistan\u2019s Gold Price Assumption for 2027 Budget Remains $3,050 an Ounce - The Times Of Central Asia",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA0VXlFbjlpRDV6VnRSbGxxVW4zcWRRNFBKdElVVUNwNnFCMlllX2xfZ0hrTEpSaG1MbUdQdXg1eDBQT2lYV1FGQ0Y0dnlVOFEwMDBuTXR1cFZBX3duQjhncmNCUlo?oc=5",
-    "time": "2026-12-23T11:45:28+00:00",
+    "title": "Gold Price Analysis Today | Forex Gold Analysis | XAU/USD Analysis - December 23, 2026 - Mitrade",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWTltbjFveVVBOFU0cmVkN19jOTg3YndWS3BqNmVrMUgwaFo0anJiWkdUeWZsZC1VVW5jbWU5NnNsMTNGY2VKeE1UVkJMZGxQd24wUHpKVy1NeElOZWloWWZCN2ZOLWhRUmM3Y2lyU3NxUUozRHItdjhlOEJLQVBsOTItOEVaY000MmhoTUFFNWl3UkRpMFctYQ?oc=5",
+    "time": "2026-12-23T03:54:12+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -183,6 +183,20 @@
     "title": "Gold Price Forecast: XAU/USD bulls come for air ahead of critical US PCE inflation data - FXStreet",
     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQR0FOdXlpYzFhLUdUM1VjRmN0ZlN1aXRtRUR0aWdDRTA1X2VFaVk0Q3RnT0tja3NzOENocW1IckZmZjJjaGRkaWFzQkc4S1V3NzhRYjRRcGNZbXFvUEtwR1RjMWY1Q1oya2EyaVBfSzBvZFY0cjNXQnZkaF95NWtmUkZCQXZPdmJ5bF83RTRZaUZCWjAyTVpEMVNlNlB6V2NBN1ZQdS1GTmdjWUtJWHYwUkFXZFBXYm82aml4dEQ2TV9VUXVZX1ZnSXk5WWE0Zw?oc=5",
     "time": "2026-12-23T03:23:39+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Uzbekistan\u2019s Gold Price Assumption for 2027 Budget Remains $3,050 an Ounce - The Times Of Central Asia",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA0VXlFbjlpRDV6VnRSbGxxVW4zcWRRNFBKdElVVUNwNnFCMlllX2xfZ0hrTEpSaG1MbUdQdXg1eDBQT2lYV1FGQ0Y0dnlVOFEwMDBuTXR1cFZBX3duQjhncmNCUlo?oc=5",
+    "time": "2026-12-23T11:45:28+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Gold Price Today $3,599: Flat After Core PCE Hits 3.4% - FinanceFeeds",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZG1UeVRfQ0V6dy1ydXlwU2hwUGFzcE9Lb19menJDQlZiMWQtTUV6bTczTEdDa3NRUXhCVUZJVkJPQ21OX3liaFBQc3Y5MnE1cW9vb21GRFZvTWZvQUVDeXRrY296cjdBcUk3RXpib2RGbDlDVERNUWlveUZvLTRjT1VlTjkyQlFkS1RPZGdLcDRXZmhQb1p0cEpPbFFXYjFIZzAxMGZYRnlLeUxzelIzenZLUXY?oc=5",
+    "time": "2026-12-23T13:38:56+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -204,20 +218,6 @@
     "title": "Gold price breaks $3,635 support but holds key Fibonacci level - Kitco",
     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQampHaHpfUUgxM3hfQ1JaM2VCcW4yaEx3NlhSSHF4eHhPSW9lendCU0I3N25uN09KZlItMXM0XzZxdW1BRmJ0N2YwVVlFbVEzZ3ZsbUhPcnFEemhnSjZGRU9wTGVyUHBkUHJ3ZkJkeDRMNEJvQkU2Y0ZjeHJVZGx1UHRLelFuUlhkVEhxTUZMaHNVa3I1czRmby1ZVEpndw?oc=5",
     "time": "2026-12-22T23:30:55+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Gold Rate Today in India, 23 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
-    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oS1doakpSUWg2blRCZGtNeWp5UXFadUo5cVZtTzd5bzBsdHNnUHlsTG9KVEN5UGVMaENmNVNDSGxrVmVLaHgtYWRPeEE?oc=5",
-    "time": "2026-12-23T09:49:57+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Gold Price on 22 December 2026 - Gold Price",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBJWWhwZmoyWlZKNk1RbjlxNjFNSm1VNWszYVZSTlUwZHdIS0lETVJpcjFzUVJaYUc4azN4aWpDMjBOVVRLMExLMDNOVWxnZ004T3pnLWhVWFlxVDc2M1E?oc=5",
-    "time": "2026-12-23T03:35:36+00:00",
     "sentiment": "neu",
     "event": false
    }
@@ -247,7 +247,6 @@
   }
  ],
  "series": [
-  3699.2,
   3691.2,
   3708.1,
   3716.1,
@@ -396,6 +395,7 @@
   3623.1,
   3617.4,
   3621.8,
-  3617.5
+  3617.5,
+  3614.5
  ]
 }
