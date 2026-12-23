@@ -105,10 +105,10 @@
   "edge": true,
   "optimized": "2026-12-20T01:47:25.326919+00:00"
  },
- "updated": "2026-12-23T16:50:23.720753+00:00",
+ "updated": "2026-12-23T17:46:14.523297+00:00",
  "demo": false,
  "symbol": "GC=F",
- "price": 3592.2,
+ "price": 3605.6,
  "status": "active",
  "session": {
   "filter": true,
@@ -134,7 +134,7 @@
   "net_pips": 586
  },
  "news": {
-  "score": -0.08,
+  "score": -0.17,
   "event_risk": false,
   "items": [
    {
@@ -154,7 +154,7 @@
    {
     "title": "Gold Price Today on December 23, 2026 - USA Today",
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZEJWOXNTbGg1dmcyR094cEpHMU9saUhpN05BYlB5SElzai0yQ2ZZSldvQy04MkxENkQ1dzVyd1FXUWg2aWV1REdiQ3BQLWNTSFd0RjdyRUxkZ0NkMEhFZDYwTUNGdUFaM2g5WFFtZ18yb3o5TGFXRElCcTBYbnVCSWtjMDVmOUtnMGhVUW5lZXdqa2t2cnQwT2xRb3AtM00xQlJJ?oc=5",
-    "time": "2026-12-23T14:13:00+00:00",
+    "time": "2026-12-23T17:09:00+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -173,9 +173,16 @@
     "event": false
    },
    {
-    "title": "Gold price dips to $3,574/oz as U.S. new home sales fall 11.1% in November - Kitco",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQkYteDNmMXFXYlNyallnTGtJRElEWjZITzh3bXIyN21iUTlfZjJ0dGl0TGd3aXJWeE1SUGp3UGxDRFpxZmRXb2V3eUsxYnNTSnNmZFhkTHA0TkZCV3Q4TVdpMVNTMjlkODJqYTdFT3dDUmVVQ0wtQm1jVFIzXzBoVmhlc3RUYWhuNkRVOEd6MnQtXzNPTFhpVkFNSExTbExpLUVKd2FPNA?oc=5",
-    "time": "2026-12-23T15:00:23+00:00",
+    "title": "Gold price at $3,582/oz after U.S. durable goods surprise with -1.6% drop in November - Kitco",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRHRzWUhqbkpKY3dKRUQwUjVyY3hxUmI2N1h1d0V3LXdhR09RdlZ3V0lTamZUTGtzVmRIMHUxZXYxTmIyVUpNSzNVeTY1S2J2d2tadWIwQlJSbnZBenE2M2k1LU5uY0kxSV93N0pqOUg1bFdPQzBYTHMyTWR3UFVRZ2hiTXZTRXd0OHlXR2RNRXZhQTJlWEtBNGg2YXN6Nm9fZWRDVE8wLTVrRFJGV3RxSTRB?oc=5",
+    "time": "2026-12-23T13:31:58+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Gold price falls as US rate-hike bets persist despite soft inflation data - Mining.com",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSWVtLV9McUhvTGxSc2xiSWoteTJoOU1UZEE5Qmttb2hNTlh0SEFLdVV1Q3pEWHl5ZjZmN01Va1Q0UUpTNkI4SGhDSkZvNkkyYUI4V19qZ25jbC1Qd2xqcFpqVE5aY3l3Sksxa0hlZGkyYWF2UmZaSmROa0VzZVo0ZFFoTFJpNkVTUUFlRXctbHFkWVUwTHgzY29yUlZKeTQ0V2lj?oc=5",
+    "time": "2026-12-23T17:19:59+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -183,6 +190,20 @@
     "title": "Gold price forecast 2027: Can bullion rebound to $5,000? What UBS, Morgan Stanley, Goldman, World Bank and others expect - Livemint",
     "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxONTRwN0cxN05BTWZrN1JoMFdOeEY2Z1VTV0ZVeERpWnZTc0NzNHRJaUZWel9xcklOSGg4d0NVTXRScVB5V1M5ZUpKX1hwdHFnUFNVQk5ZMk5TX1BueGtBaHVqUmNXeHV2NV8tdDZRMWVqNmZleW1XYS1vSVVLZ3lRaWZocjI2NDl4aUlSanRUZTR6bC0yYjE1Z3ROOUFfTzJCUWtvb3JqVUpPTTZ5Zm5JZDhCUjdybERFX0FtWEVab250RXRYb24tY3BoSWl6cnBVQ0Y3SFk5WGlZNW9fa29hZGlIdnpjMkpKMU5fVVE5dGFuanlnWHN3Slg4SmZEX1ZvQWpLY09EblB1UWJGb05v0gGUAkFVX3lxTE5fS1pUNnlYN1hrTzQxX1BjV2c3R0lZcjlNS2p6RVdXalRHeV9iaEJGenJNdDdqSVYtZm1GSy03c2N4czVGZEFseHMwZVBQN2IxMk9YSXFxWVZ5UXhldEd1cThtSUxxOUtZUk1FWld4SklwOUg1WHhvVEd2VTNBX2xjcVU2c3ZxMUpPSTdWdGplTTBxX3FMTkFad3VONUNPUm1JRXlfWS1IOXUzRTdHQ2hrbGl4YWhZTGtSS20teHJLV2l6NVpKb3RlbWtaZDJBV3BDdy1nU1BSMVYxY3llYUdxdEhkeTdjS2JINjBSbGNzakI2U0V4aDUySGhwWk9ERUdBRFFtdERDMzQ5QThiekJwUEFzLQ?oc=5",
     "time": "2026-12-23T06:39:12+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Gold slides below $3,600 as US PCE data keeps Fed rate hike expectations intact - FXStreet",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVTVhanZ1Sks4d3RzNWNuMmtaT216NHhmWTBYd3ZLMzY4UGFjZkd0dE5EellLX3c0UjVma1k2NW1mNXA5bThpYVkwOWRjcnlNSG1yelEtcWhlLVBxdTIxWmV0SkstQ0hlSGhiZGtiYzZvZHY5U3pYMFY2aEhKSDZiSk5SOHFodDJsRHhzS3UwcWw5bXFFUGt1Z3ZEbFhGR1JNX3RyYQ?oc=5",
+    "time": "2026-12-23T14:10:55+00:00",
+    "sentiment": "bear",
+    "event": false
+   },
+   {
+    "title": "My Christmas gold price analysis for swing traders: Why $3,631 could be the turning point (video) - investingLive",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWUlMbFhSLUswemdUSzZuTl9jVEpIYy1yYk5YaDl2MW1oYXJQeHdjX1h5MUVRTGRScFhEUnVNWERVVktqQnUwNXBZdGhIQWZqOVZjTm9qTVdQcy1aazJibFJicFhSYVoxalBIbnE2Q3RXUGZxRmZMOTNET192V3VCeF9sR19jVVZQUURQcTdtYnNGRWEtcHVwY3FyLW5MQ19uOS1vblRmT3RBUXRZOUhpUlhQQTlkNkpXeW1YWmdmci1iSUNYQ3VPWW5kTzNidDg?oc=5",
+    "time": "2026-12-23T14:06:48+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -197,27 +218,6 @@
     "title": "Gold Price Analysis Today | Forex Gold Analysis | XAU/USD Analysis - December 23, 2026 - Mitrade",
     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWTltbjFveVVBOFU0cmVkN19jOTg3YndWS3BqNmVrMUgwaFo0anJiWkdUeWZsZC1VVW5jbWU5NnNsMTNGY2VKeE1UVkJMZGxQd24wUHpKVy1NeElOZWloWWZCN2ZOLWhRUmM3Y2lyU3NxUUozRHItdjhlOEJLQVBsOTItOEVaY000MmhoTUFFNWl3UkRpMFctYQ?oc=5",
     "time": "2026-12-23T03:54:12+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Gold Price Forecast: XAU/USD bulls come for air ahead of critical US PCE inflation data - FXStreet",
-    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQR0FOdXlpYzFhLUdUM1VjRmN0ZlN1aXRtRUR0aWdDRTA1X2VFaVk0Q3RnT0tja3NzOENocW1IckZmZjJjaGRkaWFzQkc4S1V3NzhRYjRRcGNZbXFvUEtwR1RjMWY1Q1oya2EyaVBfSzBvZFY0cjNXQnZkaF95NWtmUkZCQXZPdmJ5bF83RTRZaUZCWjAyTVpEMVNlNlB6V2NBN1ZQdS1GTmdjWUtJWHYwUkFXZFBXYm82aml4dEQ2TV9VUXVZX1ZnSXk5WWE0Zw?oc=5",
-    "time": "2026-12-23T03:23:39+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Uzbekistan\u2019s Gold Price Assumption for 2027 Budget Remains $3,050 an Ounce - The Times Of Central Asia",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA0VXlFbjlpRDV6VnRSbGxxVW4zcWRRNFBKdElVVUNwNnFCMlllX2xfZ0hrTEpSaG1MbUdQdXg1eDBQT2lYV1FGQ0Y0dnlVOFEwMDBuTXR1cFZBX3duQjhncmNCUlo?oc=5",
-    "time": "2026-12-23T11:45:28+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Gold Price Today $3,599: Flat After Core PCE Hits 3.4% - FinanceFeeds",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZG1UeVRfQ0V6dy1ydXlwU2hwUGFzcE9Lb19menJDQlZiMWQtTUV6bTczTEdDa3NRUXhCVUZJVkJPQ21OX3liaFBQc3Y5MnE1cW9vb21GRFZvTWZvQUVDeXRrY296cjdBcUk3RXpib2RGbDlDVERNUWlveUZvLTRjT1VlTjkyQlFkS1RPZGdLcDRXZmhQb1p0cEpPbFFXYjFIZzAxMGZYRnlLeUxzelIzenZLUXY?oc=5",
-    "time": "2026-12-23T13:38:56+00:00",
     "sentiment": "neu",
     "event": false
    }
@@ -238,7 +238,7 @@
    "t": "Momentum agrees without being stretched"
   },
   {
-   "ok": false,
+   "ok": true,
    "t": "Price is near the 50 average, not chasing"
   },
   {
@@ -247,7 +247,6 @@
   }
  ],
  "series": [
-  3724.9,
   3717.6,
   3717.8,
   3729.2,
@@ -396,6 +395,7 @@
   3614.5,
   3591.6,
   3596.4,
-  3592.2
+  3592.2,
+  3605.6
  ]
 }
