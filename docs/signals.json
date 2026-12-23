@@ -105,10 +105,10 @@
   "edge": true,
   "optimized": "2026-12-20T01:47:25.326919+00:00"
  },
- "updated": "2026-12-23T07:00:45.639654+00:00",
+ "updated": "2026-12-23T08:09:52.967908+00:00",
  "demo": false,
  "symbol": "GC=F",
- "price": 3608.6,
+ "price": 3624.0,
  "status": "active",
  "session": {
   "filter": true,
@@ -134,20 +134,20 @@
   "net_pips": 586
  },
  "news": {
-  "score": -0.08,
+  "score": 0.0,
   "event_risk": false,
   "items": [
-   {
-    "title": "Gold Price Forecast: XAU/USD Two-Week Selloff Puts Recovery at Risk - www.stonex.com",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOE1TR3RrakpFNzF0Zlc5NU1MT0hrc3cwOVpwdHN1Tk1QYXNzcEtnd0xrdF9qTi1hLXpEWEVPQURsbmpOaEljQnRJSWNtVnM4WFBfZGRIR2t5VzNjaHJzaDFzM3JFQXVrQkhvVV9YeW5oREc1dVoxcjNpRzNZcmh0bmVRSURlM0E1TWpxcmhCcERpY2dJalpBQjZGeFIzc0NjNDc0MjFZQU5iNkE3T0hvSmJqRE4?oc=5",
-    "time": "2026-12-23T04:42:10+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
    {
     "title": "Gold (XAU/USD) Price Forecast: Deeper Correction Puts Major Support in Focus - FXEmpire",
     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSGRVSXB3Y1JWLWpnZDdhdnotUlZ5Y3NEN2tVdDAwMnE3VkRzSGJ1NTVVYWItNWp1UWFWTVFrcTlJNzdSWG93U1o1QkhHeWlZVWo3YlB0a053N2VTdl8yRE9naUJpTnlkVlFtelktT2JENVhxcWhic1NZZ3J6ODBEYnI3RnotWnc2TTRNVUIzajh5TnlCcjh3M1FvaHBrczl0SFVQaUVxSVVVQTBSd2FrUkNxS05XUjk2SVpVbXcxWXVwdw?oc=5",
     "time": "2026-12-23T05:13:17+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "What to Expect from Gold in 2027 - Morningstar",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Zb00xZG5fUTNOQjFfRmRQTllJWkI4Y1IyanIwbTBwN05FRmhDLVc2TGJ1UlJtZl9ScFhVT2FadTg4bFlfS0g4QnJvcW4wb3JTNk1SX0FwSXAxV2hiYVFtQnBGaHh6cEM3cVpmQlhTelowZVhL?oc=5",
+    "time": "2026-12-23T08:08:43+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -166,13 +166,6 @@
     "event": false
    },
    {
-    "title": "Gold Price Forecast: Gold Falls Below $3,600 as Oil Prices Surge - CryptoRank",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcUdNY1A4RGxlSHM0cWRJVTJJRVF1NHUzOWY3UExnV1VnWTg2cHptYjB1R3Z2M1JSS3lweUcycEx3LUlsZVRCa0VlbF9ObkxzZ2EtUVBpOFpxRGo0STJOSGlKcXhRRGM2MHFHZzRRSTBXWUNHVjBvMWxockRxYnFkRHExRVhQUHp6MGlObnF0Uk1TRW1kNkdkanREVjd1RW11cEE?oc=5",
-    "time": "2026-12-23T06:23:07+00:00",
-    "sentiment": "bear",
-    "event": false
-   },
-   {
     "title": "Gold price breaks $3,635 support but holds key Fibonacci level - Kitco",
     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQampHaHpfUUgxM3hfQ1JaM2VCcW4yaEx3NlhSSHF4eHhPSW9lendCU0I3N25uN09KZlItMXM0XzZxdW1BRmJ0N2YwVVlFbVEzZ3ZsbUhPcnFEemhnSjZGRU9wTGVyUHBkUHJ3ZkJkeDRMNEJvQkU2Y0ZjeHJVZGx1UHRLelFuUlhkVEhxTUZMaHNVa3I1czRmby1ZVEpndw?oc=5",
     "time": "2026-12-22T23:30:55+00:00",
@@ -180,16 +173,16 @@
     "event": false
    },
    {
-    "title": "Gold hit a wall in 2026 \u2014 here's where strategists think it's headed next year - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSzVuUFlFejJneGFHNE9obkxrVEpra1BHUG5PQlh2eHg4RU4yZ2N4cElZRnc5T21OUFFyQ3d0ZFVTaEVETjZFZWZjTkwtTjRQV0JYNXEzLXlhWHJhbmJVMlpZZEppQ3RDYkZsZVRadTg1THBtRHQ1WkxPTDdkcTNoODlmOU1Pd241c2ZnZGpweF91ZDFJQ0x4QklEOG51ZG1mS3hYOS1OenhTQ2hQb1ZIekpwai1lcTVObGJVNHhmMzBXeUVsT2R3ay0xY1VVb0NWOFRDcHctMEo?oc=5",
-    "time": "2026-12-22T13:04:32+00:00",
+    "title": "Gold Price on 22 December 2026 - Gold Price",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBJWWhwZmoyWlZKNk1RbjlxNjFNSm1VNWszYVZSTlUwZHdIS0lETVJpcjFzUVJaYUc4azN4aWpDMjBOVVRLMExLMDNOVWxnZ004T3pnLWhVWFlxVDc2M1E?oc=5",
+    "time": "2026-12-23T03:35:36+00:00",
     "sentiment": "neu",
     "event": false
    },
    {
-    "title": "Gold Price on 22 December 2026 - Gold Price",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBJWWhwZmoyWlZKNk1RbjlxNjFNSm1VNWszYVZSTlUwZHdIS0lETVJpcjFzUVJaYUc4azN4aWpDMjBOVVRLMExLMDNOVWxnZ004T3pnLWhVWFlxVDc2M1E?oc=5",
-    "time": "2026-12-23T03:35:36+00:00",
+    "title": "Gold hit a wall in 2026 \u2014 here's where strategists think it's headed next year - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSzVuUFlFejJneGFHNE9obkxrVEpra1BHUG5PQlh2eHg4RU4yZ2N4cElZRnc5T21OUFFyQ3d0ZFVTaEVETjZFZWZjTkwtTjRQV0JYNXEzLXlhWHJhbmJVMlpZZEppQ3RDYkZsZVRadTg1THBtRHQ1WkxPTDdkcTNoODlmOU1Pd241c2ZnZGpweF91ZDFJQ0x4QklEOG51ZG1mS3hYOS1OenhTQ2hQb1ZIekpwai1lcTVObGJVNHhmMzBXeUVsT2R3ay0xY1VVb0NWOFRDcHctMEo?oc=5",
+    "time": "2026-12-22T13:04:32+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -208,6 +201,13 @@
     "event": false
    },
    {
+    "title": "Gold price forecast 2027: Can bullion rebound to $5,000? What UBS, Morgan Stanley, Goldman, World Bank and others expect - Livemint",
+    "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxONTRwN0cxN05BTWZrN1JoMFdOeEY2Z1VTV0ZVeERpWnZTc0NzNHRJaUZWel9xcklOSGg4d0NVTXRScVB5V1M5ZUpKX1hwdHFnUFNVQk5ZMk5TX1BueGtBaHVqUmNXeHV2NV8tdDZRMWVqNmZleW1XYS1vSVVLZ3lRaWZocjI2NDl4aUlSanRUZTR6bC0yYjE1Z3ROOUFfTzJCUWtvb3JqVUpPTTZ5Zm5JZDhCUjdybERFX0FtWEVab250RXRYb24tY3BoSWl6cnBVQ0Y3SFk5WGlZNW9fa29hZGlIdnpjMkpKMU5fVVE5dGFuanlnWHN3Slg4SmZEX1ZvQWpLY09EblB1UWJGb05v0gGUAkFVX3lxTE5fS1pUNnlYN1hrTzQxX1BjV2c3R0lZcjlNS2p6RVdXalRHeV9iaEJGenJNdDdqSVYtZm1GSy03c2N4czVGZEFseHMwZVBQN2IxMk9YSXFxWVZ5UXhldEd1cThtSUxxOUtZUk1FWld4SklwOUg1WHhvVEd2VTNBX2xjcVU2c3ZxMUpPSTdWdGplTTBxX3FMTkFad3VONUNPUm1JRXlfWS1IOXUzRTdHQ2hrbGl4YWhZTGtSS20teHJLV2l6NVpKb3RlbWtaZDJBV3BDdy1nU1BSMVYxY3llYUdxdEhkeTdjS2JINjBSbGNzakI2U0V4aDUySGhwWk9ERUdBRFFtdERDMzQ5QThiekJwUEFzLQ?oc=5",
+    "time": "2026-12-23T06:39:12+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
     "title": "Gold Price Forecast: XAU/USD bulls come for air ahead of critical US PCE inflation data - FXStreet",
     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQR0FOdXlpYzFhLUdUM1VjRmN0ZlN1aXRtRUR0aWdDRTA1X2VFaVk0Q3RnT0tja3NzOENocW1IckZmZjJjaGRkaWFzQkc4S1V3NzhRYjRRcGNZbXFvUEtwR1RjMWY1Q1oya2EyaVBfSzBvZFY0cjNXQnZkaF95NWtmUkZCQXZPdmJ5bF83RTRZaUZCWjAyTVpEMVNlNlB6V2NBN1ZQdS1GTmdjWUtJWHYwUkFXZFBXYm82aml4dEQ2TV9VUXVZX1ZnSXk5WWE0Zw?oc=5",
     "time": "2026-12-23T03:23:39+00:00",
@@ -215,9 +215,9 @@
     "event": false
    },
    {
-    "title": "Gold price forecast 2027: Can bullion rebound to $5,000? What UBS, Morgan Stanley, Goldman, World Bank and others expect - Livemint",
-    "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxONTRwN0cxN05BTWZrN1JoMFdOeEY2Z1VTV0ZVeERpWnZTc0NzNHRJaUZWel9xcklOSGg4d0NVTXRScVB5V1M5ZUpKX1hwdHFnUFNVQk5ZMk5TX1BueGtBaHVqUmNXeHV2NV8tdDZRMWVqNmZleW1XYS1vSVVLZ3lRaWZocjI2NDl4aUlSanRUZTR6bC0yYjE1Z3ROOUFfTzJCUWtvb3JqVUpPTTZ5Zm5JZDhCUjdybERFX0FtWEVab250RXRYb24tY3BoSWl6cnBVQ0Y3SFk5WGlZNW9fa29hZGlIdnpjMkpKMU5fVVE5dGFuanlnWHN3Slg4SmZEX1ZvQWpLY09EblB1UWJGb05v0gGUAkFVX3lxTE5fS1pUNnlYN1hrTzQxX1BjV2c3R0lZcjlNS2p6RVdXalRHeV9iaEJGenJNdDdqSVYtZm1GSy03c2N4czVGZEFseHMwZVBQN2IxMk9YSXFxWVZ5UXhldEd1cThtSUxxOUtZUk1FWld4SklwOUg1WHhvVEd2VTNBX2xjcVU2c3ZxMUpPSTdWdGplTTBxX3FMTkFad3VONUNPUm1JRXlfWS1IOXUzRTdHQ2hrbGl4YWhZTGtSS20teHJLV2l6NVpKb3RlbWtaZDJBV3BDdy1nU1BSMVYxY3llYUdxdEhkeTdjS2JINjBSbGNzakI2U0V4aDUySGhwWk9ERUdBRFFtdERDMzQ5QThiekJwUEFzLQ?oc=5",
-    "time": "2026-12-23T06:39:12+00:00",
+    "title": "Gold Price Analysis Today | Forex Gold Analysis | XAU/USD Analysis - December 23, 2026 - Mitrade",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWTltbjFveVVBOFU0cmVkN19jOTg3YndWS3BqNmVrMUgwaFo0anJiWkdUeWZsZC1VVW5jbWU5NnNsMTNGY2VKeE1UVkJMZGxQd24wUHpKVy1NeElOZWloWWZCN2ZOLWhRUmM3Y2lyU3NxUUozRHItdjhlOEJLQVBsOTItOEVaY000MmhoTUFFNWl3UkRpMFctYQ?oc=5",
+    "time": "2026-12-23T03:54:12+00:00",
     "sentiment": "neu",
     "event": false
    }
@@ -234,11 +234,11 @@
    "t": "50 average has sloped the same way for 20 candles"
   },
   {
-   "ok": true,
+   "ok": false,
    "t": "Momentum agrees without being stretched"
   },
   {
-   "ok": false,
+   "ok": true,
    "t": "Price is near the 50 average, not chasing"
   },
   {
@@ -247,8 +247,6 @@
   }
  ],
  "series": [
-  3685.0,
-  3689.4,
   3684.7,
   3683.2,
   3686.5,
@@ -260,7 +258,7 @@
   3724.9,
   3717.6,
   3717.8,
-  3729.2,
+  3729.0,
   3721.0,
   3725.8,
   3722.4,
@@ -277,7 +275,7 @@
   3724.9,
   3715.5,
   3721.9,
-  3708.2,
+  3708.0,
   3708.6,
   3710.9,
   3709.2,
@@ -289,14 +287,14 @@
   3669.7,
   3676.5,
   3678.9,
-  3660.9,
+  3661.3,
   3665.5,
   3637.6,
   3644.3,
   3641.7,
   3654.0,
   3666.2,
-  3677.9,
+  3677.8,
   3676.5,
   3679.1,
   3675.2,
@@ -305,8 +303,8 @@
   3698.1,
   3695.3,
   3695.8,
-  3697.9,
-  3699.6,
+  3697.8,
+  3699.5,
   3697.5,
   3697.2,
   3696.6,
@@ -315,7 +313,7 @@
   3695.2,
   3686.9,
   3690.5,
-  3699.4,
+  3699.5,
   3727.8,
   3728.7,
   3733.7,
@@ -325,7 +323,7 @@
   3719.4,
   3723.3,
   3698.0,
-  3696.0,
+  3695.8,
   3690.8,
   3689.8,
   3690.1,
@@ -338,14 +336,14 @@
   3655.0,
   3650.8,
   3655.6,
-  3665.4,
+  3665.7,
   3672.9,
   3672.9,
   3671.9,
-  3665.0,
+  3664.9,
   3677.9,
   3691.8,
-  3703.2,
+  3703.1,
   3688.5,
   3668.5,
   3675.1,
@@ -360,24 +358,24 @@
   3655.0,
   3644.9,
   3642.0,
-  3646.9,
-  3644.8,
+  3646.8,
+  3644.6,
   3639.0,
   3635.5,
   3634.8,
   3634.7,
   3634.6,
   3641.9,
-  3632.2,
+  3632.5,
   3629.8,
-  3627.1,
+  3627.3,
   3628.9,
   3613.0,
   3624.2,
-  3609.0,
+  3608.8,
   3612.4,
   3617.2,
-  3603.5,
+  3603.6,
   3605.2,
   3606.4,
   3588.2,
@@ -392,10 +390,12 @@
   3615.8,
   3620.5,
   3618.9,
-  3612.9,
+  3613.0,
   3621.3,
-  3617.8,
+  3609.0,
+  3597.8,
   3610.0,
-  3608.6
+  3608.6,
+  3624.0
  ]
 }
