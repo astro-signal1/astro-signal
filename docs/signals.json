@@ -105,10 +105,10 @@
   "edge": true,
   "optimized": "2026-12-20T01:47:25.326919+00:00"
  },
- "updated": "2026-12-23T20:42:33.634444+00:00",
+ "updated": "2026-12-23T21:39:51.006826+00:00",
  "demo": false,
  "symbol": "GC=F",
- "price": 3626.5,
+ "price": 3635.5,
  "status": "active",
  "session": {
   "filter": true,
@@ -134,21 +134,21 @@
   "net_pips": 586
  },
  "news": {
-  "score": -0.25,
+  "score": -0.08,
   "event_risk": false,
   "items": [
+   {
+    "title": "Gold near one-month low as US rate-hike bets persist despite soft inflation data - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRmJDVjB4WW5VUUtfX3ZFTE1mak9NTGg3YnRiTzNZMXBxRHNVM0diRURfQWJXZnYwVE9oU0MxSHNUZlptaHNFcmtKRFRKXzI5RURWMzNxRGtIQnhyemUxV0hkbFA3Ymk5ZlVDb09IRUpDSGFkM19GQS13dWdoSS1ZYmhnbGxiQ1NkODJfSzBBUmVoRmhSWXhiUWdKdUNpZw?oc=5",
+    "time": "2026-12-23T20:05:22+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
    {
     "title": "Gold Price Forecast: Gold Struggles as Dow Jones Nears 50,000 - FXEmpire",
     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOU2Y5bEc2NUJtZm9PQm8xbEp2NjRmeVpaenZEVnBsMWtyQnZHcllrY1F1RXhDVjZYRmlfempIUnY4Q2Y3NnBvV2xUaDNzdkRVdlVEX3hQOXM2MTZBZFI2WnFxSml4MG5uU2Vudi0xbk5YUHN0RWNnZUNQeW1FOVlpZy1XWmNuT0pZTHh0S0MwdzNzNnNmeV9HSFo3SmxTVWt4VG5zcXNNMjI2R1hRYnJV?oc=5",
     "time": "2026-12-23T12:05:24+00:00",
     "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Gold falls as US rate-hike bets persist despite soft inflation data - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRmJDVjB4WW5VUUtfX3ZFTE1mak9NTGg3YnRiTzNZMXBxRHNVM0diRURfQWJXZnYwVE9oU0MxSHNUZlptaHNFcmtKRFRKXzI5RURWMzNxRGtIQnhyemUxV0hkbFA3Ymk5ZlVDb09IRUpDSGFkM19GQS13dWdoSS1ZYmhnbGxiQ1NkODJfSzBBUmVoRmhSWXhiUWdKdUNpZw?oc=5",
-    "time": "2026-12-23T16:42:18+00:00",
-    "sentiment": "bear",
     "event": false
    },
    {
@@ -169,6 +169,13 @@
     "title": "Current price of gold as of December 23, 2026 - Fortune",
     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE84NHdSUnpnY1ppOHVkVThMdTlSei14eTRkYU42a1JsX2JIc0dCanhPdjhyUG5CM2VyQ253b1hkclRPX25RVldFS2k1emV6VTFpMzV6dWREWDU1WmV3bmpCcG5EY3E1YWhfeG0waXJR?oc=5",
     "time": "2026-12-23T14:08:00+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Gold price falls as US rate-hike bets persist despite soft inflation data - Mining.com",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSWVtLV9McUhvTGxSc2xiSWoteTJoOU1UZEE5Qmttb2hNTlh0SEFLdVV1Q3pEWHl5ZjZmN01Va1Q0UUpTNkI4SGhDSkZvNkkyYUI4V19qZ25jbC1Qd2xqcFpqVE5aY3l3Sksxa0hlZGkyYWF2UmZaSmROa0VzZVo0ZFFoTFJpNkVTUUFlRXctbHFkWVUwTHgzY29yUlZKeTQ0V2lj?oc=5",
+    "time": "2026-12-23T17:29:45+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -201,23 +208,16 @@
     "event": false
    },
    {
-    "title": "What to Expect from Gold in 2027 - Morningstar",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Zb00xZG5fUTNOQjFfRmRQTllJWkI4Y1IyanIwbTBwN05FRmhDLVc2TGJ1UlJtZl9ScFhVT2FadTg4bFlfS0g4QnJvcW4wb3JTNk1SX0FwSXAxV2hiYVFtQnBGaHh6cEM3cVpmQlhTelowZVhL?oc=5",
-    "time": "2026-12-23T08:08:43+00:00",
+    "title": "My Christmas gold price analysis for swing traders: Why $3,631 could be the turning point (video) - investingLive",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWUlMbFhSLUswemdUSzZuTl9jVEpIYy1yYk5YaDl2MW1oYXJQeHdjX1h5MUVRTGRScFhEUnVNWERVVktqQnUwNXBZdGhIQWZqOVZjTm9qTVdQcy1aazJibFJicFhSYVoxalBIbnE2Q3RXUGZxRmZMOTNET192V3VCeF9sR19jVVZQUURQcTdtYnNGRWEtcHVwY3FyLW5MQ19uOS1vblRmT3RBUXRZOUhpUlhQQTlkNkpXeW1YWmdmci1iSUNYQ3VPWW5kTzNidDg?oc=5",
+    "time": "2026-12-23T14:06:48+00:00",
     "sentiment": "neu",
     "event": false
    },
    {
-    "title": "Gold drops as U.S. data bolsters case for Fed rate hikes - CNBC",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTjZOUnU3ZXc5dHNWTTJzMnZvcUJkVms2SXYxb3hPOWhDVG93dF9LT2FoQVBGdk1HeVVNaW1YU3dEUDJUZS1xeW1pT19mUzZnYmlnRndEZTRfRXZtWFhCVks0SkFKYlE1dktxbEdhZVpNb1lNcTUxSndZTDNuYzgwYUhB0gGHAUFVX3lxTE5ycTVWOGFZaHRxUXFoTlNjNjlnUkRuUzVuSW1hbXl2Y1JQQ3Q5YzZYT0R2aGZkWEJsZ09XMG9pU040UmJvVWJTZ1JSWlhodU9YM0xXNEJwRmR5M1hraGpNdDBwaWJiS19XMnhWOTVuU29rWGx6YXJmd3UxZUZncklET2lpSV9kOA?oc=5",
-    "time": "2026-12-23T04:46:00+00:00",
-    "sentiment": "bear",
-    "event": false
-   },
-   {
-    "title": "Gold Rate Today in India, 23 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
-    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oS1doakpSUWg2blRCZGtNeWp5UXFadUo5cVZtTzd5bzBsdHNnUHlsTG9KVEN5UGVMaENmNVNDSGxrVmVLaHgtYWRPeEE?oc=5",
-    "time": "2026-12-23T18:53:26+00:00",
+    "title": "What to Expect from Gold in 2027 - Morningstar",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Zb00xZG5fUTNOQjFfRmRQTllJWkI4Y1IyanIwbTBwN05FRmhDLVc2TGJ1UlJtZl9ScFhVT2FadTg4bFlfS0g4QnJvcW4wb3JTNk1SX0FwSXAxV2hiYVFtQnBGaHh6cEM3cVpmQlhTelowZVhL?oc=5",
+    "time": "2026-12-23T08:08:43+00:00",
     "sentiment": "neu",
     "event": false
    }
@@ -247,7 +247,6 @@
   }
  ],
  "series": [
-  3721.0,
   3725.8,
   3722.4,
   3718.7,
@@ -396,6 +395,7 @@
   3605.6,
   3625.3,
   3621.5,
-  3626.5
+  3626.5,
+  3635.5
  ]
 }
