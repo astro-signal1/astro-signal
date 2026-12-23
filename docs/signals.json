@@ -105,10 +105,10 @@
   "edge": true,
   "optimized": "2026-12-20T01:47:25.326919+00:00"
  },
- "updated": "2026-12-23T17:46:14.523297+00:00",
+ "updated": "2026-12-23T18:51:30.556776+00:00",
  "demo": false,
  "symbol": "GC=F",
- "price": 3605.6,
+ "price": 3625.3,
  "status": "active",
  "session": {
   "filter": true,
@@ -134,7 +134,7 @@
   "net_pips": 586
  },
  "news": {
-  "score": -0.17,
+  "score": -0.25,
   "event_risk": false,
   "items": [
    {
@@ -145,9 +145,9 @@
     "event": false
    },
    {
-    "title": "Gold drops as US data bolsters case for Fed rate hikes - Reuters",
+    "title": "Gold falls as US rate-hike bets persist despite soft inflation data - Reuters",
     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRmJDVjB4WW5VUUtfX3ZFTE1mak9NTGg3YnRiTzNZMXBxRHNVM0diRURfQWJXZnYwVE9oU0MxSHNUZlptaHNFcmtKRFRKXzI5RURWMzNxRGtIQnhyemUxV0hkbFA3Ymk5ZlVDb09IRUpDSGFkM19GQS13dWdoSS1ZYmhnbGxiQ1NkODJfSzBBUmVoRmhSWXhiUWdKdUNpZw?oc=5",
-    "time": "2026-12-23T14:43:08+00:00",
+    "time": "2026-12-23T16:42:18+00:00",
     "sentiment": "bear",
     "event": false
    },
@@ -166,13 +166,6 @@
     "event": false
    },
    {
-    "title": "Gold price today, Wednesday, December 23, 2026: Gold experts weigh in on next year after a disappointing 2026 - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPWGVtZTlKdWl4V1FPTWd5bURSOGZRS3lRMXBPVGZYd0IyOGQ1d3ZkOFFxbGw3Y1ZYOC0zUjJpRVZ0MVlHSHJXY1ZRZ01LaHpxVVRSMEVONDFZSk90NkhORlRmTmttTzdOaFdzYmxXVmlLZDMxQW1BRUlEMlNFbzAtV0xrNUxLSm5ZendvVzVYdDdhek9KMDY2SjRpck5teGlUWHRBTUVHM0Rzb2lhdkhkaWhodkVXYU1GWnR1TlhTOEVrNE9aV3RPZFV2TnM5bGVIWHNZTzNVYzVLVld5R00tM2puRWZmcS1ldFExcEcwRlFWU200akFVR29YRVBxT0xjb190SlhFVkV4dkZ1MlE?oc=5",
-    "time": "2026-12-23T12:25:19+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
     "title": "Gold price at $3,582/oz after U.S. durable goods surprise with -1.6% drop in November - Kitco",
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRHRzWUhqbkpKY3dKRUQwUjVyY3hxUmI2N1h1d0V3LXdhR09RdlZ3V0lTamZUTGtzVmRIMHUxZXYxTmIyVUpNSzNVeTY1S2J2d2tadWIwQlJSbnZBenE2M2k1LU5uY0kxSV93N0pqOUg1bFdPQzBYTHMyTWR3UFVRZ2hiTXZTRXd0OHlXR2RNRXZhQTJlWEtBNGg2YXN6Nm9fZWRDVE8wLTVrRFJGV3RxSTRB?oc=5",
     "time": "2026-12-23T13:31:58+00:00",
@@ -180,9 +173,9 @@
     "event": false
    },
    {
-    "title": "Gold price falls as US rate-hike bets persist despite soft inflation data - Mining.com",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSWVtLV9McUhvTGxSc2xiSWoteTJoOU1UZEE5Qmttb2hNTlh0SEFLdVV1Q3pEWHl5ZjZmN01Va1Q0UUpTNkI4SGhDSkZvNkkyYUI4V19qZ25jbC1Qd2xqcFpqVE5aY3l3Sksxa0hlZGkyYWF2UmZaSmROa0VzZVo0ZFFoTFJpNkVTUUFlRXctbHFkWVUwTHgzY29yUlZKeTQ0V2lj?oc=5",
-    "time": "2026-12-23T17:19:59+00:00",
+    "title": "Gold price today, Wednesday, December 23, 2026: Gold experts weigh in on next year after a disappointing 2026 - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPWGVtZTlKdWl4V1FPTWd5bURSOGZRS3lRMXBPVGZYd0IyOGQ1d3ZkOFFxbGw3Y1ZYOC0zUjJpRVZ0MVlHSHJXY1ZRZ01LaHpxVVRSMEVONDFZSk90NkhORlRmTmttTzdOaFdzYmxXVmlLZDMxQW1BRUlEMlNFbzAtV0xrNUxLSm5ZendvVzVYdDdhek9KMDY2SjRpck5teGlUWHRBTUVHM0Rzb2lhdkhkaWhodkVXYU1GWnR1TlhTOEVrNE9aV3RPZFV2TnM5bGVIWHNZTzNVYzVLVld5R00tM2puRWZmcS1ldFExcEcwRlFWU200akFVR29YRVBxT0xjb190SlhFVkV4dkZ1MlE?oc=5",
+    "time": "2026-12-23T12:25:19+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -205,6 +198,13 @@
     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWUlMbFhSLUswemdUSzZuTl9jVEpIYy1yYk5YaDl2MW1oYXJQeHdjX1h5MUVRTGRScFhEUnVNWERVVktqQnUwNXBZdGhIQWZqOVZjTm9qTVdQcy1aazJibFJicFhSYVoxalBIbnE2Q3RXUGZxRmZMOTNET192V3VCeF9sR19jVVZQUURQcTdtYnNGRWEtcHVwY3FyLW5MQ19uOS1vblRmT3RBUXRZOUhpUlhQQTlkNkpXeW1YWmdmci1iSUNYQ3VPWW5kTzNidDg?oc=5",
     "time": "2026-12-23T14:06:48+00:00",
     "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Gold drops as U.S. data bolsters case for Fed rate hikes - CNBC",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTjZOUnU3ZXc5dHNWTTJzMnZvcUJkVms2SXYxb3hPOWhDVG93dF9LT2FoQVBGdk1HeVVNaW1YU3dEUDJUZS1xeW1pT19mUzZnYmlnRndEZTRfRXZtWFhCVks0SkFKYlE1dktxbEdhZVpNb1lNcTUxSndZTDNuYzgwYUhB0gGHAUFVX3lxTE5ycTVWOGFZaHRxUXFoTlNjNjlnUkRuUzVuSW1hbXl2Y1JQQ3Q5YzZYT0R2aGZkWEJsZ09XMG9pU040UmJvVWJTZ1JSWlhodU9YM0xXNEJwRmR5M1hraGpNdDBwaWJiS19XMnhWOTVuU29rWGx6YXJmd3UxZUZncklET2lpSV9kOA?oc=5",
+    "time": "2026-12-23T04:46:00+00:00",
+    "sentiment": "bear",
     "event": false
    },
    {
@@ -234,7 +234,7 @@
    "t": "50 average has sloped the same way for 20 candles"
   },
   {
-   "ok": true,
+   "ok": false,
    "t": "Momentum agrees without being stretched"
   },
   {
@@ -247,7 +247,6 @@
   }
  ],
  "series": [
-  3717.6,
   3717.8,
   3729.2,
   3721.0,
@@ -396,6 +395,7 @@
   3591.6,
   3596.4,
   3592.2,
-  3605.6
+  3605.6,
+  3625.3
  ]
 }
