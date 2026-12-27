@@ -80,36 +80,36 @@
  "open": null,
  "params": {
   "sl_atr": 1.0,
-  "tp_atr": 3.0,
+  "tp_atr": 5.0,
   "train": {
-   "trades": 34,
-   "win_rate": 35.3,
-   "avg_r": 0.412,
-   "profit_factor": 1.64,
-   "net_pips": 349
+   "trades": 33,
+   "win_rate": 24.2,
+   "avg_r": 0.455,
+   "profit_factor": 1.6,
+   "net_pips": 1021
   },
   "test": {
-   "trades": 27,
-   "win_rate": 33.3,
-   "avg_r": 0.237,
-   "profit_factor": 1.36,
-   "net_pips": 1795
+   "trades": 25,
+   "win_rate": 12.0,
+   "avg_r": -0.28,
+   "profit_factor": 0.68,
+   "net_pips": -813
   },
   "test_no_filter": {
-   "trades": 29,
-   "win_rate": 34.5,
-   "avg_r": 0.29,
-   "profit_factor": 1.44,
-   "net_pips": 2169
+   "trades": 27,
+   "win_rate": 14.8,
+   "avg_r": -0.111,
+   "profit_factor": 0.87,
+   "net_pips": -100
   },
-  "edge": true,
-  "optimized": "2026-12-20T01:47:25.326919+00:00"
+  "edge": false,
+  "optimized": "2026-12-27T01:56:56.770714+00:00"
  },
- "updated": "2026-12-27T00:57:52.013287+00:00",
+ "updated": "2026-12-27T01:56:56.772234+00:00",
  "demo": false,
  "symbol": "GC=F",
  "price": 3644.8,
- "status": "active",
+ "status": "paused",
  "session": {
   "filter": true,
   "now": null,
@@ -180,16 +180,16 @@
     "event": false
    },
    {
-    "title": "Gold Price Prediction: Investors Pour $3.5B Into Gold ETFs Despite 2026 Selloff - Coinpaper",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNc2syNHFzTjdLN0Z1SE0zOFhvUVBPQVdqVDRZX09zZFI1c1VVZEtmblVtZ0tERjFtSHVUUER3T2swU043dDQzWExtam5MVFRMY2hCcjBKZFNlUjViRlpmU3RkUGFBY3RxcW9tSkplakNnX3ZXMXZzUVQ1b3JwLXQzNTFuWjBKU1RfSVp5YTAtTHZaZGVZaTRUZm5mUUVsbnhfOGl1dWxjX3BIZU0?oc=5",
-    "time": "2026-12-26T16:54:05+00:00",
+    "title": "What Investors Got Wrong About Gold Royalty (GROY) Before The Drop - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcVAtVUxTNHlnVVk0d2NDWXV4MHNvZmpJQjEwUjc2azBId1gwdzBBbC13d245a2xKNkplOXI1eW1NbnBpYkVmYkV0by1sLWdZbjk2TkM2MWJjN1dWUG1WVTNuX01nUXoyU1pGTnljSE5ZT2lQbUllcUlNUzlBOF9NSUVaSWttUUZuTC1ETGpaT0ZHY1RQdjEyclhKT3E1Zw?oc=5",
+    "time": "2026-12-26T23:07:41+00:00",
     "sentiment": "neu",
     "event": false
    },
    {
-    "title": "What Investors Got Wrong About Gold Royalty (GROY) Before The Drop - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcVAtVUxTNHlnVVk0d2NDWXV4MHNvZmpJQjEwUjc2azBId1gwdzBBbC13d245a2xKNkplOXI1eW1NbnBpYkVmYkV0by1sLWdZbjk2TkM2MWJjN1dWUG1WVTNuX01nUXoyU1pGTnljSE5ZT2lQbUllcUlNUzlBOF9NSUVaSWttUUZuTC1ETGpaT0ZHY1RQdjEyclhKT3E1Zw?oc=5",
-    "time": "2026-12-26T23:07:41+00:00",
+    "title": "Gold Price Prediction: Investors Pour $3.5B Into Gold ETFs Despite 2026 Selloff - Coinpaper",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNc2syNHFzTjdLN0Z1SE0zOFhvUVBPQVdqVDRZX09zZFI1c1VVZEtmblVtZ0tERjFtSHVUUER3T2swU043dDQzWExtam5MVFRMY2hCcjBKZFNlUjViRlpmU3RkUGFBY3RxcW9tSkplakNnX3ZXMXZzUVQ1b3JwLXQzNTFuWjBKU1RfSVp5YTAtTHZaZGVZaTRUZm5mUUVsbnhfOGl1dWxjX3BIZU0?oc=5",
+    "time": "2026-12-26T16:54:05+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -215,9 +215,9 @@
     "event": false
    },
    {
-    "title": "Indonesia's Antam Gold Price Rises to IDR 2.479 Million per Gram, UBS and Galeri24 Also Strengthen - BigGo Finance",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Zc1RwSVFQM0puZ2gtSTJyck5IWlBNZmdQeG8wVTFfZjhfTEc3RXppelFhaDl2U2pFQ19uTWI0TW1yMnFKRTZkQ2N2S0dlUUJaMUVuOGFkTVFFeS1qWmxBYmo2ZGN1ajA3czRtMWxkTXRrNk82blE?oc=5",
-    "time": "2026-12-26T15:55:00+00:00",
+    "title": "Gold Rate Today: Check 24K, 18K, 22K Gold Prices In Mumbai, Hyderabad, Chennai, Bengaluru, Kochi - NDTV Profit",
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxObmFHNC1ZVjVPV1NDdE1lSG9ST0lSREF1d1NvUjdUQjh5ekdWRnZvSzNfajBzUGdZWUtEcFEzRm9kcG1BaDNIaXZ4WlBwbjBGWG5GSlZkYVBhSUdrSE1XbzV0cVhHaDlDalVNSGtuS1llRUVkNTBvLUE3b0p5eXVQVDRqS1dVR1lDdTVDV0hHc2lfU0NlMnNwVnBHaHpZWWdDRzliZm9JSUpFd2duSXA0Z0U3Yms2c0tnZmkxaFRUZV83cmEyQlJIZzdMTGhDNlhRX1RJbU55M3huUmNfZmfSAeYBQVVfeXFMUDdqWFZoT0ZwSEdDRGM5TnVLenNyT0lKNTQ1YV9JMHhXUHBPd01HNHk5MXN5Nmt1ZEtCdUgweVl4djFzYVFocmNVb2daODVUZGtWV0l0S1dMOEZsQlNJUGxZUERBNXk1cXJkVmMzYnVjR3lHVXdNU0R5S09hZzloM2RtRTVQMTlSVVI2azQwSlcxZFZJU3l0OVY2bEw4Y1NRS014dllMM1BmSmZFaWU4R0xnY213RTRuT0RmME13eHN4Q1pSZFp5ZDRfUGxzUldBOUdydzEwTTV1M2RwS21MTnVWTnpqQ0E?oc=5",
+    "time": "2026-12-27T01:22:09+00:00",
     "sentiment": "neu",
     "event": false
    }
