@@ -105,7 +105,7 @@
   "edge": false,
   "optimized": "2026-12-27T01:56:56.770714+00:00"
  },
- "updated": "2026-12-27T14:36:30.926454+00:00",
+ "updated": "2026-12-27T15:36:08.898288+00:00",
  "demo": false,
  "symbol": "GC=F",
  "price": 3644.8,
@@ -136,92 +136,7 @@
  "news": {
   "score": 0.0,
   "event_risk": false,
-  "items": [
-   {
-    "title": "Gold Price Forecast: XAU/USD Two-Week Selloff Puts Recovery at Risk - www.stonex.com",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOE1TR3RrakpFNzF0Zlc5NU1MT0hrc3cwOVpwdHN1Tk1QYXNzcEtnd0xrdF9qTi1hLXpEWEVPQURsbmpOaEljQnRJSWNtVnM4WFBfZGRIR2t5VzNjaHJzaDFzM3JFQXVrQkhvVV9YeW5oREc1dVoxcjNpRzNZcmh0bmVRSURlM0E1TWpxcmhCcERpY2dJalpBQjZGeFIzc0NjNDc0MjFZQU5iNkE3T0hvSmJqRE4?oc=5",
-    "time": "2026-12-27T10:12:45+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Gold price forecast 2027: A 32% rally would still leave gold below its record - investingLive",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVGNtQ1BiSGlJUmwtOFh2TU94ckFaR3RnS2QzbGdPVmQzcERvQ1M3YTRhbEFhcy1xRGVXSXpSbWUwOFZzMmFKYXk4Q19zbVF1N1ZEU3RJRzZxTjF0OFdYUXhlcGVSQ1FqdVMyLXVKNFRmNHEzOU9Kbml5R1RwTl9kVkRLMENGcWoxQm1xcDdhODE2NklIV29naFc4aWFmT3pORXo3R3B2QmVFb19mLW1JbW9la0M?oc=5",
-    "time": "2026-12-27T10:31:06+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Gold Rate Today in Korba, 27 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1nTXQ0SHVIRnRfMW1RbnlSbjZuX2VTdFY2REpTcEx6YUZKR2ZOODRscTJjUS1fTmpEaFJxQXhpYTdVNTIzYmNhZVBMb01ZZ1RnTXRGWHFUdVIxMG5JSDRCcGVOUmRQc1AtNlAweW1n?oc=5",
-    "time": "2026-12-27T12:37:08+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Gold Price Forecast 2027: More Downside Risk Before the Next Rally - FXEmpire",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcEdLejBDdl94dXhSX2VYenlTQnk4dVMtdUhrRFREV19ia2FIWFNvVnM3X0RnSWNuR3h6R2hMQ05Ha2RlRnQtYnZacHo1WkFlVlBSVUxZUmxLdVJqaWtnSWdoRTVyb1E3a2s0Vng3WEdfMnU2b1ZwQVV4cmxEeUhhRXY0cDJnVjNsa1VJMFc0Yml5LXpMM1hPakJUa0d4Tm82OHNEM0V5U0R0eWFvUkk2c2hLR0ViT0k?oc=5",
-    "time": "2026-12-26T00:26:00+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Gold Price Forecast: Gold, silver prices likely to remain volatile this week amid thin holiday trading - The Times of India",
-    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNYWQ3OGlTamtKQWhWTTJfcmFvVWw0MmgzUFZQdnNfaFNjNkZHSjJfWXZFbjdoMkxzbkFGMWthRnRGV0RSZTl4Z3pMaldKU191UHhuQTZZNjdCbG1CdWhZTVFPVDREd3lRRmtObEVqRk5IeUhIRk5qWURybkVFNVFIOFljX0lvRFlienU2bVBBcnF0OG56aXB2b2VnaFdPNzAyclFvN3A2dVpkanFKVTZoQ2VVWk1qRFhyWnVLRkFDdjZ5N0ZkZTFOMGRQQ2Z6eFlHZm04aHh3dUt0UXdjV2VVanNuZVpqM2h2NV9iREFTNzVXMk1MX2V2MFd3?oc=5",
-    "time": "2026-12-27T12:41:00+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Gold, silver price prediction forecast 2027: Experts forecast rates for New Year as bullion rises before 2026 ends - Livemint",
-    "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNdXloN3UzWGs3UnJscVRpV2FEWkFpNFc3bHpFYTNJaEZJQzN4TkRhQXRPYU4wWUhKWXhPMHRzcThZQUVTUFhVNGVNVzBxbWdESXJuOUlUa2NmdldzNjFYaG9xSDlYdmY5Q3lFQkRBenJQbGNocWtZdjJkTWliS29OMEZscmNocEpEQk9FOXo2MnAweW9PMWFLeU15QlVqWTFVZHVHdzI1YVV4NUZhanJOay1QaG9pc3pTUXZkckRHekFJWm1XTW52UFMyNjVuV252SmM4VVlRVVk4MEZtc2s1MFZ0MW5KcTZKZURwRWh5a0RqLTZMWjRad0pEVjVyVjRRVk5PTUhkb0dyczjSAZACQVVfeXFMT3VjWU5LLXZHbmh3a0Vqc1AyQTBRbDVJOWI5R3l1bDhVVXo4MHJfUy1WZFdkMW11VmV4RHpHLWVTZ0tYSC1JU3lfV0E5UzdoSy1xVXE2VHcySlRReUJnX3NtWWQxR3VPTGZuS2YyZkhjLTk4YU1zOExpeC1PeU14X2Y4cUN1cENyRWlYN25sZmdwcFZFSDNvZ0dyVFFEckU1X3hSM29uVkt6SzVzeEhKMEJ1eFVRYTRGNHRWY1BhMGJ2NjlCV2RyMkE4OGRrVXBSYkU5NmxBaGFRSW9XcnJOdHdyd25Dc0xvcmI2cU5KX1EzeGpnbTJrWjJrdmRySXhUVXdyTHdIUFJGa1ZzU19MS2s?oc=5",
-    "time": "2026-12-27T05:01:47+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Boom in 2025, bust in 2026: What will happen to gold and silver prices in 2027? - The Indian Express",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNWtxdkthM0lGVk5maFV3emswYXdDTmlKYnROczYzNlZ3WU81eXNqTnhBSmhKMDJBb1VLZFNZUVh6bm5GRFpZbk1ObW5CQ281NGRydDBmSmJKYnplRjdLM1JFeE9LV3NOQl82RXh1VzBkdjNBbHBERTJodHpkWG1EYzFxZUlBVk5PSnJvYTlkQWRlb3kwQzBXOTBJNDMzS29HWklqcWl6WWVLQ3ZQWkhRdExDaGdCZ1JrT0RDbWRwUGRJaEtpVGhkY9IBzwFBVV95cUxNQnFXNnE0U2REN0laSTVJUjRFTElVdkVZdDMwUTByYXBoQllRQ1h2b0VTbm51YVI4T2k0ZE1mWXNHWkphRkZfdDFuRHh6WExfaUd6bWZFMVdYSklOVnJHY1BHV2N5VmpENm9pODRPemtCYklRVzN4LWtYTngwZlVBZ1pUUWJ2b3NUNEFkc3o3c3BUbVpldzRIVEkyTi1OX2h6QXU4b0w0VXZEX1ptTWV6ZFNUZkJpZGNTTXFoVjU3NE94WTJRNG52enNaakdnYkk?oc=5",
-    "time": "2026-12-27T00:35:58+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Gold price drops by Tk 1,574 a bhari to Tk 2,00,504 in Bangladesh - New Age BD",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQX0wzM3IybnNEUTFieE1oZUlsXzZsTFFNUFVreGZHX0RCWWFuaEJMbzZSU0lkR2M5MnN5Rmx1M0ZLTUs4aFFqZTFKS3ktUm1Qbk1mMF9UN0lBdERsWlMyMXo1UkZPVnl5bjk0Y1E4VHZYWU5GVDlmQmdpVTV4VG9wRGtBZjVtXzRCb3k0WTgxam1icnhQbVRKNEVqc3RhbnZZQXFER0xhelozTFU?oc=5",
-    "time": "2026-12-27T05:16:00+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Gold Price May Rebound in 2027, Say Goldman Sachs, BoFA, UBS, and Deutsche Bank - Benzinga",
-    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPaU9KSGFleWFudDg1N0xXbWtPUVdscUVwWGVrckd1Q0UxZnhObF9kdjRDOWRUMkg4ZDBkNkd1c2J0Z3ZJZTV3QmhfTjN2d0Q3SmpFS1VkUjBmUEwwaDMxOHZjNzE4X1V4ZlFweXZGeVJVczRydWNGekpaU3Q2QVAzd09NVlNIUGhQemRwUm5aV1YzTHRyUzNUUXRtN3hNSFhYakltV21PdmJ4SXF3c0I2ZUZndlA3TE5FMkhVbXlxXzYwQkN4dHB1SXFFdFpYZFZ0?oc=5",
-    "time": "2026-12-26T15:30:06+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Oil and gold industries look particularly vulnerable to a crash, research suggests - PrimeXBT",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbm9BRkpCeHBGWkU4blpNNFlUV251Z0ZJaGg0bGZZRGZ5LV9PbERUZFY5MXlSOTRRWVlhYkU2T1ZublQyRkZKVklSNGNST2ZNaXVleVY1dkxCSW5KalExaVktN3NsUURldTYwaGtNcy1SWDNnanp6aE50bGRCQ0JkQXJfMFRRTG9neld0R0hfNmVBQUU1ZzVPWmVKMnR0UlIxNG1ab1lBQ0dEUjA?oc=5",
-    "time": "2026-12-27T14:02:20+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Gold, silver prices today, 27 December: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and Kolkata - Livemint",
-    "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNV2x1dThPeGZlOV9kN2lBd014SFEtSmxsYVpYSlNjejc3VEcxbDl2N1I2QXM0cXhrSVp6Zlh4QkVERjlPREpoZDhZRzhBXzJiZ19kTzR5U3daRFdnN09SNnJURWZOaDR4dkg2QzBrTHMtOW1GNmFSaklVbGVaZkk1aFZqd1d2VEJlcC0yeUEzdFVmcGFsVERGQUJKZDM1MjJCWE5ZSy0yQlQ4ZHFGMlV6eXdQam5qeHR3UVN3bVBGRVFaaXVCeGs2Yk9ibllvd0EzUm1rZlJ1UjY3OU5xT0xTQllkNDVoV1hqdGNNNWcxdlZYOVMzVUNIRmNwTm9UaEhNVGhvTUUyaU0yd9IBjwJBVV95cUxNTk1WcDFPUC1YY3Z5ZzNsbDU4OFVteWtpU2ZDM3pCRzQ2MkpGMmYtWVRubXVoYzVFNWU0TUxySFBJS0VPbk9BMWR4RWNOY1JZczZLYnUxVHM5dnhrQ2xKRW9NbWI0c1pwVUF3ZnJnY2RyUThLTU5sR0h4XzlkMDktOEViWjlUZTA4cmlfQTZfRDlYakxROWFKeVNlQWZKNFJZR1Nsblk0RXU5M2EydWJvYWlEZEc3LUJwc1lJeF8xM2Q5Snl3RnRrY1BlTzl4UDRfTWRiX3p4RHB1bkdqdERfbTMxV1dVZUJYN1g1MlVVeDQ4cUw5bGxaY3c3aGtTYThQaDhNcFhuWnBManRGdmhz?oc=5",
-    "time": "2026-12-27T01:13:08+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "T\u00fcrkiye eyes 40 tons of gold output in 2027, targets 100 tons annually - T\u00fcrkiye Today",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNczhGWmJvblVLd3hQeTFVWEhkWXVQQmt6QUtIaGNoNW9wWUtCNFdxanFUM0YtMFR1cEFiLTE1Z2llQVZJNmpYRm92MFE3aGpKcE12RjdGSndlbmh0Q1VOUjNsYmtwSFFicFFPSi1RNXBreGJHekhMbE8zalN5NDdNV2MwcGdGNG02dkowT0ZERXl3dkNyVU45dGdVRzJKSGhQNk5zWFZtazBjXzB4ZE1VMVRnSGs4dw?oc=5",
-    "time": "2026-12-27T12:04:53+00:00",
-    "sentiment": "neu",
-    "event": false
-   }
-  ]
+  "items": []
  },
  "lean": "BUY",
  "checks_now": [
