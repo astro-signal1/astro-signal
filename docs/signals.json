@@ -105,14 +105,14 @@
   "edge": false,
   "optimized": "2026-12-27T01:56:56.770714+00:00"
  },
- "updated": "2026-12-28T07:58:26.398093+00:00",
+ "updated": "2026-12-28T18:54:31.974487+00:00",
  "demo": false,
  "symbol": "GC=F",
- "price": 3616.9,
+ "price": 3601.5,
  "status": "paused",
  "session": {
   "filter": true,
-  "now": "Cambodia",
+  "now": "New York",
   "windows": {
    "Cambodia": [
     "Asia/Phnom_Penh",
@@ -134,90 +134,90 @@
   "net_pips": 586
  },
  "news": {
-  "score": -0.17,
+  "score": -0.08,
   "event_risk": false,
   "items": [
    {
-    "title": "Gold drops 1% as Fed rate-hike bets, firm dollar weigh - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYkdWMmhTeWFpN0YyUVVyTVBZd1BZbUhSVGxRNUVaN0pHemVLQ1JjY1FpamZCTVVLd2FDZkxMYWpVeU43QVFGSlJJQXhZc0NVdHZiZGFUNi1Vck4yd3ZCVWFyQlVQRGJXa0pFQmt2YUI2X3ktQXFodnpydDZtcWhIMnZUV20wRzE0MF8zTHprMFFQMkJuY2hGQ2dodw?oc=5",
-    "time": "2026-12-28T06:06:19+00:00",
-    "sentiment": "bear",
-    "event": false
-   },
-   {
-    "title": "Gold, silver prices today 28 December, Monday: Check 24K, 22K gold rates, 999 silver in Delhi, Mumbai, Chennai - Livemint",
-    "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQQU5SclpfOUVIM0dzVjRvanU0TWtxRUZwWlJiakptMUJkZllaTjlMNldOdGZSa0Y2WGZSRVNReHM2M2Z4VjN5MTJKYUxJZk1NSkFKUk96RjRTMFU1c1Z1U1NLQ09YWHhjVFdnRG1FUFdOaklldmVncE5tVmk3MUo1NWdFRC15ZDh5VDZCckdaWGk2NnFPcXkzbjh5aVdiejhESTJNeGRmLThWeFd0RTB5TjloUXJKMVBiY0xpMTNMSGRiM29iTDNaREZnUGJiSlNtZ0JuY3g3Y0NCLVhYZmtJQ1p4Ql9Zb3c3SFF5T2JQcEg4RlVSMmFmclhwN1BvMnp10gGGAkFVX3lxTE50WlV4amRhT1ZGamQxYkExWER1TjJFQVd4ZlVrTlNvTUxqSHN4M19YUnd0am5ZT1Q3bDFFbmZ6djhKTUs0YmNzN2o0TlNxWlBLZzg4aVhrdEFGeTFwS01tWVF6NG5tMF9QY3RmekROOUVJdjlLWkhzTkNVRjF3ZTVEdUVEcWJ3T3ZBdi01MTFWaHBKa1BTcTI2b0NyWnFfS0VfdnQ5YVdBMHlYVHhCMXVmX2dlZ096YTdybVl5bUhpREhORjBfc1dvQ2VUSjZxYkhBYUZwc281RkNvWUJmVlc5SEgxRDNaQUdxN2ZFQlpwUWY2NjJGcS1KZjB6RXlmOUd6RDJ2Zmc?oc=5",
-    "time": "2026-12-28T03:58:48+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
     "title": "Gold Price Forecast: XAU/USD Two-Week Selloff Puts Recovery at Risk - www.stonex.com",
     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOE1TR3RrakpFNzF0Zlc5NU1MT0hrc3cwOVpwdHN1Tk1QYXNzcEtnd0xrdF9qTi1hLXpEWEVPQURsbmpOaEljQnRJSWNtVnM4WFBfZGRIR2t5VzNjaHJzaDFzM3JFQXVrQkhvVV9YeW5oREc1dVoxcjNpRzNZcmh0bmVRSURlM0E1TWpxcmhCcERpY2dJalpBQjZGeFIzc0NjNDc0MjFZQU5iNkE3T0hvSmJqRE4?oc=5",
-    "time": "2026-12-27T10:12:45+00:00",
+    "time": "2026-12-28T11:57:49+00:00",
     "sentiment": "neu",
     "event": false
    },
    {
-    "title": "Gold price in India: Rates on December 28 - FXStreet",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYlo5eXZBa1o5dHJXVUZqWnpaXzVVVGs0eGFqT25hdFJGcDZ3M2NxUUNYTnZKalNKTFRmT2FRbEJwcFk4djJzdmQwc2pXNWNYWUJ2Q1Zyd09Zd1NwcG9PbHN5dThpUzVlM0gyWDkzZ2pvNExpNzRPVkkxaHM2STk5WXZLX2FHWVBfZlVFUlJyTjNiYTVaTVlvam90WVVueVpwZzRlaDNB?oc=5",
-    "time": "2026-12-28T04:36:09+00:00",
+    "title": "Gold slides over 1% as strong dollar, Fed hike bets weigh - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYkdWMmhTeWFpN0YyUVVyTVBZd1BZbUhSVGxRNUVaN0pHemVLQ1JjY1FpamZCTVVLd2FDZkxMYWpVeU43QVFGSlJJQXhZc0NVdHZiZGFUNi1Vck4yd3ZCVWFyQlVQRGJXa0pFQmt2YUI2X3ktQXFodnpydDZtcWhIMnZUV20wRzE0MF8zTHprMFFQMkJuY2hGQ2dodw?oc=5",
+    "time": "2026-12-28T14:37:42+00:00",
     "sentiment": "neu",
     "event": false
    },
    {
-    "title": "For 11 Years, a Nurse Spent Her Overtime on One Gold Coin a Month. Now 68, She Has 132 Coins in Her Home Safe That Cost About $182,700 and Are Worth About $482,800 - 24/7 Wall St.",
-    "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPcjc1cXhGR3QtTG84NGJCbEhGSVhmNkVacEFjWFRZd1JicE9neUc2XzhZellHbmhLV0VvRDVDWDA0U3BwZ0M3RElXaEptSk5DUmRFeVBTUDNtOEF0bTZJUENxcDZYdHRSbXZKTkt2T29NVklRU0lLZEo4VTBFbGJtbmV5cVlRR3ktck5QeWM1aC1uOVEwRUhMeFlSVWxFSlJRVkhmc3g5SzJkUWlTQ09PMjd2U0lWQlkySWFEMU9aUG5GOXJQc1ZwbFlIUnNjUFZQeHV4TlNTdnFiSEJGMEhVNURZSERzdnAzTjk2MEJTTDljV19JX0JONlRqT3JoTVJIMENKY3BkaENMcXRpM1Q1TUFPcWJLS1dVTUJLVktta1dCRUZWME03OVlyMUpmcHFF?oc=5",
-    "time": "2026-12-28T04:18:00+00:00",
+    "title": "Current price of gold as of December 28, 2026 - Fortune",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9kUXBNaGNxMXRRNHB2eVNxcl9XNldmRzNOcllLcWllQWIyT3MzU1NNSGdEekxHWWRYZWR4QlN3MmhYOUMxeXZ2dDYzWjFLZVR1SGc0WElaQzJDanpRNHdjXzlCbXNRTnNmVTU1YzRR?oc=5",
+    "time": "2026-12-28T16:07:00+00:00",
     "sentiment": "neu",
     "event": false
    },
    {
-    "title": "Gold and Silver Price Forecast: Strong Dollar Adds to Selling Pressure - FXEmpire",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPOS1tV2hQVWdNMUZpeEVDejZ1U2FZaWttNGI5RXZmaXR6Q01xVDJabnExLXRrSmNSdEc0U3VsTDd4UGdZNnJ4akk0OHlVUXh3MGpoQmV3TUdpM2I1Z0I2U1BWTzJwMWdXUEJwajYyRFplLWN0TlBLNUpLNXppZ2pEd2hKMTE0aEV1UTRfQUw5X2tER1JfaURObFRtRlpfMEtZdi1lQlFTekk0R1UzVlo4SWVEV05RTTRwZHBMVQ?oc=5",
-    "time": "2026-12-28T06:08:34+00:00",
+    "title": "Gold Price Today on December 28, 2026 - USA Today",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZG5hQzVuU2hQQkwybzFpdDVud05Nb2NJb2pMdkk1LWw4ZnhIMk5teU9vakdud1VQQkI4dGxQMERJWGZBdDUzUzEySlFEN3ZXMTJqRTh1bTlHY0RkbVNYMXp2U3JpcS1pOFYzQ3NRWUVzdEw5LUhsUVQyRFV5N2tPb0lQRFBLZm5pTnYxemFRb3J0QzJoV3ZEVGZIMjlqcXoxc0tJ?oc=5",
+    "time": "2026-12-28T17:09:00+00:00",
     "sentiment": "neu",
     "event": false
    },
    {
-    "title": "Gold Price Outlook 2027: Interest Rates Hold the Key to Recovery - Industry Odisha",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPc2hyb2h4MzVJREpiX0pwWUJwMzNoZmsySGJYREVSU0pCTkVJNENuczFXTUtJdndfdDREcllORDk2WVRiRUVhQ1dXSVhmbGxncVRpaTE2WEpsM2Z0czdmUng0amhwS19SVGFUUmx4TWdQM3VoeFNSX240VG1SVGpuMjBpZkRWaHFWQ0NYWUVFR01sa0NubUdCMmdYTU0xa0MzYnl0OEtn?oc=5",
-    "time": "2026-12-28T07:00:05+00:00",
+    "title": "Live Gold Prices | Gold News And Analysis | Mining News - Kitco",
+    "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1UdkpOblNuTlgtTFlrNDlxT3I2Y1dkQlQ0YmlQSzNvbURzWmJtNUxxeDF1VzF3LW1TbmtkazE4VzFNYWw4bDRR?oc=5",
+    "time": "2026-12-28T13:30:00+00:00",
     "sentiment": "neu",
     "event": false
    },
    {
-    "title": "Gold price forecast 2027: A 32% rally would still leave gold below its record - investingLive",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVGNtQ1BiSGlJUmwtOFh2TU94ckFaR3RnS2QzbGdPVmQzcERvQ1M3YTRhbEFhcy1xRGVXSXpSbWUwOFZzMmFKYXk4Q19zbVF1N1ZEU3RJRzZxTjF0OFdYUXhlcGVSQ1FqdVMyLXVKNFRmNHEzOU9Kbml5R1RwTl9kVkRLMENGcWoxQm1xcDdhODE2NklIV29naFc4aWFmT3pORXo3R3B2QmVFb19mLW1JbW9la0M?oc=5",
-    "time": "2026-12-27T10:31:06+00:00",
+    "title": "Gold price declines in line with equities after US strike on Cuba - Mining.com",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObnRLbXJKck12dUxhbGkwTUZmbkxZSzZXOGFmQ29sSngyUjJlQ2tmUXV6Z1ZiTUJXNUdCV3g0cUxPNU9CNEI5Slh3RjA2c2xPWmpiVXR3clpMOFVEY2N2Qk1HOUJMX3dEU3NqSVRZMG1jZG04OTBuSGNNY0NJcHdEZEc3bUgtSTJ6ZFNacjVGY3NOMGEyQU5WVQ?oc=5",
+    "time": "2026-12-28T17:18:13+00:00",
     "sentiment": "neu",
     "event": false
    },
    {
-    "title": "Gold price falls below Tk 200,000 per bhari once again - New Age BD",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORFp2dTV1NXdEM2VWMmV1a0c1Tk1UbVRGcnNMVG5Vdnd6dHlZWlRUQkRNZzFlTlJLYVREQ0trR3V2dElQSUJJWVVLNDNTRWNoX09BWWFMMVdVOG40eW16T1NfaFJPdkxaeHhaa21tRmwwNVV5RUlUeF8wUmUtNi00VWUtR3hmbTFKU3pXV3lBWXp2VFBCNVNORl9Ic0RtY3c?oc=5",
-    "time": "2026-12-28T04:10:00+00:00",
+    "title": "Gold prices today, Monday, December 28, 2026: Gold prices down significantly following airstrikes on Cuba - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQaWk2QWdGdzFWdGpCNWhIRkpaU1YtRTFQZHlkNWxtRXFDcFNfSjZxWWFCS2NNWUpoLWdySkRYUXdqTERZZEVEdWhGdy00RU1taUNVR0VmY2NqVmZwRUxOZWNBTzZtX2J0TzJCTUJzdTA4ZXBJX29GN2NldGFUTFRBSDNnQ0ZHOVlCZTNMMkJ3QjNrRDBHQXAzVEtBRnBHVnFocENES1VTVHdNR045anZkeU0yWTNndzJPNlBGMThXQmQ1VUR4a0FZVFNfTDBfWV9ydGl1dWJZeUZCOEIzaXFBM2x4UDg2aGFtckdiTkx2TnQzcEF6Znp2NnNJVmlSWjcwRm5sTE1iNC0?oc=5",
+    "time": "2026-12-28T14:58:44+00:00",
     "sentiment": "neu",
     "event": false
    },
    {
-    "title": "Gold price prediction: Bullion experts project rates for New Year, 2027 - The Economic Times",
-    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOR3B3b2d4TzJrOEowYnNHdUxhZTF0NHNpQnVENG5fRWtVV1pLM3hwN1o0U2J3Nm81UjZlNk9idkFpRG5Ja0xaU3NyMFgtTXZVWGk3cnhOUHc0cVJMYjBqNnVOeUtXczB1ZUZGcGtJTVBINFdvUG96Zm5OUndUWDZtY0M5X3pUSTNwZDdSX1JaUWxrZTdIUmpmbUl2aDhYd2txNExxcjRCRDViMGpybkZpcHFXbWxBYm92M0FxWVd4OElaQk1NN1hDaDhZSXBTcWhCVzZLcdIB2gFBVV95cUxPOENidWVLX3RyWk9tLUFXZnNQdGl3LW93X3llOWd5aURUZThGOVRVWEl4WkhlQlJJOVl3VFVveXF3UTBaNnhueXpVNk55SzJ6UldDS09jZWhBbFp2VTN1WWljWm1temlQSlBPbG5KWXl0LXdpOXl4WmhveEJuM3lCc2I1bGlXbW9lMnd1ZU5rNlZ4WlVQaVYtbDJFSlpWQk14bGhleHl2MDVTVnRndUlRNkU1MkFxU0thUGpCNVdEXzVLQ016T3o2SkFnWFloMmVpMi16REN1U2JKQQ?oc=5",
-    "time": "2026-12-27T14:30:37+00:00",
+    "title": "Gold Prices Today: What Investors Need to Know About Gold\u2019s Latest Move - 24/7 Wall St.",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNDRheDE5Y2VQckh5S2xsc0xVOGc4MURWRFhuUWpQamN3RXZkdkI0cEh4cUpkYTF4VTVhanJlTjNoRE9DQktkUnFmcmZaZE1USGtKZEE2Y3F1SldGbHJ4bndIaGp1UV9zU0lQODZPMFBFczgxUHFxSTczQ1ctaUVRRTNjX0JZcEFOVFlzMlhPUHF0cFBLUWtZTkJHZjV5VE9GZjYwTUp0ektJLVA5eUVaZVRXUDNPZw?oc=5",
+    "time": "2026-12-28T14:39:00+00:00",
     "sentiment": "neu",
     "event": false
    },
    {
-    "title": "Gold Price Today $3,639: Four Sessions Left in a Down Year - FinanceFeeds",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbnVKY0F3NlJuSEhaLXZwdHM3cWlxdkFhd0k4UzJ6Zzg1V05BSW5fYjU3UFJsYTFKMHNaWWc4UE15WkdsQUtESVJBVERRdXFJcE9yU0FFWWcxam5JcmZ1Qm9US2tXTlFvSmZWWjJtamRablZQMUtkT0xxTmdXZjctOFdvTkVJeWpPRjF2cnpuRGFKZmtKOW8zdXgwbGVuWllaYldzSkVZTnFxR2JaemR6YUJyRFNwOEdqblkw?oc=5",
-    "time": "2026-12-27T13:19:50+00:00",
+    "title": "Gold price falls below Tk 2 lakh a bhari again - New Age BD",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaGRGaVMtYXdIazBQMzlEQ2MtYVNDNEdvN2FIdTM4QmF5TENpeHQxU3UwVHBubnRWTExrME0xWVQ4RU9JWGdtbU5RQmlHemJZZlVwZnJtLVNxTmluMy1iclp4ckh5VElxdHBqZ25uWS1wUUNlc1JaQ05KS3Q4NHB3OU8wRHU1Y2JOSHRfZlBaX3F2Wm5EN1dUYnhRLW9RLTVYNThCSDVn?oc=5",
+    "time": "2026-12-28T17:30:59+00:00",
     "sentiment": "neu",
     "event": false
    },
    {
-    "title": "Gold Falls Rs 2,200 and Silver Rs 45 Per Tola in Nepal: 5 outlets compared - NewsCord",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZHZFdlh1bXlBT1F4Uml2VWF2ZUlxS2xBbnZlSm1WdHhhNE9sTTZNMDlfRk5hVHhGMmhzWFMtMHo4RVVnMXJoVEJpUDB0V2lSV1Y2aVVEN3puZmNNR2ZJTzVzMVlxY0FzVXNiS1NfZGd2OGxySGd1TWhVMVhQdUVDR2IxNFhVOUd4c0RsUVlEcVI2d0YzYVE3clBaTmgwM0FRT0pxbW1GZzF2N3VNcG45X003MDhGMU5Pc3ZmNkM3SHo5akhlUkE?oc=5",
-    "time": "2026-12-28T06:25:04+00:00",
+    "title": "Gold Price Forecast: XAU/USD begins year-end trading on a bearish note - FXStreet",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPemFXODdqM3R3ZmZxcXFkMzhGN0tOcjllaV9ja1FoZW9FcEpMamJPNk5KR1pWOHZpdlMwcEJpbzQwYklKZ2Y1T2djdWdRc3EtRHA1SnFJNUItWlhER1pUeldsNVJ6VC01SVlXR01SX2tmb1U3T3I2cVczQWphOE5GMFJEekF5OU5NYkdmY2hQMGg0aWo5UmRQVGhZYjVXMDE4bldXZG4weTBNY2tyNmQ4b2FR?oc=5",
+    "time": "2026-12-28T03:04:11+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Gold Price Today on December 28, 2026 - Detroit Free Press",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRW1Sc0NlZkhIakY3RENtVUhPYkhYUWRmU0xicUVsV1hxTnJEa181ZGpROTd2SXhCOEo0dkY0RkRMVDVZWjFGMjJKUUkzUi04QXA4anZCUTFzODlCelZJZ3BfdjFvR1NLOVJNNHFQTWVWQmFWWGgwOW83ZWVjZTJsb1hyRV95cFZPR0lIbnZLSmtyR2dCcDNDSjhpZzIwS1k?oc=5",
+    "time": "2026-12-28T11:11:51+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Gold slips as firm dollar, Fed rate-hike bets weigh - CNBC",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQY2g1cFRtVXdPblNudTZQMWVfQVc4RjNneF91MVBHRVYwajZZeXJfYzlJRHA1NlZkZ3ZDOGJ1elFnX2xJVllvVGhEaFFPc3puWld2S3FCdHg5eWhhR2NrRW12WVdTNEo3OGticHdNZDlka01QRkNzVlVBS3RtM2dIcy130gGHAUFVX3lxTE9jczhSd3QwX2dQN2JqN3ZsTjBSOEtDaFRKT2VoWk9PdUkyM1hseWFTVjc5VjhxM0IyNnNyVEh2Qm9HTlphSGpudjN5RjhMdV9ZVUNlZS1hQnpNV0M3RXNWMVRFemc1M1daYkppVWVRalQtV2kwSjh5MXdNcWxielpNZG1SeEZ6RQ?oc=5",
+    "time": "2026-12-28T05:55:35+00:00",
     "sentiment": "bear",
     "event": false
    }
@@ -230,7 +230,7 @@
    "t": "Trend agrees (50 average vs 100 average)"
   },
   {
-   "ok": false,
+   "ok": true,
    "t": "50 average has sloped the same way for 20 candles"
   },
   {
@@ -247,17 +247,6 @@
   }
  ],
  "series": [
-  3704.7,
-  3702.5,
-  3695.8,
-  3685.8,
-  3683.3,
-  3669.7,
-  3676.5,
-  3678.9,
-  3660.9,
-  3665.5,
-  3637.6,
   3644.3,
   3641.7,
   3654.0,
@@ -394,8 +383,19 @@
   3630.8,
   3606.0,
   3599.4,
-  3622.6,
+  3628.6,
   3618.3,
-  3616.9
+  3616.9,
+  3607.8,
+  3613.2,
+  3617.1,
+  3613.7,
+  3609.5,
+  3609.7,
+  3604.6,
+  3601.1,
+  3609.0,
+  3603.3,
+  3601.5
  ]
 }
