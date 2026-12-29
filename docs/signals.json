@@ -105,14 +105,14 @@
   "edge": false,
   "optimized": "2026-12-27T01:56:56.770714+00:00"
  },
- "updated": "2026-12-29T10:45:32.537293+00:00",
+ "updated": "2026-12-29T18:44:40.327647+00:00",
  "demo": false,
  "symbol": "GC=F",
- "price": 3623.9,
+ "price": 3562.6,
  "status": "paused",
  "session": {
   "filter": true,
-  "now": null,
+  "now": "New York",
   "windows": {
    "Cambodia": [
     "Asia/Phnom_Penh",
@@ -134,13 +134,41 @@
   "net_pips": 586
  },
  "news": {
-  "score": -0.08,
+  "score": 0.0,
   "event_risk": false,
   "items": [
    {
-    "title": "Gold ticks higher with market focus on Fed minutes - Reuters",
+    "title": "Gold steady as traders eye Fed minutes; firm dollar, yields cap gains - Reuters",
     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMzlOR0lBbU9PZ1ppODd2R3BRalNsU0VkRUtUNDNPYzNFSWhRREVuVlA4YklzZ3l5UEtDQzRCREcta0dmTUhoR21WMlBPSUpKSFo1UHJsTGlQNlJkRW5TRENJT2pKbWljSjltSzBTVnRZcXc5Q3B6Z0tabXdjQlJ6SnY0cVpncjNlQ1d5LVVuVkpleV8xOVhjaDFNTWZXVjBxT3A2cW8wSVU?oc=5",
-    "time": "2026-12-29T08:47:38+00:00",
+    "time": "2026-12-29T14:29:11+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Gold price today, Tuesday, December 29, 2026: Gold reaches largest yearly deficit following Cuba airstrikes - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQLUdKdjNpWDVVMTNPSVFHeElMMVdCRFZkZktnQ3Q1bE83UDZUT3dSWmw5dnJNbFROem4xclZHUW52X3Z5cDItS05JOEM3OVVybUlTa1pMUGxGbUhacy1mWkcxSEM2NTVid3d4WU5wSlhvQnhPbm1XbDNWcTE1bFVsUGozTVRCcnVHSkVkSm8tbk4zcWRKVmNBNTNZYVh4THJ0ZGN5SUxaWEdxZmlvN21fT3FuaHBnaEkyYVM4X19EOXNFYzdNT1FkVnk4dkxXUFloNmdRLXlhYm9tTElPNTZLQlQzcXpKWVl6dlhGT3FycWZpZXV4dzNiWms0T1FMSi1SbUJsREVpbEgwSVU?oc=5",
+    "time": "2026-12-29T16:21:13+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Gold Could Rise Again In 2027\u2014But Not Until Late In The Year, Analysts Say - Forbes",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNX3h4QW1nalFkaUNyMHY4X01wWFZsMUR3U28wbHlybnE5aEpTS3RET1dyX1NwVU1NWGZ0NWJRUUxOc21nQlhuVHJqNHdRS29xVFBXMzlXWlM1cXM5aFpleXNoZXRvRFdOR1A5S0xGVXM5R1ZhWEZNSFNkMU10eTgyYXNManJ6amZIOXVyZGR4WU94dEdSY0g4N285aEx4NHBFLUZ1NXRINzZWYkN6MTZEX0tfNnJKa0VuUW5pY1BNQQ?oc=5",
+    "time": "2026-12-29T13:00:00+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Current price of gold as of December 29, 2026 - Fortune",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9FeVpHWENGRFVOb29wVHhnUktlOVhqOTM1cFpsTVRXUmozTDNkcC1Rc0paWTJ1VnB0ZEhrcFl2TE5Jd2FZTGF3XzVmcDdiQzEyMHktQnJ6dDJKWjNaMERsWFEyNTB2YmRtMFVRWlVB?oc=5",
+    "time": "2026-12-29T14:18:00+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Discovery Mining: A Record Quarter At A Gold Price That Has Passed - Sell (OTCMKTS:DSVSF) - Seeking Alpha",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMFV1TDZvaFdNOHQ1QVRLZEN3TU55MUFjLU1RVjBNZEl5TmpyMzQyRldHXzRPSTZZb0k2ekhrbEZIZkZLaWZZMnVkVVpYelBEM1JlR3BiQmFISTVQVFBuUHJYLTNJaWxaWlJWOThBQzlhRlRCZ2NkOWdSbDZMdENWSGt4dVJZUDYyU3FheGMtTGF4a2N5MWtiS1V2cDBWcTU5SlF2OXNQTFZiUzc3YWZGVQ?oc=5",
+    "time": "2026-12-29T16:18:52+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -152,72 +180,44 @@
     "event": false
    },
    {
-    "title": "Gold prices on track for worst year in over a decade \u2014 here\u2019s where they could go in 2027 - New York Post",
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYTZYcU5SWTlsWXpuZlN0N3hIc0tObWVIQVNNLUhqY2hfejducVFUM1B6VTNLQVhLdTIyWVhKMFVRUlQxbFNmYkNteGJVUUtUYy14b2MwU3BCanZmNno1LTF5U3QzODBXek04ajdpcnZ3Z3NwSW1hWmxfUTlfUzN4VzBoSF84d0dGZS1vSmxpV29DbVJBQjd5YnNGck1jZUhxTE9hQnJEa0pLWV9CZVFvZHM2ZkM2bWtMemp2M0pJM1JHdUFS?oc=5",
-    "time": "2026-12-28T19:38:00+00:00",
+    "title": "Gold price sinks below $3,600 as US Dollar hits fresh 2026 high - FXStreet",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTFVUalZ1WGJDNHU5Q3gzMThKUWlwbW1hRTZJREN4VjI4RmE3a0lmXzJyZXlsRGJIN2hyTjBuVkZxcEJGTGx5M0dLam45SG9wbzhVV0RSZ3RPcXNqdGx6ZkhRbktJZjdVU3dXSDk4UlllclowbnpQa29qTkNldTYyblRnZzVMcHA5V2xnTFRmdDFrODlsVURWd0c4VWdfSnY5eC1qdUtrc2g?oc=5",
+    "time": "2026-12-29T18:09:50+00:00",
     "sentiment": "neu",
     "event": false
    },
    {
-    "title": "Gold price in India: Rates on December 29 - FXStreet",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRHpJV29NWjlUMzBsSVZxd0ZfSUZQRjE4Y2h6RlRiLWJfcGg1Ujl2bDdBQkZLQXhFbFJMVlBfbjhCd25HMXhRcWVKcVpSTkRhbHlwNkhSaV9jajZZSS15dnoyYk9ad1hWZ1VNV3NtN1ZZeF9KWVpFelVrMWpBdC1nRWc4THdwM3h1T0tpUERTODZtWktRSjhiTW1CMW9CdzdjMUI0WDlR?oc=5",
-    "time": "2026-12-29T04:36:16+00:00",
+    "title": "Gold price today Dec. 29, 2026: Live spot rate and historical chart - New York Post",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQzhmazdqam5IbjFuZ1E2cVpla3hwbzVfaWdIek81NzFZdDdVNkVyVWpZd0xkeVEtY1NpbG0xZnBFbkdNRm5uMGVnZXJkWTZrZ1lTb1dWRjE4dWUtTFV2OFE0Y29pNVZJMG8yWFJfemp6VEhpZ2R2UEV4cnQ3eXd5QVJWS1M5NnV5bHZVdmU2dkU4TDdPdzg5WA?oc=5",
+    "time": "2026-12-29T15:58:00+00:00",
     "sentiment": "neu",
     "event": false
    },
    {
-    "title": "Gold Price Forecast: Why Gold Falls While Demand Rises - InsuranceNewsNet",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbHdIM2NONkFjQ2VIVEQ2TG4xam9YMEVOS1I2ZFR0YnVCWTJPanhuTFJ4VTlHdVk4aW4zdDFzZjZ1czBmUVZoS0kzR0dwTHNXcVNYcUtiOWVyQUV6djFodGtXNHFjRllVT2dKc2pZYzRsYTJkME5QUHNIYkx5SkRUVlF4bDUzSUxjSGRjbWh6MjVYVGJZYkE?oc=5",
-    "time": "2026-12-29T02:49:16+00:00",
-    "sentiment": "bear",
-    "event": false
-   },
-   {
-    "title": "Gold price outlook 2027: Prices could hit fresh record highs as US Fed runs out of room to raise interest rates - Livemint",
-    "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOUGJnTkkzeVh2X1FnRVQyR0hOaXhfSlRfTnFYLUdEMnlBSVpGbWwxd3lLZzJXckd5NEVIMUdBcUowbFB1c2h4aHlSelNJV1lDSDZDU21leDlfN0IxaHZoZ2FFMWhjYnlDQkI3TXVaZEpNUldEQUx3R3NTNHIxb1NDU2xfa3lhQkp3SlRUQ2JvLTVsTXFnUGRSN0psUS1fZG1LRV80VGVudmZ3c0cwZFhtR0s5YnNwUDU3RzI1eGMzQURnSU8yUXh5OTdnUmhQbk8tb0czT0RsWmNLVHRUR1JPVVF1bDJIN0pOUEU3T0hOVDlLNTlGNWVrV1ROMmhZSXhpcElKYnNrZnZZd9IBjwJBVV95cUxQVmJRMzBfWE1Xd3J5UUprQ1FEWWh2UzRqNUl0d0l6XzVGaUdBSWJvUE93MW45b3hldmJRSWl5dEhQby1OZWlaTGVVbXZ5dUpjRGhRdFRLLTBqQWdKRlkwSzhPUGpWMVZXekt4R0REdXVYQVA4OGtWby1GN2JsMGVHbC1teW1JTmt2Vm5HVk92c08tX0ZHNmlKb0JHV3gtelJhUGxYRnlacURsVVJ6RGFlNWJldVZRVWk5VUlWWHhmU1JQZ1VCRzRBN2J3MWUyRWFFSHBhTzg0Z0NkS2dCTjJXZVlaenRidHptMk05ZGVyal9Vd3Y3dHRzdGVoZTl1WUFVdnhPWm14bVFTclZtaVpn?oc=5",
-    "time": "2026-12-29T10:33:57+00:00",
+    "title": "South Africa\u2019s Rand Hits Record Correlation With Gold Prices - Bloomberg.com",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQc09vMTZULXN2UVhqOXdRejhnekdDUXNmdERqRDNjNy1MMXQzcW9SN1JKTDVkYUpiYjVhS0tGcExQUi1hQzJNcFo5MHBKdkhFM2V3TUVoNko2aWhNXzJ2MDl1VHdpcnUyVG10bUtPeUR4WjEzNFhLbFNzalA5THRlVXVXcDBDN1NXS0M0Njd5ZWM0NlFIdVA3RDdHUE5IS0oydDVicDNaeEtXNVJldEJxSA?oc=5",
+    "time": "2026-12-29T10:36:56+00:00",
     "sentiment": "neu",
     "event": false
    },
    {
-    "title": "Gold could fall to $3,300 before rallying to $5,000 in 2027, silver could hit $80 \u2013 MKS PAMP - Kitco",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNLTVwbXc0LUNyQlZEQTdHMExfZjcyRTltRXB0UTVJWV90NnpyRzRPazhOcXl0dlg5R1dQd25jUGZGQnc0X05yS1dMUHlRS2JHX2VULUZVNkdnZk4xSzJkY1M0Tm9keE94NnR5eFdsZlcyN2F5eWNFQ3Z0TTJacHpZOFczZ2lVQ2J6Mmo0TVNsbDlDVkdzV2xrYlRaM3RpRW9jdEpuNEVDdFg3b1dNd041UGJtVHY?oc=5",
-    "time": "2026-12-29T00:26:23+00:00",
+    "title": "Gold Price Today on December 29, 2026 - Detroit Free Press",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZGFNOWYxUUE4Y2NfZUw0Yl9DWjFzZEgwNUN0U2JuWURMZVJLNFhpcFNudTJSdmlCMEhSVENUYWN0NVV2S2VtWFc5TXE5V0ZqempRTWtSbjdZNWtPRVBCTGEzUXBHbS1tMWNUbWN1MHZva1FMQ0U3eXc5NWFvSW1raW1JRDgxeDJCV3p3X2hBUEhoeWh0OHBLZ1c2RVRyWlU?oc=5",
+    "time": "2026-12-29T11:11:50+00:00",
     "sentiment": "neu",
     "event": false
    },
    {
-    "title": "Digital Gold Price, GOLD Price, Live Charts, and Marketcap - Coinbase",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNby1EWjV1azFzb19NWG1ycGJWVHBiZS0yeEk0WmIxcm9iSnpsbnBDelVNaVhWdTI2TU5FQlUtYTZPWElVaFBhbkczOVREU0lmZXU1RjBVc2FOZk9CeTZrVFpfeEZOV1F4OTRUVG5ZTkh4NUpUdW4tcl8yemkzX1dWTElzTFdOLUtfUHhyaGNKTmstTGRLcWVyNGZtUHVsaEExZEpF?oc=5",
-    "time": "2026-12-29T05:18:52+00:00",
+    "title": "Gold Price Forecast \u2014 XAU/USD ($3,602) $3,827 Upside Target on 25-Month China Buying and 5.1% Yield Tes - TradingNEWS",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRk5VOVpFSWQ2ZkJ0eHdxd0lOcG9WeHUzU19vd2NFay1EZF9HcHotZlp1NVdyRkV2M3N0ZXpTVk9qUHZ4Y1NOMDhvZVliMHhZenBLZzRUNDJtWlJyYjNqMGcwM3dZRld5blpjMC01RWRLRXVVRVBSc3NUNUlFU2VqYVZaSmxnVVJIMEpyX085ZWZrR2hFel9KOFhtMU5HZVVITzVMbDhmTXRUcVRyTnlkd0R4TnVTd2tkdEJ2NEZ1QndfTGM?oc=5",
+    "time": "2026-12-29T17:13:36+00:00",
     "sentiment": "neu",
     "event": false
    },
    {
-    "title": "Gold Price Outlook Hinges on Fed Rates as Spot Slips to $3,621. - CEOWORLD magazine",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOS3oxcWh3b0NtOWIwNTN1MUdjdjNiQjRYRjBmMldHZ1FKdTR2am1mX0h4RFNodmx0RFN5VEdBN21QUHJNNVA0MXc4V3NXMnBtelZndjNzM2NOb1Jwd001N2lleUlBZU1VbkVsejNQS3BXVXpvSC1hOGRadE02RkpGMzgyeFFyc0tTbG9WaThXZC1EdXpJR0JJUQ?oc=5",
-    "time": "2026-12-29T00:21:50+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Current price of gold as of December 28, 2026 - Fortune",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9kUXBNaGNxMXRRNHB2eVNxcl9XNldmRzNOcllLcWllQWIyT3MzU1NNSGdEekxHWWRYZWR4QlN3MmhYOUMxeXZ2dDYzWjFLZVR1SGc0WElaQzJDanpRNHdjXzlCbXNRTnNmVTU1YzRR?oc=5",
-    "time": "2026-12-28T16:07:00+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Gold price declines by Rs3,600 per tola - Howl.Link",
-    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBiT2FPdUg2a0NmMTN5eEg2OEFqWUJha3BBcDN4dlFSdzdVU2FyQVZaSkVDYkhxQ1pESTFv?oc=5",
-    "time": "2026-12-29T05:43:13+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "The Lesser-Known Side of Gold in Asia: When Family Wealth Becomes Collateral - The Dark Side Of The Boom",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbnU0N2xkMFRqb0RabXMzYUFwTzg1UU9BUU5qUFVGYW5iTHhlalNISFhWaTB4TDlhTzJDTEIwZFR0aFloalZOdk9JSUZ5SnlJd3c4NmIydkR6OFVoLVJKcV9seVAwSU0tTFRvMzlIcUVNVHFWbV83WG5HaFVGQkl5STB3?oc=5",
-    "time": "2026-12-29T10:01:59+00:00",
+    "title": "The price of gold today, Dec. 29, 2026 \u2014 and the best places to buy - CNBC",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1nSndZWUdhbHozYnhkc05EcVBiS3BsZll6eXNwbEtua1hkdDhuSy1TQkJhSU9rQVkxNmllUHFqNnE5S05TMEZ6SWtXYjFwNUtSWlNBaklDVDFYN3IwU3REZ3F1cVVVcE5tdmhkcXNmS0tvZ9IBd0FVX3lxTE5KeThLclF0VzYxNzM0MG5DMXBpR1o2TjdybnFvWWw4RC1feDhUQVJ2cFhMaC1zRFJmb0tsZ2hLWmU2ajNKMXJsVmVDM1ZMYllUMm5GTURWSlRCc3phZy1rcXBBS0JiSjdtSjVlb1I3NEM2LXVzT1dn?oc=5",
+    "time": "2026-12-29T14:36:28+00:00",
     "sentiment": "neu",
     "event": false
    }
@@ -238,7 +238,7 @@
    "t": "Momentum agrees without being stretched"
   },
   {
-   "ok": true,
+   "ok": false,
    "t": "Price is near the 50 average, not chasing"
   },
   {
@@ -247,14 +247,6 @@
   }
  ],
  "series": [
-  3697.5,
-  3697.2,
-  3696.6,
-  3697.0,
-  3708.2,
-  3695.2,
-  3686.9,
-  3690.5,
   3699.5,
   3727.8,
   3728.7,
@@ -396,6 +388,14 @@
   3627.9,
   3625.2,
   3628.7,
-  3623.9
+  3623.9,
+  3606.9,
+  3602.8,
+  3602.0,
+  3600.2,
+  3587.6,
+  3576.4,
+  3565.9,
+  3562.6
  ]
 }
