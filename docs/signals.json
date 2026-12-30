@@ -105,14 +105,14 @@
   "edge": false,
   "optimized": "2026-12-27T01:56:56.770714+00:00"
  },
- "updated": "2026-12-30T00:25:40.650289+00:00",
+ "updated": "2026-12-30T07:49:51.046897+00:00",
  "demo": false,
  "symbol": "GC=F",
- "price": 3552.7,
+ "price": 3577.0,
  "status": "paused",
  "session": {
   "filter": true,
-  "now": null,
+  "now": "Cambodia",
   "windows": {
    "Cambodia": [
     "Asia/Phnom_Penh",
@@ -134,9 +134,16 @@
   "net_pips": 586
  },
  "news": {
-  "score": -0.17,
+  "score": -0.08,
   "event_risk": false,
   "items": [
+   {
+    "title": "Gold ticks up from more than one-month low ahead of Fed minutes - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkRPS2diRjlvVkpKdlBydDFvbkxaSDEta00xOFJqa2tMVHM0TC1vMFJHX3FsLTJ6RlF5RzZrLVNxNFlERGlRZVY5VWtraWFwSXlzS0RiRjVyenVXU1R0UmhTY1p6WGtTczdrTS1Ga0txQUNsUzNUZXBXUTdSWFhPYnNHM3BOZWRLM216RjJnVUJDbDZfSnZtRER5bllxanhodWllcg?oc=5",
+    "time": "2026-12-30T06:11:32+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
    {
     "title": "Gold prices have fallen 17% this year. Here's why. - ABC News - Breaking News, Latest News and Videos",
     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZmNqU3dieVBaRWpfSnNvT0lDcWZxbUllLXU4MXZVZkhRalQ4SVJMdTZUMmhkeVhNSEYxeUkyLXlQa1RpamlBR28tMU5mbVEzU3Q0WkJYeGhGTmZmam5BOU5mZEdOelMyNi1kdXh4MFhNR2lQUWt2RU1ZVWUtR082ZtIBhgFBVV95cUxPOHktS0tBMW9WWktQLWY1M21OeGpHU0JlR2RoYmZSa19FMTNLR3l0ZTVpblJoTnBhdzIxQXpRbm5hbkZCUjFDb1l1YW9ENEk0d1NTM25XZ3pMdllQUENob1RRT3NxNEZMYlBDUV9WN0hZWDU4RnlwZGlfWUhfeHZaQnE5MVA4Zw?oc=5",
@@ -145,10 +152,24 @@
     "event": false
    },
    {
-    "title": "Gold falls as dollar firms, traders eye Fed minutes - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMzlOR0lBbU9PZ1ppODd2R3BRalNsU0VkRUtUNDNPYzNFSWhRREVuVlA4YklzZ3l5UEtDQzRCREcta0dmTUhoR21WMlBPSUpKSFo1UHJsTGlQNlJkRW5TRENJT2pKbWljSjltSzBTVnRZcXc5Q3B6Z0tabXdjQlJ6SnY0cVpncjNlQ1d5LVVuVkpleV8xOVhjaDFNTWZXVjBxT3A2cW8wSVU?oc=5",
-    "time": "2026-12-29T19:42:48+00:00",
+    "title": "Gold (XAU/USD) Price Forecast: Wedge Breakdown Threatens Deeper Correction - FXEmpire",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNU2ZLNzdqOUdyRUk5dmpUc1NRZ21ORHRzTnFsbThhWUktbHZSOEE1b2Y3NkhYNkU0eHBWZEhYdGxtMDVqT21IeEJRSXg0WlNzX2wxUlR1U1V4enVCWkJoN3V5dUdDVlhxQVc3M2haMU53XzFmTVZpaTJ6ci0zbDFhcG9URkl6VlRUUnNIcW1hY0RXTUdoRF82RkZyVnI2R0N1MjlPanNxWlFGNVVaeUdjSUlWMUpRTUVfRDZEUGdtYw?oc=5",
+    "time": "2026-12-30T05:06:28+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Gold Price Today: Gold Falls 1.58% on December 29, 2026 - USA Today",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeDBxbEhXNUtpM2ZKMWlLbGZkcE5oOUdiNC1MeW1ob0paWnY2MG10dzFOX1h4YlNSTDd3RFFreDNPZmE1MnhiMG9FQnB5dV9JcV9uUUtMRUVLaGJtR1F6ZVVNaTIxR0l5R1BfUkhla204T19hdVlGeUZ1ajhlRWxZakpVU2s2OVcwRnd6WTZEX04wWHFoMGlydjBIbzBZSVZ4VmNV?oc=5",
+    "time": "2026-12-29T19:09:00+00:00",
     "sentiment": "bear",
+    "event": false
+   },
+   {
+    "title": "Gold price faces a mixed monetary policy landscape in 2027 - Kitco",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdHZlQzNPM3FreUREZVpTLVBQLVBZRXNTQnBsY0xCMVVMX004Vmc5ZERRN1V4dVlzYzhGYmtKcWhHTTdIejk2a1Vkd2V0NnFMc0lkN20wNUkteXkzWXVQdUlnMXEwT005T2hnaDBXcUtpWFV2eGg4dUZza1psY1ZSdWJ1QmNiXzNPUG5Fd0xsSlhKNERxUTVqbmFxcHZIOU1Q?oc=5",
+    "time": "2026-12-29T22:15:12+00:00",
+    "sentiment": "neu",
     "event": false
    },
    {
@@ -166,9 +187,9 @@
     "event": false
    },
    {
-    "title": "Gold price faces a mixed monetary policy landscape in 2027 - Kitco",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdHZlQzNPM3FreUREZVpTLVBQLVBZRXNTQnBsY0xCMVVMX004Vmc5ZERRN1V4dVlzYzhGYmtKcWhHTTdIejk2a1Vkd2V0NnFMc0lkN20wNUkteXkzWXVQdUlnMXEwT005T2hnaDBXcUtpWFV2eGg4dUZza1psY1ZSdWJ1QmNiXzNPUG5Fd0xsSlhKNERxUTVqbmFxcHZIOU1Q?oc=5",
-    "time": "2026-12-29T22:15:12+00:00",
+    "title": "Gold Price Analysis Today | Forex Gold Analysis | XAU/USD Analysis - December 30, 2026 - Mitrade",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOW9BSm8wQ2I0aWdkMGJVbjFSUTI5RU54NFEwZTBZdDNLdXJyMHpBS3FyZkIxeENEcVZEUTNqTjBKMkZSczh1Uy1lejBGRHptcWhXaFNKWHpMeGtvRDR3eUhCVVdIMm5LTTdnU0R5VTVKd3ljS1owTFBCcGJxYVAtaTJZXzEyeHBMdm1od0draEZxejRvSXZR?oc=5",
+    "time": "2026-12-30T02:14:01+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -180,23 +201,16 @@
     "event": false
    },
    {
-    "title": "Gold Price Today: Gold Falls 1.58% on December 29, 2026 - USA Today",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeDBxbEhXNUtpM2ZKMWlLbGZkcE5oOUdiNC1MeW1ob0paWnY2MG10dzFOX1h4YlNSTDd3RFFreDNPZmE1MnhiMG9FQnB5dV9JcV9uUUtMRUVLaGJtR1F6ZVVNaTIxR0l5R1BfUkhla204T19hdVlGeUZ1ajhlRWxZakpVU2s2OVcwRnd6WTZEX04wWHFoMGlydjBIbzBZSVZ4VmNV?oc=5",
-    "time": "2026-12-29T19:09:00+00:00",
-    "sentiment": "bear",
-    "event": false
-   },
-   {
-    "title": "Current price of gold as of December 29, 2026 - Fortune",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9FeVpHWENGRFVOb29wVHhnUktlOVhqOTM1cFpsTVRXUmozTDNkcC1Rc0paWTJ1VnB0ZEhrcFl2TE5Jd2FZTGF3XzVmcDdiQzEyMHktQnJ6dDJKWjNaMERsWFEyNTB2YmRtMFVRWlVB?oc=5",
-    "time": "2026-12-29T14:18:00+00:00",
+    "title": "Gold and silver: from record frenzy to plunge - finews.com",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPLUE2MGw4c2VDRmozWG90TFgwQ3g3Yl96OGJrdVFoWDA5ck15OVBpWTRPbTM4WkZBT0ZVaVBHSHphd3dHSnFlazFFVEZRYlZHaGRmN3BRR0dBaFljSEhQNlJkaTV4Wmx4Wi1FMXVYTk5kMlJLeTEtVzV2bkxJWW15N05QX285WVdxdFh0NXJrZHk2S0IxTEFYTFNuTXZjU3dxT0Jjd0J0VFY2RGlZQlBsOWkxU01qdzZLM1Z4WXltdTdhQ2hBQlE?oc=5",
+    "time": "2026-12-30T05:12:33+00:00",
     "sentiment": "neu",
     "event": false
    },
    {
-    "title": "Gold price steady as traders eye Fed minutes; firm dollar, yields cap gains - Mining.com",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbTEwU0h5T0tEc2RvM0R6SGdRcE1JYTF6LW8yTm5iejM5ZFNpUWJISmtHZlI0VGZjWDVIR2JlWE91cVBWcy1PTFdVRmJNRUFMSDNIdmhINkRQTFpsVzVUWFdKbklwOHFpdEQwUHc0X2J2T191MURJOFJEbkVJeU9janRVT296amFhSFZ6YUpRUWNQeWg1SFk0Tmh5dGF0VmVwUnBF?oc=5",
-    "time": "2026-12-29T15:34:49+00:00",
+    "title": "Current price of gold as of December 28, 2026 - Fortune",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9kUXBNaGNxMXRRNHB2eVNxcl9XNldmRzNOcllLcWllQWIyT3MzU1NNSGdEekxHWWRYZWR4QlN3MmhYOUMxeXZ2dDYzWjFLZVR1SGc0WElaQzJDanpRNHdjXzlCbXNRTnNmVTU1YzRR?oc=5",
+    "time": "2026-12-28T16:07:00+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -204,20 +218,6 @@
     "title": "Gold price sinks below $3,600 as US Dollar hits fresh 2026 high - FXStreet",
     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTFVUalZ1WGJDNHU5Q3gzMThKUWlwbW1hRTZJREN4VjI4RmE3a0lmXzJyZXlsRGJIN2hyTjBuVkZxcEJGTGx5M0dLam45SG9wbzhVV0RSZ3RPcXNqdGx6ZkhRbktJZjdVU3dXSDk4UlllclowbnpQa29qTkNldTYyblRnZzVMcHA5V2xnTFRmdDFrODlsVURWd0c4VWdfSnY5eC1qdUtrc2g?oc=5",
     "time": "2026-12-29T18:09:50+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Discovery Mining: A Record Quarter At A Gold Price That Has Passed - Sell (OTCMKTS:DSVSF) - Seeking Alpha",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMFV1TDZvaFdNOHQ1QVRLZEN3TU55MUFjLU1RVjBNZEl5TmpyMzQyRldHXzRPSTZZb0k2ekhrbEZIZkZLaWZZMnVkVVpYelBEM1JlR3BiQmFISTVQVFBuUHJYLTNJaWxaWlJWOThBQzlhRlRCZ2NkOWdSbDZMdENWSGt4dVJZUDYyU3FheGMtTGF4a2N5MWtiS1V2cDBWcTU5SlF2OXNQTFZiUzc3YWZGVQ?oc=5",
-    "time": "2026-12-29T16:18:52+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "His Father Paid About $8,411 for 15 Gold Coins in 2006 and Hid Them in a Hollowed-Out Book. His 67-Year-Old Son Found Them Worth $54,551, and One Coin Covers a Year of Medicare Part B - 24/7 Wall St.",
-    "link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxORnEtMFRQRF9GdTRVU2QwTTRjMjBQVG8teVU3LXY5b1B5dEhxcndfaTNxRUdUdFRqUTNMaURqeWhpUXFjMllHcjhUSEE0NWNGSGY3bkw4ZFVPSFJaSW56Rnp4cnh3YllfeTBjOEtYbDJrVVE3elpYRnVab1d4dVhjUWtXU2plZG5wZWRsYXBqSVB3VTI3MFl1Z0kza3h6WGU2MHh0YUpFb0V4NXFSLTU2SnlULXo5b3pNM2VINktUeUVuV1BtWTFreDROLWQtVnhxd1FQbGhEdExGYlJXUW5YOU8yd2FmUDlraXZpVGlMaDJlaFhNbnUxNXBHS2hIa2ZlRmwwVUhrdk1kYWQ5TUpwaGpGUTJDM1A1NDZQZE9EOGJUVFpaLWdGa1I5SWJ1Y2hhODVDaEszOEZzRl96TXBEd015cjZWZDJNNVZ4Ug?oc=5",
-    "time": "2026-12-29T23:41:00+00:00",
     "sentiment": "neu",
     "event": false
    }
@@ -234,11 +234,11 @@
    "t": "50 average has sloped the same way for 20 candles"
   },
   {
-   "ok": false,
+   "ok": true,
    "t": "Momentum agrees without being stretched"
   },
   {
-   "ok": false,
+   "ok": true,
    "t": "Price is near the 50 average, not chasing"
   },
   {
@@ -247,12 +247,6 @@
   }
  ],
  "series": [
-  3714.2,
-  3710.0,
-  3719.4,
-  3723.3,
-  3698.0,
-  3696.0,
   3690.8,
   3689.8,
   3690.1,
@@ -396,6 +390,12 @@
   3555.0,
   3554.6,
   3556.2,
-  3552.7
+  3552.7,
+  3559.7,
+  3561.6,
+  3563.0,
+  3562.5,
+  3576.6,
+  3577.0
  ]
 }
