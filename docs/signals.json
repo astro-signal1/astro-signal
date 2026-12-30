@@ -105,10 +105,10 @@
   "edge": false,
   "optimized": "2026-12-27T01:56:56.770714+00:00"
  },
- "updated": "2026-12-30T16:21:44.768934+00:00",
+ "updated": "2026-12-30T21:59:28.195599+00:00",
  "demo": false,
  "symbol": "GC=F",
- "price": 3548.8,
+ "price": 3533.1,
  "status": "paused",
  "session": {
   "filter": true,
@@ -134,13 +134,27 @@
   "net_pips": 586
  },
  "news": {
-  "score": 0.0,
-  "event_risk": false,
+  "score": -0.08,
+  "event_risk": true,
   "items": [
+   {
+    "title": "Gold Price Today on December 30, 2026 - USA Today",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdzRlZzl0dXhaRDJqaDRnazEta3piVk1uWDVmSU02TjdCbUJ4N0hTZUtrN0RPN011aXF2R3dtcGZpTV9ZZmFzd0tPMi1SMTJrMDVSRmNTbVAwRjNIbG0xeVU1QVhIcWZ6SXdCemdVTUhwUEFTcng0SFh0Y1NoY21HNE1kRndqalRHampScVNwQzFVNG5MWWYwVXlWcUxfVW1CTmU4?oc=5",
+    "time": "2026-12-30T21:04:00+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
    {
     "title": "Gold nears one-month low as dollar firms ahead of Fed minutes - Reuters",
     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkRPS2diRjlvVkpKdlBydDFvbkxaSDEta00xOFJqa2tMVHM0TC1vMFJHX3FsLTJ6RlF5RzZrLVNxNFlERGlRZVY5VWtraWFwSXlzS0RiRjVyenVXU1R0UmhTY1p6WGtTczdrTS1Ga0txQUNsUzNUZXBXUTdSWFhPYnNHM3BOZWRLM216RjJnVUJDbDZfSnZtRER5bllxanhodWllcg?oc=5",
     "time": "2026-12-30T15:28:04+00:00",
+    "sentiment": "neu",
+    "event": false
+   },
+   {
+    "title": "Gold price will reach $4,500/oz, copper will hit $14,500/t as structural demand for bullion and electricity increases in 2027 \u2013 Deutsche Bank - Kitco",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZEtyeVZiMUFPdmE2Y0tveHhZNzdETDkxXzRya3pJejhTWDJibUtTX3ExVXI5S1lydUUwZnFIdDVtLTdGMk1ydU1TWEpWUTdKWFBGYjlVUG5MSmV0N0dtSkxUaXVtY0JyaWZ2ZFFwaWpPNDRHVlN3TjZwNXNHdDBDcVZvQWVvNWNydFNQSnM1Sjh6Y095Wmx6Nlo5aFoyOHZMM1JjQ1FCYlprYmFpUkJqdWJHc2s4dw?oc=5",
+    "time": "2026-12-30T19:22:19+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -152,30 +166,23 @@
     "event": false
    },
    {
-    "title": "Gold Price Today on December 30, 2026 - USA Today",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdzRlZzl0dXhaRDJqaDRnazEta3piVk1uWDVmSU02TjdCbUJ4N0hTZUtrN0RPN011aXF2R3dtcGZpTV9ZZmFzd0tPMi1SMTJrMDVSRmNTbVAwRjNIbG0xeVU1QVhIcWZ6SXdCemdVTUhwUEFTcng0SFh0Y1NoY21HNE1kRndqalRHampScVNwQzFVNG5MWWYwVXlWcUxfVW1CTmU4?oc=5",
-    "time": "2026-12-30T14:14:00+00:00",
-    "sentiment": "neu",
+    "title": "Gold price tests $3,500 as Fed minutes fuel more rate hike bets - FXStreet",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUW5yNTFqaUVoMFkwTjVvT1NSRm1obVFEUXlGZFplUmEwQVpvWW0zdHRzNGU2ZGsxcU8yeGxlV0t0d2psX1VObEFiRHhTbFBib091T1NndUpzYmJpY3ZaVFdGY0NZc2wzeEF5MDZFYXRIM0hYSWw2MDRKX2VPd0F1bW1OY3ljQ0IwcVR5VnlkN2ozenlRTV9pcHk2bmxvblF0ekcwOWtOT3E?oc=5",
+    "time": "2026-12-30T20:28:56+00:00",
+    "sentiment": "bear",
     "event": false
    },
    {
-    "title": "Gold price falls to a five-week low ahead of the Fed minutes - Kitco",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTXRXZE1La0pvaWt4SjYwcm9teDU3d2xvUGJMNG5GWmhkcWJJM2hMc2FVSFJQNHVucTBOQlE1Ri1QZ1pGUWJKTDRNZVlud05hVGtVem83WVRtd3F5bm1fUW5OSlpjWDRsX2FrLVVNWmRZcVVwX0V0SWJHZnUtUS1vV29BdTdRSlNwZmMwVkZWRlJrcFk?oc=5",
-    "time": "2026-12-29T22:36:32+00:00",
+    "title": "How the Fed's Interest Rate Decisions Shaped Gold in 2026, and What Retirement Investors Should Know for 2027 - Fortune",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbkE5RnRQdEZyMmdXeW5EZEtidTVSajZRR0R4UU1EZkhtaVZ5WDdpUjd1dm1raDZaeC1nOXJad21xc2VRc1VaV012Ui01NWZ6ZnlIZWtWcVpNVTBLQnYwMFB2S0VpcWlLdXFpeXM5eWpYODRCaVV5UnRBRWpobHdCT1lNMnBzdw?oc=5",
+    "time": "2026-12-30T20:15:00+00:00",
     "sentiment": "neu",
-    "event": false
+    "event": true
    },
    {
     "title": "Gold and Silver Price Forecast: Metals Slide Ahead of Fed Minutes - FXEmpire",
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdE1ncERiQTJjME55RzJxamlkYUxTOGZkUVBFaXpLYk5hdDNpNU9kLTBYelZRT1NSamVuSUF1RmpKU0M0RHU4aVF3QmVqOEJVUzJQQ1V1NFBRb2gyUDRSZGwyZmhFd3ZHazh5OWJrT0Y2cTcwUEc5SUNQMEh0OGlYcml2SnVWTTcwRjRzdllJLUYxUXE4LUlGOXIxLVptbUM5aXFlal9mc1pxV3l3THJkRTg5UEFtQQ?oc=5",
     "time": "2026-12-30T07:53:20+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Current price of gold as of December 30, 2026 - Fortune",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBOdndqbU1nVXJRVTBudDRuNWkxTktZQ2FPZGs5UElvRExuMllBTkpqTGpvX2l0Y0RxYUk1ZTJqWkdWUTZBWWN5LWtwYWRBanZsaFdlTEl1SWVFZTl4R202eXJ4SV9MTkx0RVdSX0Nn?oc=5",
-    "time": "2026-12-30T14:10:00+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -194,9 +201,9 @@
     "event": false
    },
    {
-    "title": "Gold Price Forecast: XAU/USD Risks $3,535 Retest as MA200 Rejects Another Rebound - Brave New Coin",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONHdWVkxhT0dES2swQ0MyZHBWWWVKbWVkNXVVY0xKYm9Rc0xXdktXZEtPaHJ0QTM5OWE1NzRfcHNBWldSTlA0ZzJzZjdfNkJDazFKcktQeW11WFdCMFEtclliMmJPUVRHZ1JwR0d4Rm5jTk10WVlfdjIyLXhWTDdTZVc1cGpSQVZYZHRzNmtwLThFZjVGX2xDekZSUl9CSHRBMzY4N0dtLXRTajF4NEpPVUZn?oc=5",
-    "time": "2026-12-30T12:00:10+00:00",
+    "title": "Time to sell your gold? Prices forecast to bounce back in 2027 after rocky year - South China Morning Post",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTnBYeXhCMURyOTUxUE1KYjBsdHBHbE5BWTM2UjlNMzE0SGtRc1FvN0VLUmI4U2ZRT2lkbUd3Nzg0NkkwVWc4ckZmS2N6SU9JZGhyZWZ2MHRva0NoUHB5Skd1S3lDWlQ1QXd2QVFNc0VmcGg5TVY5LTF3WExjaWcwX0JnUWxRaC1tTWZMWXAzVkJ5SWtXMC14RW9uN2VzNUN3UVJKT2Rubm1RbkF3OW9VQWJkcWltc0FQY0HSAboBQVVfeXFMT3JnREllakp1Wk5VS0hQbThpYzdFTUpVdFlfZV84dC1wNHZrbGZjTTRZNElJS3BzOFBlekNxVmIyVzdQTDdZTW9MN0UySHdKSGZjVFFJeUxNRGRpRzJNQlI2ZTliWDRGZkZVZzlPTnZGY0VkTGhIaHdOWVhpNERVYUt3Y3hVZDdUVFhXTG1nM1FXWHRXZDgtRXRRcUpQUmVXQjJCM2lsa2tGbDByYU81SWVUNmY5YmJxa3FB?oc=5",
+    "time": "2026-12-30T08:00:45+00:00",
     "sentiment": "neu",
     "event": false
    },
@@ -208,16 +215,9 @@
     "event": false
    },
    {
-    "title": "Before You Sign a Gold IRA Agreement, Read These 5 Clauses - 24/7 Wall St.",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQVJwSEpianBGMHJibndoOTNRNFFPT0tISnEyQTI5NTBRSnFCMUJhUjVHZHNnVXIyTk1EVUJrZHI1OGZ4U0U2MTNCMTA5Yjh1T2hnZTluSmpqNEdKcnhXVGdnanpYdmh1dk5MUEl2d29FQUYxeVotRTZ3RDdhSWl6QjhWbThoWENEVTk0MDJ6d2szN2Q0eUtRZFp1VkFQcW1LTjQ4MnFTdkpDbm52?oc=5",
-    "time": "2026-12-30T15:00:00+00:00",
-    "sentiment": "neu",
-    "event": false
-   },
-   {
-    "title": "Gold price prediction: Bullion rate falls ahead of key US Fed interest rate document, what to expect on Ch - The Economic Times",
-    "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOUTV0b3NSNUJYdUNQZjRGaDNMMWtaYU5ESlhWaENmSUh2bnV6MFV0ZFlmaXM0czlhUTh2QjBMd0pEMWR5VzhRX0tIcWdLWmJWYkNyaTBhbFpvSXV3Rjc5VnhCemF5dnRfTGYxc0gxeXFpaG9qS2gwQkx1MDNvZTRTSDh5bFNmVWdMRlRFVVJoQlJZajdmRTl3VkdtSDVoRmQ2YXhfLUo0TXh0RnJVTVAxbFRIMU9hUHVienhubjFJMVVydzBSQmxzQkUteVBNaF9yb244UHhFVzlPRERnOVl6a21NVjZVMkg3YVBVdjV6R2hLLTRFV2pJMERHZGtENTFlT2pybXN1QzhLbkp6bFlkRnZB0gGXAkFVX3lxTE53SGhCdE1XeFJUZktTWFp1NWMxWER0VnJrZEtYRkoyTnZvVnhXenFTTkx5QWRKenVwSWV2WXNydXpfQlB2QWdvb3VMMGJFazM4bV9LdktfR1hsZmdac0FMbWxKUkZwNlA0NV9YYm9ZbFJoR1ZWT1FWaW00TGtNczlpamtPMGJLR01ZdTRkVS03bGkyQURZVVo5am1fQ3Y5bTBTR1d6eVRrYzZVZng4OERYZEZoU29EUW15bVIyWHJKMWZheUFiUTZWTjFyUWVsVHpMNHI3aWhMUzQ4dTFpaFF1eGtZRHJqTFE5RGR0MGk5amlSdzI3WVlsNDVFOFFKemx2N2JzYjRpWGxkYnpOQ1prMF9jQkhSSQ?oc=5",
-    "time": "2026-12-30T13:57:41+00:00",
+    "title": "Current price of gold as of December 30, 2026 - Fortune",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBOdndqbU1nVXJRVTBudDRuNWkxTktZQ2FPZGs5UElvRExuMllBTkpqTGpvX2l0Y0RxYUk1ZTJqWkdWUTZBWWN5LWtwYWRBanZsaFdlTEl1SWVFZTl4R202eXJ4SV9MTkx0RVdSX0Nn?oc=5",
+    "time": "2026-12-30T14:10:00+00:00",
     "sentiment": "neu",
     "event": false
    }
@@ -247,11 +247,6 @@
   }
  ],
  "series": [
-  3650.8,
-  3655.6,
-  3665.4,
-  3672.9,
-  3672.9,
   3671.9,
   3665.0,
   3677.9,
@@ -396,6 +391,11 @@
   3538.1,
   3549.0,
   3568.0,
-  3548.8
+  3548.8,
+  3530.8,
+  3527.7,
+  3536.8,
+  3531.9,
+  3533.1
  ]
 }
